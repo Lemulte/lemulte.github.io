@@ -241,11 +241,16 @@ if (form) {
         <div class="dev-top"><span class="dev-platform"></span><span class="dev-status"></span></div>
         <h3></h3>
         <div class="dev-progress"><div class="dev-bar"><span style="width:${pct}%"></span></div><b>${pct}%</b></div>
+        <p class="dev-meta"></p>
         <div class="dev-news"><p class="dev-news-title">Novedades</p><ul></ul></div>
       </div>`;
     card.querySelector('.dev-platform').textContent = p.plataforma || '';
     card.querySelector('.dev-status').textContent = p.estado || 'Traduciendo';
     card.querySelector('h3').textContent = p.juego;
+    const meta = [];
+    if (p.pedido) meta.push('<span class="dev-request">★ Pedido por la comunidad</span>');
+    if (p.fecha) meta.push(`<span>Actualizado el ${fmt(p.fecha)}</span>`);
+    if (meta.length) card.querySelector('.dev-meta').innerHTML = meta.join(''); else card.querySelector('.dev-meta').remove();
     const ul = card.querySelector('ul');
     (p.novedades || []).forEach(n => {
       const li = document.createElement('li');

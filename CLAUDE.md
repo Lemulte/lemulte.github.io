@@ -1,0 +1,101 @@
+# Web de Lemulte — guía para Claude
+
+Web oficial de **Lemulte**, traductor de videojuegos al castellano. Web estática publicada con
+GitHub Pages en **https://lemulte.github.io** (repo `Lemulte/lemulte.github.io`, rama `main`).
+Cada `git push` a `main` se publica solo en 1–2 minutos.
+
+Lemulte no programa: él pasa textos, imágenes y enlaces por el chat y Claude edita, prueba
+y sube los cambios. Habla con él en español, de forma cercana y sin tecnicismos.
+
+## Archivos
+
+| Archivo | Qué es |
+|---|---|
+| `index.html` | Toda la página: cabecera, banner, traducciones terminadas, en desarrollo, pendientes, cómo trabajo, sobre Lemulte, contacto, pie. |
+| `styles.css` | Estilos (tema oscuro, rojo `#e12a35`, fuentes Barlow Condensed + Inter). Se añaden reglas al final. |
+| `script.js` | Redes sociales, menú móvil, filtros y contadores, portadas, galería de capturas, pendientes, en desarrollo y formulario de contacto. |
+| `proyectos.js` | **Datos** de "En desarrollo" (`EN_DESARROLLO`) y "Pendientes" (`PENDIENTES`). Se carga antes que `script.js`. |
+| `img/` | Portadas, capturas, logo y banner. |
+| `og-image.png`, `favicon.png`, `apple-touch-icon.png` | Vista previa al compartir e iconos. |
+| `robots.txt`, `sitemap.xml` | Para Google. |
+
+**No borrar nunca** la línea `<meta name="google-site-verification" ...>` de `index.html`
+(es la verificación de Google Search Console).
+
+## Traducciones terminadas (tarjetas en `index.html`)
+
+Cada juego es un `<article class="project-card" data-platform="pc|ps2">` dentro de la
+rejilla de traducciones. La más reciente va **la primera**. Contadores, números de portada
+y filtros se calculan solos.
+
+Estructura de una tarjeta (copiar una existente):
+- `.cover` con `data-img="slug"` (y opcional `data-src="URL externa"` como portada de reserva).
+- `.project-top` → `<span class="platform">PC · STEAM</span><span class="status">● TERMINADO</span>`
+- `<h3>Título</h3>` y `<p>Traducción al castellano · Versión X</p>` (puede llevar `<b class="improved">…</b>` en rojo).
+- `<details class="translated"><summary>Qué está traducido</summary><ul><li><b>Inicio en negrita,</b> resto…</li>…</ul></details>`
+  - sublistas: `<ul class='sublist'>…</ul>` dentro de un `<li>`.
+  - aclaraciones/notas: `<p class="translated-note">…</p>` dentro del `<details>` (recuadro con línea roja).
+  - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
+- `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
+
+Slugs actuales: `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+`caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
+
+### Imágenes
+- **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla
+  centrada sobre un fondo difuminado de la propia imagen a 1200×690).
+- **Capturas**: `img/<slug>-1.webp`, `-2`, `-3`… numeradas sin huecos, en el orden que diga Lemulte.
+  Se convierten a WebP (máx. 1600 px de ancho, calidad ~86). El botón "Ver capturas (N)" aparece solo.
+- Si una captura tiene avisos superpuestos (NVIDIA, datos del emulador), taparlos con inpainting
+  y avisarle.
+- Las portadas de Steam se pueden enlazar: `https://shared.steamstatic.com/store_item_assets/steam/apps/<appid>/capsule_616x353.jpg`
+  (también `header.jpg` 460×215 y `library_600x900_2x.jpg` vertical 600×900).
+
+## En desarrollo y Pendientes (`proyectos.js`)
+
+```js
+const EN_DESARROLLO = [
+  { juego, plataforma, steam: appid, porcentaje: 0-100, estado, fecha: "AAAA-MM-DD", pedido: true|false,
+    novedades: [ { fecha: "AAAA-MM-DD", texto: "..." } ] }  // la novedad más reciente ARRIBA
+];
+const PENDIENTES = { comunidad: [ { juego, plataforma, estado, steam } ], mios: [ ... ] };
+```
+- estados en desarrollo: Empezando, Traduciendo, Revisando, Probando, Casi listo, Completo (100 % → barra verde).
+- estados en pendientes: Pedido, En estudio, Próximamente, Traduciendo.
+- `fecha` se muestra como "Actualizado el DD/MM/AAAA"; `pedido: true` muestra "★ Pedido por la comunidad".
+- Si `novedades` está vacío no sale la caja de novedades.
+
+**Bloques de progreso.** Lemulte traduce en otro chat y pega aquí bloques así:
+```
+PROGRESO LEMULTE
+Juego: …
+Porcentaje: XX%
+Estado: …
+Novedad: …
+```
+→ actualizar `porcentaje` y `estado`, y añadir la novedad **arriba** con la fecha del día.
+Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en el resto).
+
+**Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
+y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO`.
+
+## Contacto
+Formulario en `#contacto` que envía por AJAX a **FormSubmit** (`https://formsubmit.co/ajax/lemulte@gmail.com`).
+Ya está activado. Campos: correo (para responder), motivo, juego, mensaje, pregunta anti-robots y campo trampa `_honey`.
+El botón "Pedir un juego" de Pendientes rellena el motivo "Petición de un juego".
+
+## Redes
+En `script.js`, objeto `REDES` (instagram, x, discord, youtube). Los vacíos no se muestran.
+Instagram: https://www.instagram.com/lemulte/ · Ko-fi: https://ko-fi.com/lemulte · Correo: lemulte@gmail.com
+
+## Cómo trabajar
+1. `git pull` antes de tocar nada.
+2. Editar y **probar** en local con Playwright + Chrome (`/usr/bin/google-chrome`), en escritorio (1280) y móvil (390):
+   sin errores de consola, sin scroll horizontal, contadores correctos. En local no hay internet:
+   las imágenes de Steam salen en blanco, es normal.
+3. Commit con autor `Lemulte <Lemulte@users.noreply.github.com>`, mensaje corto en español.
+4. `git push origin main` y avisarle de que en 1–2 minutos estará online (Ctrl+F5 si no lo ve).
+5. Para comprobar la web real, el navegador integrado de la app (si está disponible).
+
+Para Instagram: carruseles con las capturas en orden (todas del mismo formato), textos con
+"enlace en la bio" y hashtags; historias a 1080×1920 solo con la imagen, sin logos ni texto.
