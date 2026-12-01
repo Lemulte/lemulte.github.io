@@ -21,7 +21,7 @@ const EN_DESARROLLO = [
   },
   {
     juego: "Hyperdimension Neptunia Re;Birth3 V Generation",
-    plataforma: "PC · STEAM",
+    plataforma: "PC · STEAM / GOG",
     steam: 353270,
     porcentaje: 80,
     estado: "Traduciendo",
@@ -35,7 +35,7 @@ const EN_DESARROLLO = [
    estado: "Pedido", "En estudio", "Próximamente" o "Traduciendo" */
 const PENDIENTES = {
   comunidad: [
-    { juego: "Hyperdimension Neptunia Re;Birth3 V Generation", plataforma: "PC · STEAM", estado: "Traduciendo", steam: 353270 }
+    { juego: "Hyperdimension Neptunia Re;Birth3 V Generation", plataforma: "PC · STEAM / GOG", estado: "Traduciendo", steam: 353270 }
   ],
   mios: []
 };
