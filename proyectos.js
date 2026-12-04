@@ -14,18 +14,18 @@ const EN_DESARROLLO = [
     juego: "Conception II: Children of the Seven Stars",
     plataforma: "PC · STEAM",
     steam: 458730,
-    porcentaje: 75,
+    porcentaje: 85,
     estado: "Traduciendo",
-    fecha: "2026-11-29",
+    fecha: "2026-12-02",
     novedades: []
   },
   {
     juego: "Hyperdimension Neptunia Re;Birth3 V Generation",
     plataforma: "PC · STEAM / GOG",
     steam: 353270,
-    porcentaje: 80,
+    porcentaje: 90,
     estado: "Traduciendo",
-    fecha: "2026-11-28",
+    fecha: "2026-12-02",
     pedido: true,
     novedades: []
   }
