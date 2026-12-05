@@ -82,8 +82,8 @@ y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO
 ## Estado actual (traspaso del 5/12/2026)
 
 - **9 traducciones terminadas** en la web. La última es Hyperdimension Neptunia Re;Birth3 V Generation (V1.0, 05/12/2026,
-  PC · Steam / GOG, 6 capturas, portada enlazada de Steam appid 353270). Lleva "¡Nuevo!" en rojo, igual que
-  Conception PLUS (V1.0, 28/11/2026): quitarlos cuando Lemulte lo pida.
+  PC · Steam / GOG, 6 capturas, portada enlazada de Steam appid 353270). Lleva "¡Nuevo!" en rojo (quitarlo cuando
+  Lemulte lo pida). A Conception PLUS ya se le quitó. Lemulte quiere la portada de Steam y las capturas en el orden en que las pasó.
 - **En desarrollo** (sin novedades, solo barra y fecha, porque así lo pidió):
   - Conception II: Children of the Seven Stars — PC · Steam — **85 %** — Traduciendo — actualizado el 02/12/2026.
 - **Pendientes**: las dos listas están vacías (salen los mensajes por defecto).
