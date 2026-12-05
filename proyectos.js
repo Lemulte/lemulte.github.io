@@ -10,15 +10,6 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  {
-    juego: "Conception II: Children of the Seven Stars",
-    plataforma: "PC · STEAM",
-    steam: 458730,
-    porcentaje: 85,
-    estado: "Traduciendo",
-    fecha: "2026-12-02",
-    novedades: []
-  }
 ];
 
 /* PENDIENTES

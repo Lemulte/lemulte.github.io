@@ -38,7 +38,7 @@ Estructura de una tarjeta (copiar una existente):
   - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
 - `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
 
-Slugs actuales: `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -79,14 +79,19 @@ Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en e
 **Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
 y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO`.
 
-## Estado actual (traspaso del 5/12/2026)
+## Estado actual (traspaso del 5/12/2026, tarde)
 
-- **9 traducciones terminadas** en la web. La última es Hyperdimension Neptunia Re;Birth3 V Generation (V1.0, 05/12/2026,
-  PC · Steam / GOG, 6 capturas, portada enlazada de Steam appid 353270). Lleva "¡Nuevo!" en rojo (quitarlo cuando
-  Lemulte lo pida). A Conception PLUS ya se le quitó. Lemulte quiere la portada de Steam y las capturas en el orden en que las pasó.
-- **En desarrollo** (sin novedades, solo barra y fecha, porque así lo pidió):
-  - Conception II: Children of the Seven Stars — PC · Steam — **85 %** — Traduciendo — actualizado el 02/12/2026.
+- **10 traducciones terminadas** en la web. La última es Conception II: Children of the Seven Stars (V1.0, 05/12/2026,
+  PC · Steam, 11 capturas, portada enlazada de Steam appid 458730), con "¡Nuevo!" en rojo. Justo antes,
+  Hyperdimension Neptunia Re;Birth3 V Generation (V1.0, 05/12/2026, PC · Steam / GOG, 6 capturas, appid 353270), que
+  también lleva "¡Nuevo!" (preguntado a Lemulte si quitarlo). Conception PLUS ya no lo lleva.
+  Lemulte quiere las portadas de Steam y las capturas en el orden en que las pasa.
+- **En desarrollo**: vacío (sale el recuadro "Próximamente, nuevos proyectos").
 - **Pendientes**: las dos listas están vacías (salen los mensajes por defecto).
+- Carruseles de Instagram: formato de sus carruseles = imágenes 16:9 (00_portada + 01, 02…). Para Neptunia se hizo
+  `Neptunia_ReBirth3_Carrusel.zip` (portada vertical de Steam centrada sobre fondo difuminado a 1600×900). Las imágenes
+  de Steam no se pueden bajar desde el entorno: se descargan con el navegador integrado a C:\Users\Enrique\Downloads
+  (pidiendo permiso) y se recogen con device_stage_files.
 - Cuando Lemulte solo da porcentaje y fecha, actualizar `porcentaje` y `fecha` sin añadir novedades.
 - Revisión pendiente para una posible V1.1 de Conception PLUS (se le avisó): en las capturas siguen en inglés
   la pantalla de misiones (QUEST INFORMATION, CONDITIONS, REWARD, MONEY, NEW), la imagen del tutorial de
