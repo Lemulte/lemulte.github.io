@@ -10,11 +10,23 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
+  {
+    juego: "Monark",
+    plataforma: "PC · STEAM",
+    steam: 1539620,
+    porcentaje: 0,
+    estado: "Empezando",
+    fecha: "2026-12-05",
+    pedido: true,
+    novedades: []
+  }
 ];
 
 /* PENDIENTES
    estado: "Pedido", "En estudio", "Próximamente" o "Traduciendo" */
 const PENDIENTES = {
-  comunidad: [],
+  comunidad: [
+    { juego: "Monark", plataforma: "PC · STEAM", estado: "Traduciendo", steam: 1539620 }
+  ],
   mios: []
 };
