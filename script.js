@@ -240,7 +240,7 @@ if (form) {
       <div class="dev-body">
         <div class="dev-top"><span class="dev-platform"></span><span class="dev-status"></span></div>
         <h3></h3>
-        <div class="dev-progress"><div class="dev-bar"><span style="width:${pct}%"></span></div><b>${pct}%</b></div>
+        <div class="dev-progress"><div class="dev-bar"><span style="width:${pct}%"></span></div><b>${String(pct).replace('.', ',')}%</b></div>
         <p class="dev-meta"></p>
         <div class="dev-news"><p class="dev-news-title">Novedades</p><ul></ul></div>
       </div>`;

@@ -14,9 +14,9 @@ const EN_DESARROLLO = [
     juego: "Monark",
     plataforma: "PC · STEAM",
     steam: 1539620,
-    porcentaje: 0,
-    estado: "Empezando",
-    fecha: "2026-12-05",
+    porcentaje: 83.6,
+    estado: "Traduciendo",
+    fecha: "2026-12-06",
     pedido: true,
     novedades: []
   }

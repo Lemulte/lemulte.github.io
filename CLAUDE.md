@@ -87,7 +87,7 @@ y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO
   también lleva "¡Nuevo!" (preguntado a Lemulte si quitarlo). Conception PLUS ya no lo lleva.
   Lemulte quiere las portadas de Steam y las capturas en el orden en que las pasa.
 - **En desarrollo** (sin novedades, solo barra y fecha):
-  - Monark — PC · Steam (appid 1539620) — **0 %** — Empezando — actualizado el 05/12/2026 — pedido por la comunidad.
+  - Monark — PC · Steam (appid 1539620) — **83,6 %** — Traduciendo — actualizado el 06/12/2026 (admite decimales; se muestran con coma) — pedido por la comunidad.
 - **Pendientes**: en "Pedidos por la comunidad" está Monark (estado Traduciendo). "Mis pendientes" está vacío.
 - Carrusel de Conception II hecho: `Conception_II_Carrusel.zip` (portada + 11 capturas 16:9 y portada de historia 1080×1920).
 - Carruseles de Instagram: formato de sus carruseles = imágenes 16:9 (00_portada + 01, 02…). Para Neptunia se hizo
