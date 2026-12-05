@@ -38,7 +38,7 @@ Estructura de una tarjeta (copiar una existente):
   - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
 - `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
 
-Slugs actuales: `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -79,14 +79,14 @@ Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en e
 **Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
 y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO`.
 
-## Estado actual (traspaso del 4/12/2026)
+## Estado actual (traspaso del 5/12/2026)
 
-- **8 traducciones terminadas** en la web. La última es Conception PLUS: Maidens of the Twelve Stars (V1.0, 28/11/2026),
-  que lleva "¡Nuevo!" en rojo junto a la versión: quitarlo cuando Lemulte lo pida.
+- **9 traducciones terminadas** en la web. La última es Hyperdimension Neptunia Re;Birth3 V Generation (V1.0, 05/12/2026,
+  PC · Steam / GOG, 6 capturas, portada enlazada de Steam appid 353270). Lleva "¡Nuevo!" en rojo, igual que
+  Conception PLUS (V1.0, 28/11/2026): quitarlos cuando Lemulte lo pida.
 - **En desarrollo** (sin novedades, solo barra y fecha, porque así lo pidió):
   - Conception II: Children of the Seven Stars — PC · Steam — **85 %** — Traduciendo — actualizado el 02/12/2026.
-  - Hyperdimension Neptunia Re;Birth3 V Generation — PC · Steam / GOG — **90 %** — Traduciendo — actualizado el 02/12/2026 — pedido por la comunidad.
-- **Pendientes**: en "Pedidos por la comunidad" está Neptunia Re;Birth3 (estado Traduciendo). "Mis pendientes" está vacío.
+- **Pendientes**: las dos listas están vacías (salen los mensajes por defecto).
 - Cuando Lemulte solo da porcentaje y fecha, actualizar `porcentaje` y `fecha` sin añadir novedades.
 - Revisión pendiente para una posible V1.1 de Conception PLUS (se le avisó): en las capturas siguen en inglés
   la pantalla de misiones (QUEST INFORMATION, CONDITIONS, REWARD, MONEY, NEW), la imagen del tutorial de
