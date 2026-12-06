@@ -22,10 +22,13 @@ const EN_DESARROLLO = [
 ];
 
 /* PENDIENTES
-   estado: "Pedido", "En estudio", "En revisión", "Próximamente" o "Traduciendo" */
+   estado: "Pedido", "En estudio", "En revisión", "Próximamente" o "Traduciendo"
+   img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
+        que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
   comunidad: [
-    { juego: "Utawarerumono: Past and Present Rediscovered", plataforma: "PC · STEAM", estado: "En revisión", steam: 4264260 }
+    { juego: "Utawarerumono: Past and Present Rediscovered", plataforma: "PC · STEAM", estado: "En revisión", steam: 4264260,
+      img: "https://shared.steamstatic.com/store_item_assets/steam/apps/4264260/e70bcad7912fecea749772dd58368b2879176034/header.jpg" }
   ],
   mios: []
 };

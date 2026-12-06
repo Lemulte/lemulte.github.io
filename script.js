@@ -167,7 +167,7 @@ document.querySelectorAll('.pending-grid').forEach(grid => {
   lista.forEach(j => {
     const d = document.createElement('div');
     d.className = 'pending-card';
-    d.innerHTML = (j.steam ? `<img class="pending-img" alt="" loading="lazy" src="https://shared.steamstatic.com/store_item_assets/steam/apps/${j.steam}/header.jpg">` : '') + `<span class="pending-platform"></span><b></b><span class="pending-status ${ESTADOS[j.estado] || 'st-pedido'}"></span>`;
+    d.innerHTML = (j.img || j.steam ? `<img class="pending-img" alt="" loading="lazy" src="${j.img || `https://shared.steamstatic.com/store_item_assets/steam/apps/${j.steam}/header.jpg`}">` : '') + `<span class="pending-platform"></span><b></b><span class="pending-status ${ESTADOS[j.estado] || 'st-pedido'}"></span>`;
     d.querySelector('.pending-platform').textContent = j.plataforma || '';
     d.querySelector('b').textContent = j.juego;
     d.querySelector('.pending-status').textContent = j.estado || 'Pedido';
@@ -236,7 +236,7 @@ if (form) {
     const card = document.createElement('article');
     card.className = 'dev-card' + (pct >= 100 ? ' is-done' : '');
     card.innerHTML = `
-      ${p.steam ? `<img class="dev-img" alt="" src="https://shared.steamstatic.com/store_item_assets/steam/apps/${p.steam}/header.jpg">` : ''}
+      ${p.img || p.steam ? `<img class="dev-img" alt="" src="${p.img || `https://shared.steamstatic.com/store_item_assets/steam/apps/${p.steam}/header.jpg`}">` : ''}
       <div class="dev-body">
         <div class="dev-top"><span class="dev-platform"></span><span class="dev-status"></span></div>
         <h3></h3>

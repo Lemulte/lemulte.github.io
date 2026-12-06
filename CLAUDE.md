@@ -64,6 +64,9 @@ const PENDIENTES = { comunidad: [ { juego, plataforma, estado, steam } ], mios: 
 - estados en pendientes: Pedido, En estudio, En revisión, Próximamente, Traduciendo.
 - `fecha` se muestra como "Actualizado el DD/MM/AAAA"; `pedido: true` muestra "★ Pedido por la comunidad".
 - Si `novedades` está vacío no sale la caja de novedades.
+- `img` (opcional, en ambos): dirección exacta de la imagen. Los juegos nuevos de Steam (p. ej. Utawarerumono)
+  guardan la imagen en `.../apps/<appid>/<código>/header.jpg` y la dirección normal sale rota: sacar la buena
+  abriendo la tienda en el navegador integrado (`.game_header_image_full`).
 
 **Bloques de progreso.** Lemulte traduce en otro chat y pega aquí bloques así:
 ```
