@@ -11,22 +11,21 @@
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
   {
-    juego: "Monark",
+    juego: "Lost Dimension",
     plataforma: "PC · STEAM",
-    steam: 1539620,
-    porcentaje: 83.6,
-    estado: "Traduciendo",
+    steam: 626600,
+    porcentaje: 0,
+    estado: "Empezando",
     fecha: "2026-12-06",
-    pedido: true,
     novedades: []
   }
 ];
 
 /* PENDIENTES
-   estado: "Pedido", "En estudio", "Próximamente" o "Traduciendo" */
+   estado: "Pedido", "En estudio", "En revisión", "Próximamente" o "Traduciendo" */
 const PENDIENTES = {
   comunidad: [
-    { juego: "Monark", plataforma: "PC · STEAM", estado: "Traduciendo", steam: 1539620 }
+    { juego: "Utawarerumono: Past and Present Rediscovered", plataforma: "PC · STEAM", estado: "En revisión", steam: 4264260 }
   ],
   mios: []
 };

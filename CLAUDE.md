@@ -38,7 +38,7 @@ Estructura de una tarjeta (copiar una existente):
   - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
 - `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
 
-Slugs actuales: `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -61,7 +61,7 @@ const EN_DESARROLLO = [
 const PENDIENTES = { comunidad: [ { juego, plataforma, estado, steam } ], mios: [ ... ] };
 ```
 - estados en desarrollo: Empezando, Traduciendo, Revisando, Probando, Casi listo, Completo (100 % → barra verde).
-- estados en pendientes: Pedido, En estudio, Próximamente, Traduciendo.
+- estados en pendientes: Pedido, En estudio, En revisión, Próximamente, Traduciendo.
 - `fecha` se muestra como "Actualizado el DD/MM/AAAA"; `pedido: true` muestra "★ Pedido por la comunidad".
 - Si `novedades` está vacío no sale la caja de novedades.
 
@@ -79,27 +79,36 @@ Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en e
 **Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
 y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO`.
 
-## Estado actual (traspaso del 5/12/2026, tarde)
+## Traspasos entre conversaciones (regla de Lemulte)
+Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUDE.md al día (estado actual,
+lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
+En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-- **10 traducciones terminadas** en la web. La última es Conception II: Children of the Seven Stars (V1.0, 05/12/2026,
-  PC · Steam, 11 capturas, portada enlazada de Steam appid 458730), con "¡Nuevo!" en rojo. Justo antes,
-  Hyperdimension Neptunia Re;Birth3 V Generation (V1.0, 05/12/2026, PC · Steam / GOG, 6 capturas, appid 353270), que
-  también lleva "¡Nuevo!" (preguntado a Lemulte si quitarlo). Conception PLUS ya no lo lleva.
-  Lemulte quiere las portadas de Steam y las capturas en el orden en que las pasa.
-- **En desarrollo** (sin novedades, solo barra y fecha):
-  - Monark — PC · Steam (appid 1539620) — **83,6 %** — Traduciendo — actualizado el 06/12/2026 (admite decimales; se muestran con coma) — pedido por la comunidad.
-- **Pendientes**: en "Pedidos por la comunidad" está Monark (estado Traduciendo). "Mis pendientes" está vacío.
-- Carrusel de Conception II hecho: `Conception_II_Carrusel.zip` (portada + 11 capturas 16:9 y portada de historia 1080×1920).
-- Carruseles de Instagram: formato de sus carruseles = imágenes 16:9 (00_portada + 01, 02…). Para Neptunia se hizo
-  `Neptunia_ReBirth3_Carrusel.zip` (portada vertical de Steam centrada sobre fondo difuminado a 1600×900). Las imágenes
-  de Steam no se pueden bajar desde el entorno: se descargan con el navegador integrado a C:\Users\Enrique\Downloads
-  (pidiendo permiso) y se recogen con device_stage_files.
+## Estado actual (traspaso del 6/12/2026)
+
+- **11 traducciones terminadas.** Orden (más reciente primero): Monark (V1.0, 06/12/2026, PC · Steam, appid 1539620,
+  9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
+  (V1.0, 05/12, PC · Steam / GOG, appid 353270, 6 capturas) → Conception PLUS → Murders on the Yangtze River →
+  Caligula Effect Overdose → Caligula Effect 2 → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
+  "¡Nuevo!" lo llevan Monark, Conception II y Neptunia (Lemulte no ha dicho aún si quitarlo de las dos últimas).
+  Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
+  En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
+- **En desarrollo**: Lost Dimension — PC · Steam (appid 626600) — 0 % — Empezando — 06/12/2026 (no es pedido).
+  Los porcentajes admiten decimales y se muestran con coma.
+- **Pendientes**: comunidad → Utawarerumono: Past and Present Rediscovered (appid 4264260), estado "En revisión".
+  "Mis pendientes" vacío.
+- **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
+  de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
+  Hechos: Neptunia, Conception II, Monark. Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
+  (carpeta ya concedida en ese chat; en uno nuevo hay que pedir acceso).
+  Cómo conseguir la portada de Steam (el entorno no tiene internet): abrirla en el navegador integrado, ponerle tamaño de
+  ventana 600×900 con la imagen a 600×900 fija, y hacer dos `zoom` (mitad de arriba y de abajo) a escala 1: las capturas se
+  guardan en /tmp/claude-tool-results/… y se unen con PIL. (La descarga a Descargas funcionó un día y otro no.)
 - Cuando Lemulte solo da porcentaje y fecha, actualizar `porcentaje` y `fecha` sin añadir novedades.
 - Revisión pendiente para una posible V1.1 de Conception PLUS (se le avisó): en las capturas siguen en inglés
   la pantalla de misiones (QUEST INFORMATION, CONDITIONS, REWARD, MONEY, NEW), la imagen del tutorial de
   Comprar/Vender (WEAPON, Buy, Sell, Trade-In…), "TEAM A" en el menú, y el tendero sale como "Dependienta".
-- Imágenes ya hechas para Instagram: portadas verticales 1080×1920 de los 8 juegos y carruseles. Si pide más,
-  las verticales oficiales salen de Steam (`library_600x900_2x.jpg`) recortadas a 9:16 desde el navegador.
+- Imágenes ya hechas para Instagram antes de estos chats: portadas verticales 1080×1920 de los 8 primeros juegos y carruseles.
 
 ## Contacto
 Formulario en `#contacto` que envía por AJAX a **FormSubmit** (`https://formsubmit.co/ajax/lemulte@gmail.com`).
