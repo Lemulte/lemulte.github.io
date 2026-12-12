@@ -103,11 +103,11 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "Mis pendientes" vacío.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
-  Hechos: Neptunia, Conception II, Monark. Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
+  Hechos: Neptunia, Conception II, Monark, Lost Dimension. Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
   (carpeta ya concedida en ese chat; en uno nuevo hay que pedir acceso).
   Cómo conseguir la portada de Steam (el entorno no tiene internet): abrirla en el navegador integrado, ponerle tamaño de
-  ventana 600×900 con la imagen a 600×900 fija, y hacer dos `zoom` (mitad de arriba y de abajo) a escala 1: las capturas se
-  guardan en /tmp/claude-tool-results/… y se unen con PIL. (La descarga a Descargas funcionó un día y otro no.)
+  ventana 600×900 con la imagen a 600×900 fija, y hacer un `screenshot` a escala 1 (sale a 600×900 exacto y se guarda en
+  /tmp/claude-tool-results/…). OJO: el `zoom` por mitades falló el 12/12 (la mitad de arriba salió ampliada y no casaba). (La descarga a Descargas funcionó un día y otro no.)
 - Cuando Lemulte solo da porcentaje y fecha, actualizar `porcentaje` y `fecha` sin añadir novedades.
 - Revisión pendiente para una posible V1.1 de Conception PLUS (se le avisó): en las capturas siguen en inglés
   la pantalla de misiones (QUEST INFORMATION, CONDITIONS, REWARD, MONEY, NEW), la imagen del tutorial de
