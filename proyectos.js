@@ -10,15 +10,6 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  {
-    juego: "Lost Dimension",
-    plataforma: "PC · STEAM",
-    steam: 626600,
-    porcentaje: 0,
-    estado: "Empezando",
-    fecha: "2026-12-06",
-    novedades: []
-  }
 ];
 
 /* PENDIENTES

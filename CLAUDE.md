@@ -38,7 +38,7 @@ Estructura de una tarjeta (copiar una existente):
   - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
 - `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
 
-Slugs actuales: `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -87,16 +87,17 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (traspaso del 6/12/2026)
+## Estado actual (actualizado el 12/12/2026)
 
-- **11 traducciones terminadas.** Orden (más reciente primero): Monark (V1.0, 06/12/2026, PC · Steam, appid 1539620,
+- **12 traducciones terminadas.** Orden (más reciente primero): Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
+  5 capturas, nota "Sin traducir a propósito") → Monark (V1.0, 06/12/2026, PC · Steam, appid 1539620,
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" lo llevan Monark, Conception II y Neptunia (Lemulte no ha dicho aún si quitarlo de las dos últimas).
+  "¡Nuevo!" lo llevan Lost Dimension, Monark, Conception II y Neptunia (Lemulte no ha dicho aún si quitarlo de las antiguas).
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: Lost Dimension — PC · Steam (appid 626600) — 0 % — Empezando — 06/12/2026 (no es pedido).
+- **En desarrollo**: vacío (Lost Dimension terminado el 12/12). Sale el aviso "Próximamente, nuevos proyectos".
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → Utawarerumono: Past and Present Rediscovered (appid 4264260), estado "En revisión".
   "Mis pendientes" vacío.
