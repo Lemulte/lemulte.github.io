@@ -10,6 +10,17 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
+  {
+    juego: "Utawarerumono: Past and Present Rediscovered",
+    plataforma: "PC · STEAM",
+    steam: 4264260,
+    img: "https://shared.steamstatic.com/store_item_assets/steam/apps/4264260/e70bcad7912fecea749772dd58368b2879176034/header.jpg",
+    porcentaje: 20,
+    estado: "Traduciendo",
+    fecha: "2026-12-12",
+    pedido: true,
+    novedades: []
+  }
 ];
 
 /* PENDIENTES
@@ -18,8 +29,6 @@ const EN_DESARROLLO = [
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
   comunidad: [
-    { juego: "Utawarerumono: Past and Present Rediscovered", plataforma: "PC · STEAM", estado: "En revisión", steam: 4264260,
-      img: "https://shared.steamstatic.com/store_item_assets/steam/apps/4264260/e70bcad7912fecea749772dd58368b2879176034/header.jpg" }
   ],
   mios: []
 };

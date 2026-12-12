@@ -97,10 +97,10 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Lost Dimension); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: vacío (Lost Dimension terminado el 12/12). Sale el aviso "Próximamente, nuevos proyectos".
+- **En desarrollo**: Utawarerumono: Past and Present Rediscovered — PC · Steam (appid 4264260, con `img`) — 20 % — Traduciendo —
+  12/12/2026 — pedido por la comunidad (pasó de Pendientes a En desarrollo el 12/12).
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → Utawarerumono: Past and Present Rediscovered (appid 4264260), estado "En revisión".
-  "Mis pendientes" vacío.
+- **Pendientes**: vacío (comunidad y "Mis pendientes").
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
   Hechos: Neptunia, Conception II, Monark, Lost Dimension. Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
