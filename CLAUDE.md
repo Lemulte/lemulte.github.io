@@ -94,7 +94,7 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" lo llevan Lost Dimension, Monark, Conception II y Neptunia (Lemulte no ha dicho aún si quitarlo de las antiguas).
+  "¡Nuevo!" solo lo lleva el último juego terminado (Lost Dimension); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
 - **En desarrollo**: vacío (Lost Dimension terminado el 12/12). Sale el aviso "Próximamente, nuevos proyectos".
