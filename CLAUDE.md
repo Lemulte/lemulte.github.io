@@ -87,7 +87,7 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 12/12/2026)
+## Estado actual (actualizado el 13/12/2026)
 
 - **12 traducciones terminadas.** Orden (más reciente primero): Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
   5 capturas, nota "Sin traducir a propósito") → Monark (V1.0, 06/12/2026, PC · Steam, appid 1539620,
@@ -97,10 +97,11 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Lost Dimension); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: Utawarerumono: Past and Present Rediscovered — PC · Steam (appid 4264260, con `img`) — 20 % — Traduciendo —
-  12/12/2026 — pedido por la comunidad (pasó de Pendientes a En desarrollo el 12/12).
+- **En desarrollo**: Utawarerumono: Past and Present Rediscovered — PC · Steam (appid 4264260, con `img`) — 45 % — Traduciendo —
+  13/12/2026 — pedido por la comunidad (pasó de Pendientes a En desarrollo el 12/12).
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: vacío (comunidad y "Mis pendientes").
+- **Pendientes**: comunidad → Super Robot Wars V (appid 1031500), Super Robot Wars X (1031510) y Super Robot Wars 30 (898750),
+  los tres PC · Steam, estado "En revisión" (añadidos el 13/12/2026). "Mis pendientes": vacío.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
   Hechos: Neptunia, Conception II, Monark, Lost Dimension. Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads

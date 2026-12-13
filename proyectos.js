@@ -15,9 +15,9 @@ const EN_DESARROLLO = [
     plataforma: "PC · STEAM",
     steam: 4264260,
     img: "https://shared.steamstatic.com/store_item_assets/steam/apps/4264260/e70bcad7912fecea749772dd58368b2879176034/header.jpg",
-    porcentaje: 20,
+    porcentaje: 45,
     estado: "Traduciendo",
-    fecha: "2026-12-12",
+    fecha: "2026-12-13",
     pedido: true,
     novedades: []
   }
@@ -29,6 +29,9 @@ const EN_DESARROLLO = [
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
   comunidad: [
+    { juego: "Super Robot Wars V", plataforma: "PC · STEAM", estado: "En revisión", steam: 1031500 },
+    { juego: "Super Robot Wars X", plataforma: "PC · STEAM", estado: "En revisión", steam: 1031510 },
+    { juego: "Super Robot Wars 30", plataforma: "PC · STEAM", estado: "En revisión", steam: 898750 }
   ],
   mios: []
 };
