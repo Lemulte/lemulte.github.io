@@ -121,8 +121,8 @@ Ya está activado. Campos: correo (para responder), motivo, juego, mensaje, preg
 El botón "Pedir un juego" de Pendientes rellena el motivo "Petición de un juego".
 
 ## Redes
-En `script.js`, objeto `REDES` (instagram, x, discord, youtube). Los vacíos no se muestran.
-Instagram: https://www.instagram.com/lemulte/ · Ko-fi: https://ko-fi.com/lemulte · Correo: lemulte@gmail.com
+En `script.js`, objeto `REDES` (instagram, facebook, x, discord, youtube). Los vacíos no se muestran.
+Instagram: https://www.instagram.com/lemulte/ · Facebook: https://www.facebook.com/Lemulte · X: https://x.com/Lemulte · Ko-fi: https://ko-fi.com/lemulte · Correo: lemulte@gmail.com
 
 ## Cómo trabajar
 1. `git pull` antes de tocar nada.

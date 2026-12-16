@@ -5,12 +5,13 @@
    ========================================================= */
 const REDES = {
   instagram: "https://www.instagram.com/lemulte/",
-  x: "",
+  facebook: "https://www.facebook.com/Lemulte",
+  x: "https://x.com/Lemulte",
   discord: "",
   youtube: ""
 };
 
-const NOMBRES = { instagram: "Instagram", x: "X / Twitter", discord: "Discord", youtube: "YouTube" };
+const NOMBRES = { instagram: "Instagram", facebook: "Facebook", x: "X / Twitter", discord: "Discord", youtube: "YouTube" };
 
 // Pinta los enlaces de redes en "Sobre Lemulte" y en el pie de página
 document.querySelectorAll('.social-slot').forEach(slot => {
