@@ -209,6 +209,11 @@ if (form) {
     setTimeout(() => form.juego.focus(), 500);
   }));
   const status = form.querySelector('.form-status');
+  if (new URLSearchParams(location.search).get('peticion') === 'enviada') {
+    status.textContent = '¡Petición enviada! Muchas gracias. Te llegará un correo de confirmación (mira también en spam) y puedes seguir su estado aquí, en la web.';
+    status.classList.add('ok');
+    history.replaceState(null, '', location.pathname + '#contacto');
+  }
   form.addEventListener('submit', async e => {
     e.preventDefault();
     status.className = 'form-status';
@@ -226,8 +231,18 @@ if (form) {
         _replyto: email, _template: 'table', _captcha: 'false',
         email: email, Motivo: form.motivo.value, Juego: juego, Mensaje: mensaje
       };
-      /* Respuesta automática solo para las peticiones de juegos (FormSubmit la manda al campo "email") */
-      if (esPeticion) datos._autoresponse = RESPUESTA_PETICION.replace('{juego}', juego);
+      /* Peticiones de juegos: FormSubmit solo manda la respuesta automática con un envío normal
+         (no AJAX) y con su comprobación anti-robots activada. Se pasa por su página y vuelve a la web. */
+      if (esPeticion) {
+        delete datos._captcha;
+        datos._autoresponse = RESPUESTA_PETICION.replace('{juego}', juego);
+        datos._next = location.origin + location.pathname + '?peticion=enviada#contacto';
+        const f = document.createElement('form');
+        f.method = 'POST'; f.action = `https://formsubmit.co/${CORREO}`; f.style.display = 'none';
+        Object.entries(datos).forEach(([k, v]) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; f.appendChild(i); });
+        document.body.appendChild(f); f.submit();
+        return;
+      }
       const r = await fetch(`https://formsubmit.co/ajax/${CORREO}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

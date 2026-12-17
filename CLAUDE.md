@@ -122,6 +122,9 @@ El botón "Pedir un juego" de Pendientes rellena el motivo "Petición de un jueg
 **Respuesta automática** (desde el 17/12/2026): solo cuando el motivo es "Petición de un juego", se manda `_autoresponse`
 con el texto de `RESPUESTA_PETICION` (en `script.js`, `{juego}` se cambia por el título). FormSubmit la envía al campo `email`
 (por eso el correo se manda como `email`, no `Correo`). Para cambiar el texto, editar esa constante.
+OJO: FormSubmit **no** manda la respuesta automática por AJAX ni con `_captcha: false`. Por eso las peticiones se envían
+con un formulario normal (pasan por la página anti-robots de FormSubmit) y vuelven con `_next` a `?peticion=enviada#contacto`,
+donde se muestra el aviso de enviado. Los demás motivos siguen por AJAX. El 17/12/2026 FormSubmit dio "Server Error" un rato.
 
 ## Redes
 En `script.js`, objeto `REDES` (instagram, facebook, x, discord, youtube). Los vacíos no se muestran.
