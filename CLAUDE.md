@@ -116,15 +116,15 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
 - Imágenes ya hechas para Instagram antes de estos chats: portadas verticales 1080×1920 de los 8 primeros juegos y carruseles.
 
 ## Contacto
-Formulario en `#contacto` que envía por AJAX a **FormSubmit** (`https://formsubmit.co/ajax/lemulte@gmail.com`).
-Ya está activado. Campos: correo (para responder), motivo, juego, mensaje, pregunta anti-robots y campo trampa `_honey`.
+Formulario en `#contacto` que envía con **EmailJS** (desde el 17/12/2026; antes FormSubmit, que fallaba).
+Cuenta de Lemulte en dashboard.emailjs.com (plan gratis: 200 envíos/mes; cada petición gasta 2: aviso + respuesta).
+Datos en `script.js`, objeto `EMAILJS`: publicKey `em8M47BlLLykPMJFX`, servicio Gmail `service_0grl92n`,
+plantilla `template_fffcr3o` ("Contact Us": el aviso que le llega a Lemulte; params name, email, title, message)
+y `template_kk7j0jn` ("Auto-Reply": respuesta automática a `{{email}}`, asunto "Gracias por tu petición de {{title}}").
+La respuesta automática solo se manda si el motivo es "Petición de un juego". Su texto se edita en EmailJS (Code Editor).
+Campos: correo, motivo, juego, mensaje, pregunta anti-robots y campo trampa `_honey`.
 El botón "Pedir un juego" de Pendientes rellena el motivo "Petición de un juego".
-**Respuesta automática** (desde el 17/12/2026): solo cuando el motivo es "Petición de un juego", se manda `_autoresponse`
-con el texto de `RESPUESTA_PETICION` (en `script.js`, `{juego}` se cambia por el título). FormSubmit la envía al campo `email`
-(por eso el correo se manda como `email`, no `Correo`). Para cambiar el texto, editar esa constante.
-OJO: FormSubmit **no** manda la respuesta automática por AJAX ni con `_captcha: false`. Por eso las peticiones se envían
-con un formulario normal (pasan por la página anti-robots de FormSubmit) y vuelven con `_next` a `?peticion=enviada#contacto`,
-donde se muestra el aviso de enviado. Los demás motivos siguen por AJAX. El 17/12/2026 FormSubmit dio "Server Error" un rato.
+Si EmailJS da error 412 de Gmail: reconectar la cuenta en Email Services marcando "Enviar correo en tu nombre".
 
 ## Redes
 En `script.js`, objeto `REDES` (instagram, facebook, x, discord, youtube). Los vacíos no se muestran.
