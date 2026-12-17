@@ -15,9 +15,9 @@ const EN_DESARROLLO = [
     plataforma: "PC · STEAM",
     steam: 4264260,
     img: "https://shared.steamstatic.com/store_item_assets/steam/apps/4264260/e70bcad7912fecea749772dd58368b2879176034/header.jpg",
-    porcentaje: 45,
+    porcentaje: 90,
     estado: "Traduciendo",
-    fecha: "2026-12-13",
+    fecha: "2026-12-17",
     pedido: true,
     novedades: []
   }

@@ -182,6 +182,20 @@ document.querySelectorAll('.pending-grid').forEach(grid => {
    de FormSubmit para "Activar": púlsalo y desde entonces llegan solos.
    ========================================================= */
 const CORREO = 'lemulte@gmail.com';
+/* Respuesta automática que reciben quienes piden un juego. {juego} se cambia por el título que escriban. */
+const RESPUESTA_PETICION = `¡Hola!
+
+Muchas gracias por pedir «{juego}» y por tu interés en mis traducciones. De verdad, agradezco mucho tu apoyo.
+
+He recibido tu petición y la tendré en cuenta. Puedes seguir su estado en la web, https://lemulte.github.io:
+· En «Pendientes» verás si la estoy estudiando o revisando.
+· Si me pongo con ella, pasará a «En desarrollo», con su porcentaje de progreso.
+· Y cuando esté terminada, aparecerá en «Traducciones» con su enlace de descarga.
+
+Este es un mensaje automático, pero leo todas las peticiones.
+
+¡Un saludo!
+Lemulte`;
 const form = document.getElementById('contact-form');
 if (form) {
   const dl = document.getElementById('lista-juegos');
@@ -206,20 +220,24 @@ if (form) {
     if (form._honey.value) return;
     const btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Enviando…';
     try {
+      const esPeticion = form.motivo.value === 'Petición de un juego';
+      const datos = {
+        _subject: `[Lemulte] ${form.motivo.value} — ${juego}`,
+        _replyto: email, _template: 'table', _captcha: 'false',
+        email: email, Motivo: form.motivo.value, Juego: juego, Mensaje: mensaje
+      };
+      /* Respuesta automática solo para las peticiones de juegos (FormSubmit la manda al campo "email") */
+      if (esPeticion) datos._autoresponse = RESPUESTA_PETICION.replace('{juego}', juego);
       const r = await fetch(`https://formsubmit.co/ajax/${CORREO}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          _subject: `[Lemulte] ${form.motivo.value} — ${juego}`,
-          _replyto: email, _template: 'table', _captcha: 'false',
-          Correo: email, Motivo: form.motivo.value, Juego: juego, Mensaje: mensaje
-        })
+        body: JSON.stringify(datos)
       });
       const data = await r.json().catch(() => ({}));
       if (/activat/i.test(data.message || '')) { status.textContent = 'El formulario aún no está activado. Si eres Lemulte, revisa tu Gmail y pulsa «Activate Form».'; status.classList.add('err'); return; }
       if (!r.ok || data.success === 'false' || data.success === false) throw new Error(data.message || r.status);
       form.reset(); nuevaPregunta();
-      status.textContent = '¡Mensaje enviado! Te responderé a tu correo lo antes posible.'; status.classList.add('ok');
+      status.textContent = esPeticion ? '¡Petición enviada! Muchas gracias. Te llegará un correo de confirmación y puedes seguir su estado aquí, en la web.' : '¡Mensaje enviado! Te responderé a tu correo lo antes posible.'; status.classList.add('ok');
     } catch (err) {
       status.innerHTML = 'No se ha podido enviar. Escríbeme directamente a <a href="mailto:' + CORREO + '">' + CORREO + '</a>.'; status.classList.add('err');
     } finally { btn.disabled = false; btn.textContent = 'Enviar mensaje'; }
