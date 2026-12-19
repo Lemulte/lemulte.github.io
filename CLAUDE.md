@@ -61,7 +61,7 @@ const EN_DESARROLLO = [
 const PENDIENTES = { comunidad: [ { juego, plataforma, estado, steam } ], mios: [ ... ] };
 ```
 - estados en desarrollo: Empezando, Traduciendo, Revisando, Probando, Casi listo, Completo (100 % → barra verde).
-- estados en pendientes: Pedido, En estudio, En revisión, Próximamente, Traduciendo.
+- estados en pendientes: Pedido, En estudio, En revisión, Próximamente, Siguiente proyecto, Traduciendo.
 - `fecha` se muestra como "Actualizado el DD/MM/AAAA"; `pedido: true` muestra "★ Pedido por la comunidad".
 - Si `novedades` está vacío no sale la caja de novedades.
 - `img` (opcional, en ambos): dirección exacta de la imagen. Los juegos nuevos de Steam (p. ej. Utawarerumono)
@@ -99,9 +99,11 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Utawarerumono); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: vacío (Utawarerumono se terminó el 19/12/2026). Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → Super Robot Wars V (appid 1031500), Super Robot Wars X (1031510) y Super Robot Wars 30 (898750),
-  los tres PC · Steam, estado "En revisión" (añadidos el 13/12/2026). "Mis pendientes": vacío.
+- **En desarrollo**: Spirit Hunter: Death Mark (PC · Steam, appid 980830), 30 %, "Traduciendo", pedido por la comunidad (añadido el 19/12/2026).
+  Los porcentajes admiten decimales y se muestran con coma.
+- **Pendientes**: comunidad → Spirit Hunter: NG (appid 1100430, estado "Siguiente proyecto": va justo después de Death Mark)
+  y Spirit Hunter: Death Mark II (appid 2080800, "Pedido"), ambos PC · Steam (19/12/2026). Los Super Robot Wars se quitaron el 19/12.
+  "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
   Hechos: Neptunia, Conception II, Monark, Lost Dimension, Utawarerumono (19/12; en juegos nuevos de Steam la vertical

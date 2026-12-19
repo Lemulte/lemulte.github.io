@@ -156,7 +156,7 @@ document.querySelectorAll('.project-card').forEach(async card => {
 });
 
 
-const ESTADOS = { 'Pedido': 'st-pedido', 'En estudio': 'st-estudio', 'En revisión': 'st-estudio', 'Próximamente': 'st-estudio', 'Traduciendo': 'st-traduciendo' };
+const ESTADOS = { 'Pedido': 'st-pedido', 'En estudio': 'st-estudio', 'En revisión': 'st-estudio', 'Próximamente': 'st-estudio', 'Siguiente proyecto': 'st-traduciendo', 'Traduciendo': 'st-traduciendo' };
 document.querySelectorAll('.pending-grid').forEach(grid => {
   const lista = PENDIENTES[grid.dataset.list] || [];
   if (!lista.length) {

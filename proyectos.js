@@ -10,17 +10,18 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
+  { juego: "Spirit Hunter: Death Mark", plataforma: "PC · STEAM", steam: 980830, porcentaje: 30, estado: "Traduciendo", fecha: "2026-12-19", pedido: true,
+    novedades: [] }
 ];
 
 /* PENDIENTES
-   estado: "Pedido", "En estudio", "En revisión", "Próximamente" o "Traduciendo"
+   estado: "Pedido", "En estudio", "En revisión", "Próximamente", "Siguiente proyecto" o "Traduciendo"
    img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
   comunidad: [
-    { juego: "Super Robot Wars V", plataforma: "PC · STEAM", estado: "En revisión", steam: 1031500 },
-    { juego: "Super Robot Wars X", plataforma: "PC · STEAM", estado: "En revisión", steam: 1031510 },
-    { juego: "Super Robot Wars 30", plataforma: "PC · STEAM", estado: "En revisión", steam: 898750 }
+    { juego: "Spirit Hunter: NG", plataforma: "PC · STEAM", estado: "Siguiente proyecto", steam: 1100430 },
+    { juego: "Spirit Hunter: Death Mark II", plataforma: "PC · STEAM", estado: "Pedido", steam: 2080800 }
   ],
   mios: []
 };
