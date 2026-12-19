@@ -38,7 +38,7 @@ Estructura de una tarjeta (copiar una existente):
   - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
 - `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
 
-Slugs actuales: `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -87,19 +87,19 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 17/12/2026)
+## Estado actual (actualizado el 19/12/2026)
 
-- **12 traducciones terminadas.** Orden (más reciente primero): Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
+- **13 traducciones terminadas.** Orden (más reciente primero): Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
+  PC · Steam, appid 4264260, 4 capturas, nota "Sin traducir a propósito"; portada enlazada de Steam con código en la ruta:
+  `.../apps/4264260/22ce513584b0b8eebe23138b4a700af0c523936a/capsule_616x353.jpg`) → Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
   5 capturas, nota "Sin traducir a propósito") → Monark (V1.0, 06/12/2026, PC · Steam, appid 1539620,
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 (V1.1, enlace puesto el 16/12) → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" solo lo lleva el último juego terminado (Lost Dimension); al añadir uno nuevo se le quita al anterior.
+  "¡Nuevo!" solo lo lleva el último juego terminado (Utawarerumono); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: Utawarerumono: Past and Present Rediscovered — PC · Steam (appid 4264260, con `img`) — 90 % — Traduciendo —
-  17/12/2026 — pedido por la comunidad (pasó de Pendientes a En desarrollo el 12/12).
-  Los porcentajes admiten decimales y se muestran con coma.
+- **En desarrollo**: vacío (Utawarerumono se terminó el 19/12/2026). Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → Super Robot Wars V (appid 1031500), Super Robot Wars X (1031510) y Super Robot Wars 30 (898750),
   los tres PC · Steam, estado "En revisión" (añadidos el 13/12/2026). "Mis pendientes": vacío.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
