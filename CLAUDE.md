@@ -26,7 +26,7 @@ y sube los cambios. Habla con él en español, de forma cercana y sin tecnicismo
 
 Cada juego es un `<article class="project-card" data-platform="pc|ps2">`. Desde el 20/12/2026 las terminadas van
 **por secciones** (`.project-group`): **PC** con dos subsecciones (`.project-subgroup`): "★ Pedidos por la comunidad"
-(Utawarerumono, Lost Dimension, Monark) y "Otras traducciones"; y **PlayStation 2**. Cada una tiene su `.project-grid`.
+(Utawarerumono, Lost Dimension, Monark) y "Mis traducciones"; y **PlayStation 2**. Cada una tiene su `.project-grid`.
 Un juego nuevo va el primero de SU subsección (pedido por la comunidad o no: preguntarle si no lo dice).
 Dentro de cada una, la más reciente va **la primera**. Los filtros Todos/PC/PS2 ocultan también las secciones. Contadores, números de portada
 y filtros se calculan solos.
