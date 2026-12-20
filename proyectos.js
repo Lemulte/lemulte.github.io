@@ -22,9 +22,9 @@ const PENDIENTES = {
   comunidad: [
     { juego: "Spirit Hunter: NG", plataforma: "PC · STEAM", estado: "Siguiente proyecto", steam: 1100430 },
     { juego: "Spirit Hunter: Death Mark II", plataforma: "PC · STEAM", estado: "Pedido", steam: 2080800 },
-    { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", estado: "Pedido", steam: 1570510 },
-    { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · STEAM", estado: "Pedido", steam: 1236780 },
-    { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · STEAM", estado: "Pedido", steam: 333980 }
+    { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", estado: "En revisión", steam: 1570510 },
+    { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · STEAM", estado: "En revisión", steam: 1236780 },
+    { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · STEAM", estado: "En revisión", steam: 333980 }
   ],
   mios: []
 };

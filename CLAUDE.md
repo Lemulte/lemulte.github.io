@@ -105,7 +105,7 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
 - **En desarrollo**: Spirit Hunter: Death Mark (PC · Steam, appid 980830), 45 % (20/12/2026), "Traduciendo", pedido por la comunidad (añadido el 19/12/2026).
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → Spirit Hunter: NG (appid 1100430, estado "Siguiente proyecto": va justo después de Death Mark)
-  y Spirit Hunter: Death Mark II (appid 2080800, "Pedido"), ambos PC · Steam (19/12/2026); el 20/12 se añadieron como "Pedido":
+  y Spirit Hunter: Death Mark II (appid 2080800, "Pedido"), ambos PC · Steam (19/12/2026); el 20/12 se añadieron (estado "En revisión"):
   Undernauts: Labyrinth of Yomi (1570510), AKIBA'S TRIP: Hellbound & Debriefed (1236780) y AKIBA'S TRIP: Undead & Undressed (333980). Los Super Robot Wars se quitaron el 19/12.
   "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
