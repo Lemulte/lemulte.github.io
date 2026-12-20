@@ -58,8 +58,11 @@ document.querySelectorAll('.filter').forEach(button => {
     document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
     button.classList.add('active');
     cards.forEach(card => { card.hidden = f !== 'todos' && card.dataset.platform !== f; });
+    document.querySelectorAll('.project-group').forEach(g => { g.hidden = f !== 'todos' && g.dataset.group !== f; });
   });
 });
+// Secciones de terminadas (PC / PS2): número de juegos de cada una
+document.querySelectorAll('.project-group').forEach(g => { const c = g.querySelector('.group-count'); if (c) c.textContent = pad(g.querySelectorAll('.project-card').length); });
 document.querySelectorAll('.count-total').forEach(el => el.textContent = cards.length);
 document.querySelectorAll('.cover-number').forEach((el, i) => el.textContent = pad(i + 1));
 

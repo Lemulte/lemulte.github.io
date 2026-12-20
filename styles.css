@@ -118,3 +118,6 @@ body{overflow-x:clip}
 .dev-meta{margin:12px 0 0;display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12px;color:#9a9497}
 .dev-request{color:#e8c46a;font-weight:700;letter-spacing:.5px}
 .cover-neptunia{background:radial-gradient(circle at 60% 35%,#8a5cc4,#33204d 58%,#110d17)}.cover-neptunia strong{font-size:40px}
+
+/* Terminadas agrupadas por plataforma y pedidos de la comunidad */
+.project-group{margin-top:34px}.project-group[hidden]{display:none}.group-title{font:800 34px 'Barlow Condensed';letter-spacing:1px;color:#f3f1f0;margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid #e12a35;display:flex;align-items:baseline;gap:12px}.group-count{font:700 14px 'Barlow Condensed';color:#e45a64;letter-spacing:1px}.project-subgroup{margin:0 0 34px}.project-subgroup:last-child{margin-bottom:0}.subgroup-title{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#cfcbcc;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid #2b272d}

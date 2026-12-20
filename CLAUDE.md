@@ -24,8 +24,11 @@ y sube los cambios. Habla con él en español, de forma cercana y sin tecnicismo
 
 ## Traducciones terminadas (tarjetas en `index.html`)
 
-Cada juego es un `<article class="project-card" data-platform="pc|ps2">` dentro de la
-rejilla de traducciones. La más reciente va **la primera**. Contadores, números de portada
+Cada juego es un `<article class="project-card" data-platform="pc|ps2">`. Desde el 20/12/2026 las terminadas van
+**por secciones** (`.project-group`): **PC** con dos subsecciones (`.project-subgroup`): "★ Pedidos por la comunidad"
+(Utawarerumono, Lost Dimension, Monark) y "Otras traducciones"; y **PlayStation 2**. Cada una tiene su `.project-grid`.
+Un juego nuevo va el primero de SU subsección (pedido por la comunidad o no: preguntarle si no lo dice).
+Dentro de cada una, la más reciente va **la primera**. Los filtros Todos/PC/PS2 ocultan también las secciones. Contadores, números de portada
 y filtros se calculan solos.
 
 Estructura de una tarjeta (copiar una existente):
@@ -87,7 +90,7 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 19/12/2026)
+## Estado actual (actualizado el 20/12/2026)
 
 - **13 traducciones terminadas.** Orden (más reciente primero): Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
   PC · Steam, appid 4264260, 4 capturas, nota "Sin traducir a propósito"; portada enlazada de Steam con código en la ruta:
@@ -99,10 +102,11 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Utawarerumono); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: Spirit Hunter: Death Mark (PC · Steam, appid 980830), 30 %, "Traduciendo", pedido por la comunidad (añadido el 19/12/2026).
+- **En desarrollo**: Spirit Hunter: Death Mark (PC · Steam, appid 980830), 45 % (20/12/2026), "Traduciendo", pedido por la comunidad (añadido el 19/12/2026).
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → Spirit Hunter: NG (appid 1100430, estado "Siguiente proyecto": va justo después de Death Mark)
-  y Spirit Hunter: Death Mark II (appid 2080800, "Pedido"), ambos PC · Steam (19/12/2026). Los Super Robot Wars se quitaron el 19/12.
+  y Spirit Hunter: Death Mark II (appid 2080800, "Pedido"), ambos PC · Steam (19/12/2026); el 20/12 se añadieron como "Pedido":
+  Undernauts: Labyrinth of Yomi (1570510), AKIBA'S TRIP: Hellbound & Debriefed (1236780) y AKIBA'S TRIP: Undead & Undressed (333980). Los Super Robot Wars se quitaron el 19/12.
   "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
