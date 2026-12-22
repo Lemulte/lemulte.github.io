@@ -111,7 +111,8 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
-  Hechos: Neptunia, Conception II, Monark, Lost Dimension, Utawarerumono (19/12; en juegos nuevos de Steam la vertical
+  Hechos: Neptunia, Conception II, Monark, Lost Dimension, Death Mark (22/12: su vertical de Steam `portrait.png` es solo la cabecera
+  sobre un degradado, así que la portada se hizo con `capsule_616x353` centrada sobre su fondo difuminado), Utawarerumono (19/12; en juegos nuevos de Steam la vertical
   se saca con la API IStoreBrowseService/GetItems include_assets → `library_capsule_2x`, que lleva código en la ruta). Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
   (carpeta ya concedida en ese chat; en uno nuevo hay que pedir acceso).
   Cómo conseguir la portada de Steam (el entorno no tiene internet): abrirla en el navegador integrado, ponerle tamaño de
