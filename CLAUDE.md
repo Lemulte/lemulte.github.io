@@ -47,6 +47,9 @@ Campos de cada entrada (clave = slug):
   `notas` (HTML `<p class="translated-note"><b>Sin traducir a propósito:</b> …</p>`), `novedades` (opcional:
   [{`titulo`: "Novedades de la V2", `html`: con `<p class="changes-title">` y listas}]), `cambios` (opcional: frases
   cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador).
+- `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
+  traducidas"}] (3 o 4 queda mejor). Sin cifras todavía: Death Mark, Utawarerumono, Lost Dimension, Monark y Dragon Star
+  Varnir (pedírselas a Lemulte: líneas/frases, imágenes retocadas, letras añadidas a la fuente…).
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
   `distribuye`, `lanzamiento`, `fecha` (de la traducción, DD/MM/AAAA), `steam` (appid).
 
@@ -155,6 +158,8 @@ En `script.js`, objeto `REDES` (instagram, facebook, x, discord, youtube). Los v
 Instagram: https://www.instagram.com/lemulte/ · Facebook: https://www.facebook.com/Lemulte · X: https://x.com/Lemulte · Ko-fi: https://ko-fi.com/lemulte · Correo: lemulte@gmail.com
 
 ## Cómo trabajar
+0. **Siempre ejecutar `python3 tools/fichas.py` antes de subir** (también tras tocar `proyectos.js`, `styles.css`,
+   `script.js` o `ficha.js`): pone `?v=…` a esos archivos en las páginas para que el navegador no use versiones viejas.
 1. `git pull` antes de tocar nada.
 2. Editar y **probar** en local con Playwright + Chrome (`/usr/bin/google-chrome`), en escritorio (1280) y móvil (390):
    sin errores de consola, sin scroll horizontal, contadores correctos. En local no hay internet:

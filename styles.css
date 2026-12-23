@@ -150,3 +150,5 @@ body{overflow-x:clip}
 .game-card h3{font-size:16px;line-height:1.3;margin:12px 0 8px;transition:color .2s}.game-card:hover h3{color:#ff5b65}
 .game-desc{color:#a9a4a6;font-size:12.5px;line-height:1.6;margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .game-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:11px}.game-foot .status{color:#5ed38a;font-weight:700}.game-ver{font-size:11px;color:#8f8a8d;font-weight:600}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.cifra{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:4px;padding:20px 22px}.cifra b{display:block;font:800 40px/1 'Barlow Condensed',sans-serif;color:#ff4a55;letter-spacing:.5px}.cifra span{display:block;color:#bdb8ba;font-size:13.5px;line-height:1.5;margin-top:10px}
+@media(max-width:560px){.cifras{grid-template-columns:1fr 1fr;gap:10px}.cifra{padding:16px}.cifra b{font-size:32px}}

@@ -13,6 +13,8 @@ import html, json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = 'https://lemulte.github.io'
 os.chdir(RAIZ)
+import hashlib
+VER = hashlib.md5(open('styles.css','rb').read()+open('script.js','rb').read()+open('ficha.js','rb').read()).hexdigest()[:8]
 
 datos = json.load(open('tools/fichas.json', encoding='utf-8'))
 index = open('index.html', encoding='utf-8').read()
@@ -121,6 +123,13 @@ def ficha(t):
     error_url = '../index.html?motivo=error&juego=' + html.escape(re.sub(r'\s+', '+', titulo)) + '#contacto'
     comunidad = '<span class="pill pill-star">★ Pedido por la comunidad</span>' if t['comunidad'] else ''
     sinopsis = ''.join(f'<p>{esc(p)}</p>' for p in d['sinopsis'])
+    cifras = ''.join(f'<div class="cifra"><b>{esc(c["valor"])}</b><span>{esc(c["texto"])}</span></div>' for c in t.get('cifras', []))
+    seccion_cifras = f'''
+    <section class="ficha-section">
+      <h2>El juego y <em>la traducción</em></h2>
+      <div class="cifras">{cifras}</div>
+    </section>
+''' if cifras else ''
     seccion_galeria = f'''
     <section class="ficha-section" id="capturas">
       <h2>Capturas <em>en castellano</em></h2>
@@ -153,7 +162,7 @@ def ficha(t):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v={VER}">
 </head>
 <body class="ficha-page">
   <!-- Página generada con tools/fichas.py: no editar a mano (se sobrescribe). -->
@@ -179,7 +188,7 @@ def ficha(t):
     </section>
 
     <div class="ficha-strip">{tira_html}</div>
-
+{seccion_cifras}
     <section class="ficha-section ficha-two">
       <div>
         <h2>De qué <em>va</em></h2>
@@ -204,7 +213,7 @@ def ficha(t):
   </main>
 
 {PIE}
-  <script src="../ficha.js"></script>
+  <script src="../ficha.js?v={VER}"></script>
 </body>
 </html>
 '''
@@ -247,6 +256,9 @@ if cards['ps2']:
 nuevo_index = re.sub(r'(<!-- TARJETAS:INICIO[^>]*-->\n).*?(      <!-- TARJETAS:FIN -->)', lambda m: m.group(1) + bloque + m.group(2), index, flags=re.S)
 if nuevo_index == index and '<!-- TARJETAS:INICIO' not in index:
     sys.exit('No encuentro los marcadores TARJETAS en index.html')
+nuevo_index = re.sub(r'href="styles\.css(\?v=[^"]*)?"', f'href="styles.css?v={VER}"', nuevo_index)
+nuevo_index = re.sub(r'src="script\.js(\?v=[^"]*)?"', f'src="script.js?v={VER}"', nuevo_index)
+nuevo_index = re.sub(r'src="proyectos\.js(\?v=[^"]*)?"', f'src="proyectos.js?v={hashlib.md5(open("proyectos.js","rb").read()).hexdigest()[:8]}"', nuevo_index)
 open('index.html', 'w', encoding='utf-8').write(nuevo_index)
 
 # sitemap

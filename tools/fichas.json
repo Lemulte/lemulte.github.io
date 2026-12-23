@@ -142,7 +142,25 @@
       "Wake Archus llega a la academia de los Discípulos con la marca más poderosa jamás vista. Junto a siete heroínas, deberá unir su energía estelar con la de ellas para crear a los Hijos de las Estrellas, los compañeros que lucharán a su lado en las mazmorras."
     ],
     "traducido": "<ul><li><b>Todo el texto de la historia:</b> 25.623 líneas traducidas, el 100 % de los diálogos.</li><li><b>La historia principal completa,</b> de principio a fin, con el epílogo.</li><li><b>Los eventos de vínculo de las siete heroínas</b> (Ellie, Serina, Fuuko, Torri, Narika, Feene y Chloe), con sus cartas, regalos y reacciones.</li><li><b>Las escenas de los demás personajes</b> (Chlotz, Luce, Alec, Mark, Triche, la directora Ruby...), los Discípulos de la clase general y los consejos y charlas del mapa del mundo.</li><li><b>El historial de diálogos,</b> también traducido al español.</li><li><b>Menús, ajustes, avisos y confirmaciones,</b> guardado y carga, objetos, armas, armaduras, accesorios, regalos, habilidades, oficios, misiones del Gremio, laberintos, base de datos y sus descripciones.</li><li><b>Los textos dibujados como imágenes:</b><ul class='sublist'><li>El menú de título, el menú de combate (ATAQUE, HABILIDAD, OBJETOS, SÉPTIMA RÁFAGA, TÁCTICAS, HUIR...), los resultados (¡NUEVO NIVEL!, BOTÍN...), ¡VENTAJA!, ¡EMBOSCADA!, PUNTO DÉBIL, ATAQUE CRÍTICO, FALLO, ¡INTERCEPCIÓN!, RUPTURA DE ÉTER, FRACASO, CARGANDO...</li><li>Las pantallas de estado, equipo, oficios, tienda, guardado, base de datos, salas especiales, Unión de clase y Unión triple, los carteles de premio, las estaciones del año y el Indicador de vínculo.</li><li>Los 118 carteles con el nombre de cada lugar.</li><li>Las 91 pantallas de tutorial, redibujadas en español.</li></ul></li><li><b>Los vídeos con texto:</b> los subtítulos de las escenas animadas están en español, tanto con voces en inglés como en japonés.</li><li><b>Fuentes adaptadas</b> para incluir tildes, ñ, ¡ y ¿.</li></ul>",
-    "notas": "<p class=\"translated-note\">El español sustituye al inglés.</p>"
+    "notas": "<p class=\"translated-note\">El español sustituye al inglés.</p>",
+    "cifras": [
+      {
+        "valor": "25.623",
+        "texto": "líneas de texto traducidas"
+      },
+      {
+        "valor": "100 %",
+        "texto": "de los diálogos"
+      },
+      {
+        "valor": "118",
+        "texto": "carteles de lugares"
+      },
+      {
+        "valor": "91",
+        "texto": "pantallas de tutorial redibujadas"
+      }
+    ]
   },
   "hyperdimension-neptunia-rebirth3": {
     "titulo": "Hyperdimension Neptunia Re;Birth3 V Generation",
@@ -174,7 +192,25 @@
       "Corregido un fallo del instalador. La traducción no cambia."
     ],
     "traducido": "<ul><li><b>Todo el texto del juego:</b> 39.766 líneas traducidas en 558 guiones, el 100 % de los diálogos.</li><li><b>La historia principal completa,</b> del capítulo 1 al 10, con los finales y la ruta posterior al final de Regu y Bamo.</li><li><b>Los subeventos,</b> las escenas de combate, los episodios extra de la Nepstation (Concurso Millonep, Nep Revientacarteras...) y la Nueva partida +.</li><li><b>Todos los DLC:</b><ul class='sublist'><li>Los personajes invitados (Cybercon, Broccoli, MAGES., Falcom, Marvy, Tekken, Red, Cave y 5pb.).</li><li>IF y Compa, las idols de Vert y los Oráculos.</li><li>El examen de Vert, Frame Breaker, el mapa del tesoro, la Nepucación, las islas, Uzume, las falsas diosas...</li><li>Los mensajes de «DLC activado» al empezar la partida.</li></ul></li><li><b>Menús, ajustes, avisos y confirmaciones,</b> guardado y carga, asignación de teclas y el mensaje para salir del juego.</li><li><b>Objetos, armas, accesorios, habilidades,</b> mazmorras, misiones del Gremio, Planes y Remake, discos y chips de idea, Mazmorra ☆ de Stella, Lugares Perdidos, Nepupedia, museo, historial y blog, con sus descripciones.</li><li><b>Los textos dibujados como imágenes:</b> el menú de título, el menú de la ciudad (Tienda, Gremio, Desarrollo, Coliseo, Información, Museo), los títulos de los menús, los rótulos de capítulo, el mapa, el fin de partida, la Nepstation y los carteles animados (¡SUBIDA!, ¡VICTORIA!, ¡OCASIÓN DE HUIR!, GOLPES, DERROTA, ¡COMPLETADA!, JUEGO DIVINO, CARGANDO, PAUSA, SALTAR...).</li><li><b>Las 43 pantallas de ayuda,</b> redibujadas en español.</li><li><b>Los vídeos con texto:</b><ul class='sublist'><li>El prólogo «Gamindustri...», tanto con voces en inglés como en japonés (cada idioma de voz usa un vídeo distinto).</li><li>Los subtítulos de las escenas 3D del prólogo (con voces en japonés).</li></ul></li><li><b>Fuentes con tildes,</b> ñ, ¡ y ¿.</li></ul>",
-    "notas": "<p class=\"translated-note\">Los chistes, motes y formas de hablar se han adaptado al español en vez de traducirse literalmente: Histérisy y Chatarristy, la «Su Señoría» de Iris Heart, los «chu» de Warechu, Peashy llamando «Bert» a Vert y «Nuar» a Noire, los bebés IF y Compa hablando a media lengua...</p>"
+    "notas": "<p class=\"translated-note\">Los chistes, motes y formas de hablar se han adaptado al español en vez de traducirse literalmente: Histérisy y Chatarristy, la «Su Señoría» de Iris Heart, los «chu» de Warechu, Peashy llamando «Bert» a Vert y «Nuar» a Noire, los bebés IF y Compa hablando a media lengua...</p>",
+    "cifras": [
+      {
+        "valor": "39.766",
+        "texto": "líneas de texto traducidas"
+      },
+      {
+        "valor": "558",
+        "texto": "guiones"
+      },
+      {
+        "valor": "100 %",
+        "texto": "de los diálogos"
+      },
+      {
+        "valor": "43",
+        "texto": "pantallas de ayuda redibujadas"
+      }
+    ]
   },
   "conception-plus": {
     "titulo": "Conception PLUS: Maidens of the Twelve Stars",
@@ -202,7 +238,25 @@
       "Para volver a su mundo tendrá que salvar este con la ayuda de las doce Doncellas Estelares y de los Hijos de las Estrellas que nacen de su vínculo con ellas, mientras conoce a cada una y decide con quién quiere compartir su historia."
     ],
     "traducido": "<ul><li><b>Todo el texto del juego:</b> 46.780 líneas traducidas, el 100 % de los textos del catálogo del juego.</li><li><b>La historia principal completa,</b> desde la llegada a Granvania hasta el final, con todas las escenas de la Unión de clase y la Unión triple.</li><li><b>Las rutas de las 13 Doncellas Estelares,</b> con sus escenas, citas, salidas por estaciones, escenas de contacto y finales:<ul class='sublist'><li>Mahiru, Arie, Tarua, Lillith (y Lillie), Ruka, Femiruna, Mirei, Reone, Sue, Farun, Collette, Yuzuha y Alfie.</li></ul></li><li><b>Los mensajes por transmisión mágica</b> que te envían las Doncellas en los laberintos, sus encargos y sus reacciones a cada regalo.</li><li><b>Las clases de la academia</b> y las conversaciones del día a día.</li><li><b>Las escenas con Mana</b> y el resto de personajes secundarios.</li><li><b>Menús, ajustes, avisos y confirmaciones,</b> tutoriales y controles.</li><li><b>Objetos, armas, armaduras, accesorios, trajes y regalos,</b> con sus descripciones.</li><li><b>Misiones, encargos, habilidades, estados,</b> clases de los Niños Estelares, nombres de los laberintos y pisos, y todo lo relacionado con la Guardería.</li><li><b>Los textos dibujados como imágenes:</b> el menú de título, los menús y comandos de combate, la pantalla de resultados, los carteles de los 45 lugares de Granvania, los mapas de los laberintos, el mapa del mundo, los nombres del zodiaco, los avisos, las 103 páginas de tutorial y los 80 paneles de la ruleta de afinidad (Puntos de vínculo, Dinero, Humor), el cartel de cumpleaños («¡Feliz cumple!») y el logo de la Unión triple («Tri-Unión»).</li><li><b>El vídeo del prólogo</b> con la pantalla del móvil.</li></ul>",
-    "notas": "<p class=\"translated-note\">Los juegos de palabras y las formas de hablar de cada personaje se han adaptado al español en vez de traducirse literalmente: los chistes de pan de Collette, los «pez-sible» de Yuzuha, el vozarrón de sargento de Alfie...</p>"
+    "notas": "<p class=\"translated-note\">Los juegos de palabras y las formas de hablar de cada personaje se han adaptado al español en vez de traducirse literalmente: los chistes de pan de Collette, los «pez-sible» de Yuzuha, el vozarrón de sargento de Alfie...</p>",
+    "cifras": [
+      {
+        "valor": "46.780",
+        "texto": "líneas de texto traducidas"
+      },
+      {
+        "valor": "13",
+        "texto": "rutas de Doncellas Estelares"
+      },
+      {
+        "valor": "103",
+        "texto": "páginas de tutorial"
+      },
+      {
+        "valor": "45",
+        "texto": "carteles de lugares"
+      }
+    ]
   },
   "murders-on-the-yangtze-river": {
     "titulo": "Murders on the Yangtze River",
@@ -230,7 +284,17 @@
       "Por el camino se topa con crímenes llenos de giros que tendrá que resolver reuniendo pistas, interrogando a sospechosos y desmontando mentiras, al estilo de Ace Attorney, en un mundo dibujado con un precioso estilo de pintura a tinta."
     ],
     "traducido": "<ul><li><b>Todo el guion:</b> más de 19.500 líneas que incluyen la historia completa de todos los capítulos, los juicios, las deducciones, los interrogatorios, los comentarios al investigar y todos los finales.</li><li><b>El capítulo oculto,</b> que en la versión inglesa estaba en chino: se ha traducido directamente del chino (diálogos, pistas, nombres de fase y la pestaña «Cap. oculto»).</li><li><b>Frases sueltas</b> que la versión inglesa había dejado en chino en otros capítulos, también traducidas del original.</li><li><b>La colección:</b> personajes, objetos, lugares, antigüedades y hechos históricos, con sus descripciones.</li><li><b>El archivo de casos,</b> los logros del juego, los trajes, los créditos y los resúmenes de final de partida.</li><li><b>Menús, ajustes y avisos.</b></li><li><b>Las imágenes con texto,</b> rehechas en castellano con un estilo parecido al original:<ul class='sublist'><li>los títulos de cada caso,</li><li>los tutoriales de controles y del teléfono,</li><li>la receta y su versión ampliada,</li><li>los botones del menú principal,</li><li>el rótulo «CASO SIN CERRAR» del final malo, la etiqueta «Actual» de la selección de capítulos y la tarjeta del capítulo oculto.</li></ul></li><li><b>El vídeo de presentación (PV):</b> subtitulado en castellano en lugar del inglés.</li></ul>",
-    "notas": "<p class=\"translated-note\">Las fuentes inglesas del juego no tenían todas las letras del castellano. Se les han añadido á é í ó ú ñ ü ¿ ¡ « » (y sus mayúsculas) con un estilo a juego, así que todo se lee sin cuadraditos.</p>"
+    "notas": "<p class=\"translated-note\">Las fuentes inglesas del juego no tenían todas las letras del castellano. Se les han añadido á é í ó ú ñ ü ¿ ¡ « » (y sus mayúsculas) con un estilo a juego, así que todo se lee sin cuadraditos.</p>",
+    "cifras": [
+      {
+        "valor": "+19.500",
+        "texto": "líneas del guion"
+      },
+      {
+        "valor": "1",
+        "texto": "capítulo oculto traducido del chino"
+      }
+    ]
   },
   "caligula-effect-overdose": {
     "titulo": "The Caligula Effect: Overdose",
@@ -258,7 +322,21 @@
       "Pero esa felicidad es virtual. Cuando el protagonista se da cuenta de la verdad, se une a otros alumnos para formar el Go-Home Club y buscar la forma de volver a la realidad, o también puede ponerse del lado de quienes quieren mantener Mobius a toda costa."
     ],
     "traducido": "<ul><li><b>Toda la historia:</b> diálogos y escenas de la ruta del Go-Home Club y de la ruta Musician, los Character Episodes, las conversaciones de los alumnos y personajes secundarios y los finales.</li><li><b>Los mensajes de WIRE</b> (más de 2.600): chats de grupo y mensajes privados.</li><li><b>Los perfiles del Causality Link:</b> traumas, naturaleza, secretos, descripciones y la solución de cada Trauma Quest, además de los nombres genéricos de alumnos y personajes.</li><li><b>Los menús:</b> pantalla de título, opciones (generales, gráficos y controles), dificultad, guardar/cargar, estado, equipo, habilidades, objetos, tutoriales y Registros de Mobius.</li><li><b>Las descripciones:</b> habilidades, habilidades pasivas, efectos de combate, Stigmas, objetos valiosos, ropa, Trauma Quests, Enigmas, World Rewards (con sus historias) y tutoriales.</li><li><b>Los rangos de Afinidad</b> (Extraño, Conocido, Amigo, Amigo íntimo, Alma gemela).</li><li><b>Las imágenes con texto:</b> pantalla de título («Pulsa cualquier botón», dificultades), menú principal, pestañas de Equipo y de Tutoriales, ficha de perfil («Alivio», «Recompensa») y los 121 títulos de trauma de la ficha del Causality Link.</li><li><b>Los subtítulos</b> de los vídeos de la historia.</li></ul>",
-    "notas": ""
+    "notas": "",
+    "cifras": [
+      {
+        "valor": "+2.600",
+        "texto": "mensajes de WIRE"
+      },
+      {
+        "valor": "121",
+        "texto": "títulos de trauma"
+      },
+      {
+        "valor": "2",
+        "texto": "rutas: Go-Home Club y Musician"
+      }
+    ]
   },
   "caligula-effect-2": {
     "titulo": "The Caligula Effect 2",
@@ -290,7 +368,17 @@
       "Corregido un fallo del instalador. La traducción no cambia."
     ],
     "traducido": "<ul><li><b>Toda la historia:</b> los capítulos principales (prólogo y capítulos 1 a 8), las escenas y conversaciones durante la exploración, los Character Episodes y los finales.</li><li><b>Las conversaciones</b> con los alumnos y personajes secundarios y las misiones (peticiones de alumnos y misiones de grupo).</li><li><b>Los mensajes de WIRE</b> (más de 3.000): chats de grupo, mensajes privados y preguntas de conversación.</li><li><b>Los perfiles del Causality Link:</b> nombres genéricos de alumnos y personajes, traumas, perfiles e historias de fondo.</li><li><b>Los menús:</b> pantalla de título, opciones, guardar/cargar, estado, formación, equipo, habilidades, objetos, Stigmas, misiones, mapa urbano, tutoriales y mensajes del sistema.</li><li><b>Las descripciones:</b> habilidades, habilidades pasivas, efectos de combate, Stigmas, objetos, ropa, objetos valiosos, objetos clave, contenido descargable y tutoriales.</li><li><b>Los nombres</b> de habilidades, habilidades pasivas, Stigmas y objetos.</li><li><b>Los nombres de las zonas y lugares del mapa</b> (Estación de Okitama, Planetario de Okitama, Jardín Botánico Hashihime...).</li><li><b>Las imágenes con texto:</b> nombres del mapa urbano, pestañas de combate (Apoyo, Acción, Objetos), «Nueva habilidad» al final de los combates, ficha de rol («Apoyo»), «Habilidades pasivas» en Equipo, títulos del menú («Objetos»), Formación («Grupo» y «Reserva») y la pantalla de confirmación de los Character Episodes («El corazón de... ¿Quieres profundizar más?»).</li></ul>",
-    "notas": "<p class=\"translated-note\">El protagonista se trata de forma neutra (sin marcas de género) en toda la traducción, salvo en las escenas que el propio juego cambia según el género elegido.</p>"
+    "notas": "<p class=\"translated-note\">El protagonista se trata de forma neutra (sin marcas de género) en toda la traducción, salvo en las escenas que el propio juego cambia según el género elegido.</p>",
+    "cifras": [
+      {
+        "valor": "+3.000",
+        "texto": "mensajes de WIRE"
+      },
+      {
+        "valor": "9",
+        "texto": "capítulos: prólogo y del 1 al 8"
+      }
+    ]
   },
   "dragon-star-varnir": {
     "titulo": "Dragon Star Varnir",
@@ -346,7 +434,21 @@
       "Durante la grabación, Mio se separa del grupo y una mascota disfrazada cobra vida y la ataca. A partir de ahí, las tres quedan atrapadas en el hotel. Tendrás que explorar, reunir pistas y huir de la mascota para escapar con vida; según lo que hagas, el destino de las chicas cambiará por completo."
     ],
     "traducido": "<ul><li><b>Todo el guion:</b> las 2.508 frases de los capítulos 1 a 5, los textos que salen al examinar objetos y los cinco finales.</li><li><b>Menús y avisos del sistema:</b> guardar, cargar, configuración, ayuda de controles, confirmaciones, etc.</li><li><b>Objetos:</b> nombres y descripciones, incluidos diarios, recortes y notas.</li><li><b>Nombres de los lugares,</b> tutoriales, y títulos y resúmenes de los finales.</li><li><b>Menú principal:</b> Nueva partida, Continuar, Cargar, Opciones, Extras, Salir y «PULSA».</li><li><b>Pantallas de guardar y cargar:</b> Guardar, Sobrescribir, Borrar y «TIEMPO DE JUEGO».</li><li><b>Opciones:</b> Sistema, Sonido y «Pantalla completa».</li><li><b>Durante la partida:</b> NOTAS, OBJETOS, MAPA, SALTAR, SEGUIR, «PULSA» en los tutoriales y «FIN DE LA PARTIDA».</li><li><b>Extras:</b> Galería y Finales.</li><li><b>El plano del hotel,</b> que está dibujado en una imagen: Espera, Entrada y PERSONAL en las tres plantas.</li><li><b>Las miniaturas de las partidas guardadas,</b> que también son imágenes con el nombre del lugar pintado: Entrada, Piso 1, Sala de espera, Lencería, Escalera de emergencia, Pasaje subterráneo, Final...</li></ul>",
-    "notas": "<p class=\"translated-note\">La fuente del juego no traía tildes, eñes ni signos de apertura. Se le han añadido á é í ó ú, ñ, ü, ¿ ¡ « » y algún otro carácter que faltaba.</p>"
+    "notas": "<p class=\"translated-note\">La fuente del juego no traía tildes, eñes ni signos de apertura. Se le han añadido á é í ó ú, ñ, ü, ¿ ¡ « » y algún otro carácter que faltaba.</p>",
+    "cifras": [
+      {
+        "valor": "2.508",
+        "texto": "frases del guion"
+      },
+      {
+        "valor": "5",
+        "texto": "capítulos"
+      },
+      {
+        "valor": "5",
+        "texto": "finales"
+      }
+    ]
   },
   "livestream-2": {
     "titulo": "Livestream 2: Escape from Togaezuka Happy Place",
@@ -374,7 +476,13 @@
       "Cambiando de personaje, tendrás que encontrar objetos y pistas, resolver puzles y esconderte de una mascota con forma de mono que las persigue sin descanso. ¿Lograrán reunirse y escapar las tres sin dejar a nadie atrás?"
     ],
     "traducido": "<ul><li><b>Todo el guion:</b> 4.443 líneas que incluyen la historia completa, los comentarios al investigar cada sala, todos los finales (buenos y malos), los vídeos de Hima Channel y Nana Channel y los monólogos de las chicas.</li><li><b>Notas, periódicos,</b> la libreta de la reportera, la nota del exorcista y el resto de documentos del apartado NOTAS.</li><li><b>Objetos:</b> nombres y descripciones.</li><li><b>Nombres de los lugares,</b> el mapa, los objetivos y los tutoriales.</li><li><b>Títulos de la galería,</b> de los finales y resúmenes de cada final.</li><li><b>Menús y avisos del sistema.</b></li><li><b>El aviso de Locura (Madness),</b> que es una imagen: se ha rehecho como «Locura Leve», «Locura Media» y «Locura Alta», con la tipografía de los diálogos del propio juego y el mismo efecto en rojo del original.</li></ul>",
-    "notas": ""
+    "notas": "",
+    "cifras": [
+      {
+        "valor": "4.443",
+        "texto": "líneas del guion"
+      }
+    ]
   },
   "shadow-hearts-covenant": {
     "titulo": "Shadow Hearts: Covenant – Director's Cut (UnDub)",
@@ -406,6 +514,24 @@
       {
         "titulo": "Novedades de la V2",
         "html": "<p class=\"changes-title\">Descripciones de técnicas corregidas</p><ul><li>Un fallo hacía que unas 55 técnicas mostraran la descripción de la de al lado. Por ejemplo, <i>Rage</i>, la de la primera fusión de Yuri, decía que añadía ataque de agua cuando en realidad aumenta el Ataque Físico. Ahora cada técnica tiene su descripción.</li><li><i>Divine Light</i>, de Nicolai, no tenía descripción y ahora la tiene.</li></ul><p class=\"changes-title\">Números corregidos</p><ul><li>Un objeto: los PC Máximos suben de 1 a 2, no de 3 a 5.</li><li>Una habilidad de grupo: reduce el consumo de PM un 75 %, no un 50 %.</li><li>Un mensaje de batalla: «¡Daño efectuado X4!», no X2.</li><li>Un reto de la Arena: hay que ganar 3 combates seguidos, no 5. Además, «Estrecho» pasa a ser «Tight Ring», como el resto de anillos.</li></ul><p class=\"changes-title\">Tutoriales traducidos</p><ul><li>Ajustar Anillo, Cargar Alma y Equipos.</li><li>Vestuario de Gepetto (salía en japonés).</li></ul><p class=\"changes-title\">Teatro traducido</p><ul><li>Los nombres de los 22 capítulos y las 162 escenas.</li><li>Los botones y el aviso de disco incorrecto.</li><li>Los títulos con letra decorada: «Teatro», «Capítulos», «Escenas» y «Título».</li></ul><p class=\"changes-title\">Otros textos que seguían en inglés</p><ul><li>Biblioteca: las 10 fichas de monstruos nuevas del Director’s Cut.</li><li>Perfiles de Lenny y Veronica, y las páginas de Ayuda de sus habilidades (<i>Iron Claw</i> y <i>Punish</i>).</li><li>Las descripciones de los 11 vestidos de Cornelia.</li><li>4 descripciones de objetos.</li><li>Una frase de Backstreet Nero sobre el espejo de Bretagne.</li></ul>"
+      }
+    ],
+    "cifras": [
+      {
+        "valor": "22",
+        "texto": "capítulos del Teatro"
+      },
+      {
+        "valor": "162",
+        "texto": "escenas del Teatro"
+      },
+      {
+        "valor": "~55",
+        "texto": "descripciones de técnicas corregidas en la V2"
+      },
+      {
+        "valor": "10",
+        "texto": "fichas de monstruos del Director's Cut"
       }
     ]
   }
