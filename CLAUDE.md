@@ -48,8 +48,9 @@ Campos de cada entrada (clave = slug):
   [{`titulo`: "Novedades de la V2", `html`: con `<p class="changes-title">` y listas}]), `cambios` (opcional: frases
   cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador).
 - `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
-  traducidas"}] (3 o 4 queda mejor). Sin cifras todavía: Death Mark, Utawarerumono, Lost Dimension, Monark y Dragon Star
-  Varnir (pedírselas a Lemulte: líneas/frases, imágenes retocadas, letras añadidas a la fuente…).
+  traducidas"}] (3 o 4 queda mejor). Las 14 fichas ya las tienen (23/12/2026: las de Death Mark, Utawarerumono, Lost Dimension,
+  Monark y Dragon Star Varnir salen de los traspasos de cada traducción). Al terminar un juego, pedirle a Lemulte su
+  TRASPASO/ESTADO y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
   `distribuye`, `lanzamiento`, `fecha` (de la traducción, DD/MM/AAAA), `steam` (appid).
 

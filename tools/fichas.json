@@ -26,7 +26,25 @@
       "Despiertas sin recuerdos en una vieja mansión, con esa misma marca en el brazo y con una muñeca parlante como única guía. Para salvarte tendrás que investigar las leyendas urbanas de la ciudad junto a otros marcados y plantar cara a los espíritus que hay detrás. Cada decisión cuenta: un error en el momento equivocado puede costarle la vida a tus compañeros."
     ],
     "traducido": "<ul><li><b>Todos los diálogos y la narración:</b> historia principal, finales, capítulo extra, combates contra los espíritus y muertes.</li><li><b>Los textos al examinar los escenarios,</b> los rótulos y los mensajes del mapa.</li><li><b>Objetos, acciones de combate, diario,</b> Archivo de espíritus, Archivo de portadores y galería.</li><li><b>Menús, opciones,</b> avisos de guardar y cargar, configuración del mando y del teclado.</li><li><b>Las letras españolas</b> (á, é, í, ó, ú, ü, ñ, ¿, ¡) en la fuente del juego.</li><li><b>Las imágenes con texto:</b> menú de título, placas y rótulos de la interfaz, Elección Mortal, pantalla de estado, títulos de inicio y final de capítulo y sus miniaturas de la galería.</li></ul>",
-    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes, algunos términos japoneses y el logo del juego. La traducción no modifica las voces ni los vídeos.</p>"
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes, algunos términos japoneses y el logo del juego. La traducción no modifica las voces ni los vídeos.</p>",
+    "cifras": [
+      {
+        "valor": "+470",
+        "texto": "guiones de la historia, eventos y combates"
+      },
+      {
+        "valor": "225",
+        "texto": "textos al examinar los escenarios"
+      },
+      {
+        "valor": "16",
+        "texto": "mapas con sus rótulos y mensajes"
+      },
+      {
+        "valor": "12",
+        "texto": "títulos de inicio y final de capítulo redibujados"
+      }
+    ]
   },
   "utawarerumono": {
     "titulo": "Utawarerumono: Past and Present Rediscovered",
@@ -55,7 +73,25 @@
       "Pero la calma no dura: los monstruos empiezan a surgir por todo el país y una serie de sucesos, en apariencia sueltos, apuntan a algo mucho mayor. Oshtor y sus compañeros emprenden un nuevo viaje en este JRPG de gran tamaño, con combates por turnos basados en el Action Ring y personajes muy queridos de la saga."
     ],
     "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal (todos los capítulos y el final), encargos, conversaciones de los pueblos y ciudades, escenas extra y frases del combate.</li><li><b>Menús, combate, objetos, equipo, técnicas,</b> HAB, circuitos de Halu, tienda, encargos, diario, consejos de Halu, logros y el glosario completo (términos, personajes y enemigos).</li><li><b>Las letras españolas</b> (á, é, í, ó, ú, ñ, ¿, ¡...) en la fuente del juego.</li><li><b>Las imágenes con texto:</b> menú de título, iconos y rótulos de los menús del campamento, la tienda, el combate y los resultados, carteles y rótulos de entrada a cada zona, títulos de capítulo, avisos de misión y de señor de la zona, tutoriales, mapas de caminos, presentaciones de personajes, rótulos de las escenas («Varios días después»...) y el poema de los cuervos.</li><li><b>Los vídeos:</b> los textos de la introducción y los subtítulos del final.</li></ul>",
-    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y de los lugares, el logo del opening, los créditos del final, las capturas de la interfaz que aparecen dentro de los tutoriales y las imágenes de la sección de tutoriales de combate del glosario.</p>"
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y de los lugares, el logo del opening, los créditos del final, las capturas de la interfaz que aparecen dentro de los tutoriales y las imágenes de la sección de tutoriales de combate del glosario.</p>",
+    "cifras": [
+      {
+        "valor": "+13.800",
+        "texto": "líneas del guion"
+      },
+      {
+        "valor": "13.228",
+        "texto": "textos de menús, objetos, técnicas y glosario"
+      },
+      {
+        "valor": "132",
+        "texto": "iconos y rótulos de la interfaz redibujados"
+      },
+      {
+        "valor": "58",
+        "texto": "tutoriales en imagen rehechos"
+      }
+    ]
   },
   "lost-dimension": {
     "titulo": "Lost Dimension",
@@ -84,7 +120,25 @@
       "El problema es que entre ellos hay traidores. En cada planta tendrás que usar tus visiones para descubrir quién miente y someterlo a votación antes de seguir subiendo, mientras luchas en combates tácticos por turnos y te ganas la confianza de tus compañeros."
     ],
     "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal (todas las plantas, Juicios y final), conversaciones con cada compañero, Visiones, misiones de personaje y frases del combate.</li><li><b>Menús, combate, objetos, habilidades,</b> Dones, archivos y diarios del campamento, tutoriales, misiones, minijuegos y créditos (solo los cargos).</li><li><b>Las letras españolas</b> (á, é, í, ó, ú, ñ, ¿, ¡...) en la fuente del juego.</li><li><b>Las imágenes con texto de menús y pantallas:</b> título, campamento, opciones, ventanas del combate, iconos de estado, resultados, votación, «Cargando» / «Guardando», rótulos de los tutoriales y frases del final.</li><li><b>Los vídeos:</b> subtítulos en las escenas con voz y rótulos en español (intro, episodio 0, títulos de cada planta y final).</li><li><b>Los nombres del menú DLC,</b> que están dentro de LostDimension.exe.</li></ul>",
-    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes, enemigos y armas, los rótulos de estilo logo del combate (TURN, PLAYER PHASE, HIT, COUNTER, ASSIST...), el opening, el logo de «Game Over» y las abreviaturas de los atributos (HP, GP, STR...).</p>"
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes, enemigos y armas, los rótulos de estilo logo del combate (TURN, PLAYER PHASE, HIT, COUNTER, ASSIST...), el opening, el logo de «Game Over» y las abreviaturas de los atributos (HP, GP, STR...).</p>",
+    "cifras": [
+      {
+        "valor": "+91.000",
+        "texto": "palabras del texto original traducidas"
+      },
+      {
+        "valor": "10",
+        "texto": "compañeros con sus conversaciones completas"
+      },
+      {
+        "valor": "11",
+        "texto": "vídeos con subtítulos o rótulos en castellano"
+      },
+      {
+        "valor": "15",
+        "texto": "letras y signos españoles añadidos a la fuente"
+      }
+    ]
   },
   "monark": {
     "titulo": "Monark",
@@ -113,7 +167,25 @@
       "Tú despiertas sin recuerdos en mitad de ese caos y descubres que puedes sellar tu propio pacto. Tendrás que explorar la academia, enfrentarte a tus miedos y desarrollar tu ego para romper los pactos ajenos y despejar la niebla antes de que sea demasiado tarde."
     ],
     "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal (todos los capítulos y rutas), conversaciones con los alumnos, Vanitas, consultas, notas de lectura, avisos y mensajes sueltos.</li><li><b>Menús, combate, objetos, habilidades,</b> perfiles, biblioteca, tutoriales, logros, misiones, subtítulos y créditos (solo los cargos).</li><li><b>Las letras españolas</b> (á, é, í, ó, ú, ñ, ¿, ¡...) incorporadas a la fuente del juego.</li><li><b>Las imágenes con texto más importantes:</b> menú de inicio, portadas de los capítulos, rótulos del combate, pantalla de resultados, «Cargando» / «Guardando», etc.</li><li><b>Algunos rótulos del combate</b> que están dentro de MONARK.exe (VISTA 1/2, ACELERAR, APOYO, CONTRA, POR LA ESPALDA).</li></ul>",
-    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes; los títulos de las canciones; las contraseñas que se escriben en el juego, ya que el juego compara lo que escribes con el texto original; y las letras de «Game Over» y algunos iconos.</p><p class=\"translated-note\">El español sustituye al inglés.</p>"
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes; los títulos de las canciones; las contraseñas que se escriben en el juego, ya que el juego compara lo que escribes con el texto original; y las letras de «Game Over» y algunos iconos.</p><p class=\"translated-note\">El español sustituye al inglés.</p>",
+    "cifras": [
+      {
+        "valor": "+1.000.000",
+        "texto": "caracteres de texto traducidos"
+      },
+      {
+        "valor": "680",
+        "texto": "archivos del juego adaptados"
+      },
+      {
+        "valor": "16",
+        "texto": "portadas de capítulo redibujadas"
+      },
+      {
+        "valor": "13",
+        "texto": "letras y signos españoles añadidos a la fuente"
+      }
+    ]
   },
   "conception-2": {
     "titulo": "Conception II: Children of the Seven Stars",
@@ -406,7 +478,21 @@
       "Cuando está a punto de morir en una misión, dos brujas misteriosas le salvan la vida dándole sangre de dragón. Con sus nuevos poderes, su destino queda unido al de ellas y acaba luchando contra el Imperio, los cazadores de dragones y una bruja más poderosa que ninguna, mientras intentan escapar de la maldición del dragón."
     ],
     "traducido": "<ul><li><b>Todos los guiones de la historia,</b> las rutas y los epílogos.</li><li><b>Las escenas y los textos de los DLC,</b> incluidos los avisos de contenido descargable que salen al empezar partida.</li><li><b>Las opciones de las decisiones</b> durante la historia.</li><li><b>Menús, objetos, equipo, enemigos, habilidades, lugares, misiones,</b> tutoriales (texto e imágenes) y resúmenes de capítulo.</li><li><b>Títulos de capítulo,</b> nombres de zona y rótulos de la interfaz.</li><li><b>Opciones gráficas</b> y pantallas de guardar/cargar.</li><li><b>El vídeo del prólogo,</b> con voces en inglés y en japonés.</li></ul>",
-    "notas": ""
+    "notas": "",
+    "cifras": [
+      {
+        "valor": "13.537",
+        "texto": "frases traducidas"
+      },
+      {
+        "valor": "243",
+        "texto": "guiones"
+      },
+      {
+        "valor": "~134.000",
+        "texto": "palabras en la historia"
+      }
+    ]
   },
   "livestream": {
     "titulo": "Livestream: Escape from Hotel Izanami",
