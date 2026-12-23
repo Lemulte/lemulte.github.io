@@ -17,7 +17,10 @@ y sube los cambios. Habla con él en español, de forma cercana y sin tecnicismo
 | `proyectos.js` | **Datos** de "En desarrollo" (`EN_DESARROLLO`) y "Pendientes" (`PENDIENTES`). Se carga antes que `script.js`. |
 | `img/` | Portadas, capturas, logo y banner. |
 | `og-image.png`, `favicon.png`, `apple-touch-icon.png` | Vista previa al compartir e iconos. |
-| `robots.txt`, `sitemap.xml` | Para Google. |
+| `robots.txt`, `sitemap.xml` | Para Google (`sitemap.xml` lo rehace `tools/fichas.py`). |
+| `juegos/<slug>.html` | **Ficha de cada traducción terminada** (generada, no editar a mano). |
+| `ficha.js` | Menú móvil y visor de capturas de las fichas. |
+| `tools/fichas.py` + `tools/fichas.json` | Generador de las fichas y sus textos propios (sinopsis, resumen, datos del juego). |
 
 **No borrar nunca** la línea `<meta name="google-site-verification" ...>` de `index.html`
 (es la verificación de Google Search Console).
@@ -43,6 +46,20 @@ Estructura de una tarjeta (copiar una existente):
 
 Slugs actuales: `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
+
+### Fichas de cada juego (`juegos/<slug>.html`, desde el 23/12/2026)
+Cada terminada tiene su página (idea sacada de alexen64bits, **sin** apartado de «Cómo instalar»): cabecera con portada,
+botones Descargar / Ver capturas / Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el formulario relleno),
+tira de datos (idioma, plataforma, versión, fecha, estado), «De qué va» (sinopsis) + «Ficha del juego», «La traducción»
+(qué está traducido + recuadro de lo que se deja sin traducir), «Historial de versiones» y galería de capturas.
+- **Se generan con `python3 tools/fichas.py`**: lee las tarjetas de `index.html` (lo traducido, las notas `translated-note`,
+  las novedades `translated changes`, la descarga, la versión, si está en «Pedidos por la comunidad»), las capturas de `img/`
+  y los textos de `tools/fichas.json` (`steam`, `desarrolla`, `distribuye`, `lanzamiento`, `fecha` de la traducción, `genero`,
+  `resumen` = la frase de lo que se ha hecho, `sinopsis` = párrafos escritos con nuestras palabras).
+  También pone en cada tarjeta el título enlazado y el botón «Ver ficha →», y rehace `sitemap.xml`.
+- **Al terminar un juego o cambiar una tarjeta**: añadir su entrada en `fichas.json` (si falta, el script avisa) y volver a
+  ejecutar el script. Neptunia (V1.1) y Caligula Effect 2 (V1.1) no tienen aún la lista de cambios de su V1.1: si Lemulte
+  la pasa, ponerla como `<details class="translated changes">` en la tarjeta y regenerar.
 
 ### Imágenes
 - **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla
@@ -83,14 +100,15 @@ Novedad: …
 Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en el resto).
 
 **Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
-y capturas; crear su tarjeta la primera de la lista y quitarlo de `EN_DESARROLLO`.
+y capturas; crear su tarjeta la primera de su subsección, quitarlo de `EN_DESARROLLO`, escribir su entrada en
+`tools/fichas.json` (sinopsis propia) y ejecutar `python3 tools/fichas.py`.
 
 ## Traspasos entre conversaciones (regla de Lemulte)
 Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUDE.md al día (estado actual,
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 22/12/2026)
+## Estado actual (actualizado el 23/12/2026)
 
 - **14 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
   appid 980830, 5 capturas, nota "Sin traducir a propósito", portada enlazada de Steam capsule_616x353) → Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
@@ -103,11 +121,11 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: Death Mark); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo**: Spirit Hunter: NG (PC · Steam, appid 1100430), 30 % (22/12/2026), "Traduciendo", pedido por la comunidad.
+- **En desarrollo** (23/12/2026, todos "Traduciendo" y pedidos por la comunidad): Spirit Hunter: NG (1100430) 80 %,
+  Spirit Hunter: Death Mark II (2080800) 20 %, Undernauts: Labyrinth of Yomi (1570510) 15 %,
+  AKIBA'S TRIP: Hellbound & Debriefed (1236780) 10 % y AKIBA'S TRIP: Undead & Undressed (333980) 10 %.
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → Spirit Hunter: Death Mark II (appid 2080800, "Siguiente proyecto": va después de NG);
-  "En revisión" (añadidos el 20/12):
-  Undernauts: Labyrinth of Yomi (1570510), AKIBA'S TRIP: Hellbound & Debriefed (1236780) y AKIBA'S TRIP: Undead & Undressed (333980). Los Super Robot Wars se quitaron el 19/12.
+- **Pendientes**: comunidad → vacío (el 23/12 los cuatro que había pasaron a En desarrollo). Los Super Robot Wars se quitaron el 19/12.
   "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).

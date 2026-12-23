@@ -10,7 +10,15 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  { juego: "Spirit Hunter: NG", plataforma: "PC · STEAM", steam: 1100430, porcentaje: 30, estado: "Traduciendo", fecha: "2026-12-22", pedido: true,
+  { juego: "Spirit Hunter: NG", plataforma: "PC · STEAM", steam: 1100430, porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-23", pedido: true,
+    novedades: [] },
+  { juego: "Spirit Hunter: Death Mark II", plataforma: "PC · STEAM", steam: 2080800, porcentaje: 20, estado: "Traduciendo", fecha: "2026-12-23", pedido: true,
+    novedades: [] },
+  { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", steam: 1570510, porcentaje: 15, estado: "Traduciendo", fecha: "2026-12-23", pedido: true,
+    novedades: [] },
+  { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · STEAM", steam: 1236780, porcentaje: 10, estado: "Traduciendo", fecha: "2026-12-23", pedido: true,
+    novedades: [] },
+  { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · STEAM", steam: 333980, porcentaje: 10, estado: "Traduciendo", fecha: "2026-12-23", pedido: true,
     novedades: [] }
 ];
 
@@ -19,11 +27,6 @@ const EN_DESARROLLO = [
    img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
-  comunidad: [
-    { juego: "Spirit Hunter: Death Mark II", plataforma: "PC · STEAM", estado: "Siguiente proyecto", steam: 2080800 },
-    { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", estado: "En revisión", steam: 1570510 },
-    { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · STEAM", estado: "En revisión", steam: 1236780 },
-    { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · STEAM", estado: "En revisión", steam: 333980 }
-  ],
+  comunidad: [],
   mios: []
 };

@@ -208,6 +208,10 @@ if (form) {
   let a = 0, b = 0;
   const nuevaPregunta = () => { a = 2 + Math.floor(Math.random() * 8); b = 1 + Math.floor(Math.random() * 9); document.getElementById('captcha-q').textContent = `¿Cuánto es ${a} + ${b}?`; };
   nuevaPregunta();
+  // Desde una ficha: index.html?motivo=error&juego=Título#contacto rellena el formulario
+  const q = new URLSearchParams(location.search);
+  if (q.get('juego')) form.juego.value = q.get('juego');
+  if (q.get('motivo') === 'error') form.motivo.value = 'Error en una traducción';
   document.querySelectorAll('[data-pedir]').forEach(el => el.addEventListener('click', () => {
     form.motivo.value = 'Petición de un juego';
     form.juego.value = '';
