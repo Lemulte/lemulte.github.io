@@ -58,8 +58,8 @@ tira de datos (idioma, plataforma, versión, fecha, estado), «De qué va» (sin
   `resumen` = la frase de lo que se ha hecho, `sinopsis` = párrafos escritos con nuestras palabras).
   También pone en cada tarjeta el título enlazado y el botón «Ver ficha →», y rehace `sitemap.xml`.
 - **Al terminar un juego o cambiar una tarjeta**: añadir su entrada en `fichas.json` (si falta, el script avisa) y volver a
-  ejecutar el script. Neptunia (V1.1) y Caligula Effect 2 (V1.1) no tienen aún la lista de cambios de su V1.1: si Lemulte
-  la pasa, ponerla como `<details class="translated changes">` en la tarjeta y regenerar.
+  ejecutar el script. Cambios cortos de una versión que no merecen salir en la tarjeta: campo `cambios` (lista de frases)
+  en `fichas.json`, solo se ven en la ficha. Neptunia y Caligula Effect 2: la V1.1 solo corrigió un fallo del instalador.
 
 ### Imágenes
 - **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla

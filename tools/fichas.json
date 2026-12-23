@@ -1,6 +1,10 @@
 {
   "spirit-hunter-death-mark": {
-    "steam": 980830, "desarrolla": "EXPERIENCE", "distribuye": "Aksys Games", "lanzamiento": "2019 (PC)", "fecha": "22/12/2026",
+    "steam": 980830,
+    "desarrolla": "EXPERIENCE",
+    "distribuye": "Aksys Games",
+    "lanzamiento": "2019 (PC)",
+    "fecha": "22/12/2026",
     "genero": "Aventura de terror / novela visual",
     "resumen": "Traducción completa al castellano de diálogos, narración, menús e imágenes con texto, con la fuente del juego adaptada a las letras españolas.",
     "sinopsis": [
@@ -9,7 +13,11 @@
     ]
   },
   "utawarerumono": {
-    "steam": 4264260, "desarrolla": "AQUAPLUS", "distribuye": "DMM GAMES / Shiravune", "lanzamiento": "2026 (PC)", "fecha": "19/12/2026",
+    "steam": 4264260,
+    "desarrolla": "AQUAPLUS",
+    "distribuye": "DMM GAMES / Shiravune",
+    "lanzamiento": "2026 (PC)",
+    "fecha": "19/12/2026",
     "genero": "JRPG por turnos",
     "resumen": "Traducción al castellano de toda la historia, los menús, el glosario y las imágenes con texto, incluidos los textos de los vídeos.",
     "sinopsis": [
@@ -18,7 +26,11 @@
     ]
   },
   "lost-dimension": {
-    "steam": 626600, "desarrolla": "FuRyu", "distribuye": "Ghostlight", "lanzamiento": "2017 (PC)", "fecha": "12/12/2026",
+    "steam": 626600,
+    "desarrolla": "FuRyu",
+    "distribuye": "Ghostlight",
+    "lanzamiento": "2017 (PC)",
+    "fecha": "12/12/2026",
     "genero": "RPG táctico",
     "resumen": "Traducción al castellano de la historia, los menús, las imágenes de las pantallas y los subtítulos de los vídeos.",
     "sinopsis": [
@@ -27,7 +39,11 @@
     ]
   },
   "monark": {
-    "steam": 1539620, "desarrolla": "FuRyu", "distribuye": "NIS America", "lanzamiento": "2022 (PC)", "fecha": "06/12/2026",
+    "steam": 1539620,
+    "desarrolla": "FuRyu",
+    "distribuye": "NIS America",
+    "lanzamiento": "2022 (PC)",
+    "fecha": "06/12/2026",
     "genero": "RPG táctico / exploración",
     "resumen": "Traducción al castellano de todas las rutas, los menús, los perfiles, los tutoriales y las imágenes con texto más importantes.",
     "sinopsis": [
@@ -36,7 +52,11 @@
     ]
   },
   "conception-2": {
-    "steam": 458730, "desarrolla": "Spike Chunsoft", "distribuye": "Spike Chunsoft", "lanzamiento": "2016 (PC)", "fecha": "05/12/2026",
+    "steam": 458730,
+    "desarrolla": "Spike Chunsoft",
+    "distribuye": "Spike Chunsoft",
+    "lanzamiento": "2016 (PC)",
+    "fecha": "05/12/2026",
     "genero": "JRPG de mazmorras / simulación social",
     "resumen": "Traducción al castellano del 100 % de los diálogos: la historia completa, los eventos de las siete heroínas y el resto de personajes.",
     "sinopsis": [
@@ -45,16 +65,26 @@
     ]
   },
   "hyperdimension-neptunia-rebirth3": {
-    "steam": 353270, "desarrolla": "Idea Factory / Compile Heart / Felistella", "distribuye": "Idea Factory International", "lanzamiento": "2015 (PC)", "fecha": "05/12/2026",
+    "steam": 353270,
+    "desarrolla": "Idea Factory / Compile Heart / Felistella",
+    "distribuye": "Idea Factory International",
+    "lanzamiento": "2015 (PC)",
+    "fecha": "05/12/2026",
     "genero": "JRPG por turnos",
     "resumen": "Traducción al castellano de todo el texto del juego: historia completa, finales, subeventos, episodios extra y todos los DLC.",
     "sinopsis": [
       "Neptune acaba perdida en una dimensión alternativa de Gamindustri que parece sacada de los años 80. Para volver a casa necesita reunir suficientes «shares», la fe de la gente en las diosas.",
       "Lo que parecía sencillo se complica cuando aparecen los Siete Sabios, decididos a librar al mundo de las CPU, Neptune incluida. Un JRPG lleno de humor y de guiños a la historia de los videojuegos."
+    ],
+    "cambios": [
+      "Corregido un fallo del instalador. La traducción no cambia."
     ]
   },
   "conception-plus": {
-    "steam": 906510, "desarrolla": "Spike Chunsoft", "distribuye": "Spike Chunsoft", "lanzamiento": "2019 (PC)",
+    "steam": 906510,
+    "desarrolla": "Spike Chunsoft",
+    "distribuye": "Spike Chunsoft",
+    "lanzamiento": "2019 (PC)",
     "genero": "JRPG de mazmorras / simulación social",
     "resumen": "Traducción al castellano de todo el texto del juego: la historia principal, las rutas de las Doncellas Estelares y sus finales.",
     "sinopsis": [
@@ -63,7 +93,10 @@
     ]
   },
   "murders-on-the-yangtze-river": {
-    "steam": 1746030, "desarrolla": "OMEGAMES STUDIO", "distribuye": "OMEGAMES STUDIO / NPC Entertainment", "lanzamiento": "2024 (PC)",
+    "steam": 1746030,
+    "desarrolla": "OMEGAMES STUDIO",
+    "distribuye": "OMEGAMES STUDIO / NPC Entertainment",
+    "lanzamiento": "2024 (PC)",
     "genero": "Aventura de detectives",
     "resumen": "Traducción al castellano de todo el guion, incluido el capítulo oculto, que se ha traducido directamente del chino.",
     "sinopsis": [
@@ -72,7 +105,10 @@
     ]
   },
   "caligula-effect-overdose": {
-    "steam": 889600, "desarrolla": "FuRyu / Engine Software", "distribuye": "NIS America", "lanzamiento": "2019 (PC)",
+    "steam": 889600,
+    "desarrolla": "FuRyu / Engine Software",
+    "distribuye": "NIS America",
+    "lanzamiento": "2019 (PC)",
     "genero": "RPG por turnos",
     "resumen": "Traducción al castellano de toda la historia (ruta del Go-Home Club y ruta Musician), los mensajes de WIRE y los perfiles del Causality Link.",
     "sinopsis": [
@@ -81,16 +117,26 @@
     ]
   },
   "caligula-effect-2": {
-    "steam": 1933740, "desarrolla": "historia / FuRyu", "distribuye": "historia", "lanzamiento": "2022 (PC)", "fecha": "16/12/2026",
+    "steam": 1933740,
+    "desarrolla": "historia / FuRyu",
+    "distribuye": "historia",
+    "lanzamiento": "2022 (PC)",
+    "fecha": "16/12/2026",
     "genero": "RPG por turnos",
     "resumen": "Traducción al castellano de toda la historia, las misiones, los mensajes de WIRE, los perfiles del Causality Link y los menús.",
     "sinopsis": [
       "Redo es un mundo sin tristeza creado por la virtuadoll Regret. Sus canciones dan un respiro a quienes viven allí, alejados de los problemas que dejaron atrás.",
       "Cuando los protagonistas descubren la verdad, forman el Go-Home Club para volver a la realidad. El camino a casa no será fácil: cada uno de sus compañeros carga con un pasado muy pesado, y tendrán que enfrentarse a quienes quieren que Redo siga existiendo."
+    ],
+    "cambios": [
+      "Corregido un fallo del instalador. La traducción no cambia."
     ]
   },
   "dragon-star-varnir": {
-    "steam": 1062040, "desarrolla": "Idea Factory / Compile Heart", "distribuye": "Idea Factory International", "lanzamiento": "2019 (PC)",
+    "steam": 1062040,
+    "desarrolla": "Idea Factory / Compile Heart",
+    "distribuye": "Idea Factory International",
+    "lanzamiento": "2019 (PC)",
     "genero": "JRPG por turnos",
     "resumen": "Traducción al castellano de todos los guiones de la historia, las rutas, los epílogos, los DLC, los menús y el vídeo del prólogo.",
     "sinopsis": [
@@ -99,7 +145,10 @@
     ]
   },
   "livestream": {
-    "steam": 1523400, "desarrolla": "qureate / Orgesta", "distribuye": "qureate", "lanzamiento": "2021 (PC)",
+    "steam": 1523400,
+    "desarrolla": "qureate / Orgesta",
+    "distribuye": "qureate",
+    "lanzamiento": "2021 (PC)",
     "genero": "Aventura de terror en 2D",
     "resumen": "Traducción al castellano de todo el guion, los cinco finales, los objetos, los menús y las imágenes con texto.",
     "sinopsis": [
@@ -108,7 +157,10 @@
     ]
   },
   "livestream-2": {
-    "steam": 2278630, "desarrolla": "qureate / Orgesta", "distribuye": "qureate", "lanzamiento": "2023 (PC)",
+    "steam": 2278630,
+    "desarrolla": "qureate / Orgesta",
+    "distribuye": "qureate",
+    "lanzamiento": "2023 (PC)",
     "genero": "Aventura de terror en 2D",
     "resumen": "Traducción al castellano de todo el guion, todos los finales, los documentos, los objetos, el mapa y los menús.",
     "sinopsis": [
@@ -117,7 +169,9 @@
     ]
   },
   "shadow-hearts-covenant": {
-    "desarrolla": "Nautilus", "distribuye": "Aruze (Japón)", "lanzamiento": "2005 (Director's Cut, Japón)",
+    "desarrolla": "Nautilus",
+    "distribuye": "Aruze (Japón)",
+    "lanzamiento": "2005 (Director's Cut, Japón)",
     "genero": "JRPG por turnos",
     "resumen": "Traducción al castellano de la edición japonesa Director's Cut con las voces originales: diálogos, menús, objetos, tutoriales y subtítulos de las escenas.",
     "sinopsis": [

@@ -118,6 +118,8 @@ def ficha(t):
         notas_html += ''.join(notas)
 
     historial = []
+    if not cambios_html and d.get('cambios'):  # cambios cortos que solo salen en la ficha (fichas.json)
+        cambios_html = '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in d['cambios']) + '</ul>'
     if cambios_html:
         historial.append(f'<div class="version-item actual"><div class="version-tag">{esc(ver)} · actual</div><div class="version-body">{cambios_html}</div></div>')
         historial.append('<div class="version-item"><div class="version-tag">Versión anterior</div><div class="version-body"><p>Primera versión publicada del parche.</p></div></div>')
