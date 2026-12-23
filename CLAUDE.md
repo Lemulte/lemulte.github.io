@@ -62,7 +62,7 @@ Slugs actuales: `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `
 - **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla
   centrada sobre un fondo difuminado de la propia imagen a 1200×690).
 - **Capturas**: `img/<slug>-1.webp`, `-2`, `-3`… numeradas sin huecos, en el orden que diga Lemulte.
-  Se convierten a WebP (máx. 1600 px de ancho, calidad ~86). El botón "Ver capturas (N)" aparece solo.
+  Se convierten a WebP (máx. 1600 px de ancho, calidad ~86). Salen en la galería de la ficha (regenerar con tools/fichas.py).
 - Si una captura tiene avisos superpuestos (NVIDIA, datos del emulador), taparlos con inpainting
   y avisarle.
 - Las portadas de Steam se pueden enlazar: `https://shared.steamstatic.com/store_item_assets/steam/apps/<appid>/capsule_616x353.jpg`
