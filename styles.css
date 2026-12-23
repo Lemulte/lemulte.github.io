@@ -143,3 +143,10 @@ body{overflow-x:clip}
 .ficha-page .footer{margin-top:80px}
 @media(max-width:900px){.ficha-hero{grid-template-columns:1fr;padding:30px}.ficha-cover{order:-1}.ficha-two,.ficha-two-even{grid-template-columns:1fr}}
 @media(max-width:560px){.ficha-page main{padding:0 16px}.ficha-hero{padding:22px 18px;gap:24px}.ficha-strip div{border-right:0;border-bottom:1px solid var(--line)}.version-item{grid-template-columns:1fr;gap:6px}.ficha-section{padding-top:46px}.shots{grid-template-columns:1fr 1fr;gap:8px}}
+
+/* Tarjetas de la portada: solo imagen + etiquetas + frase; al pulsar se abre la ficha (desde el 23/12/2026) */
+.game-card{display:flex;flex-direction:column;cursor:pointer;border-top:3px solid var(--red)}.game-card .cover{cursor:pointer}.game-card .project-info{display:flex;flex-direction:column;flex:1;padding:15px 17px 14px}
+.game-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.tag{font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 8px;border-radius:3px}.tag-genre{background:#e12a35;color:#fff}.tag-plat{background:#2b2b33;color:#d9d5d6;border:1px solid #3d3c45}.game-new{font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#ffcf5a;margin-left:2px}
+.game-card h3{font-size:16px;line-height:1.3;margin:12px 0 8px;transition:color .2s}.game-card:hover h3{color:#ff5b65}
+.game-desc{color:#a9a4a6;font-size:12.5px;line-height:1.6;margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.game-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:11px}.game-foot .status{color:#5ed38a;font-weight:700}.game-ver{font-size:11px;color:#8f8a8d;font-weight:600}

@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Genera una página (ficha) por cada traducción terminada: juegos/<slug>.html
-
-Lo traducido, las notas, las novedades de versión, el enlace de descarga, la plataforma
-y la versión se sacan de las tarjetas de index.html (no hay que copiarlos a mano).
-La sinopsis, el resumen y los datos del juego están en tools/fichas.json.
+"""Genera, a partir de tools/fichas.json (TODOS los datos de cada traducción terminada):
+  - las tarjetas de la portada (index.html, entre <!-- TARJETAS:INICIO --> y <!-- TARJETAS:FIN -->)
+  - una ficha por juego: juegos/<slug>.html
+  - sitemap.xml
+El orden de fichas.json es el orden en la web (dentro de cada grupo, el más reciente primero).
+grupo: "comunidad" (PC, pedidos por la comunidad), "mios" (PC, Mis traducciones) o "ps2".
 Las capturas son img/<slug>-1.webp, -2… (las que existan).
-
-También añade a cada tarjeta de index.html el enlace «Ver ficha» y actualiza sitemap.xml.
 Uso:  python3 tools/fichas.py
 """
 import html, json, os, re, sys
@@ -27,28 +26,13 @@ def esc(t):
     return html.escape(t, quote=True)
 
 
-# --- Leer tarjetas -----------------------------------------------------------------------
 tarjetas = []
-inicio_com = index.find('★ Pedidos por la comunidad')
-fin_com = index.find('class="project-subgroup"', inicio_com + 10)
-for m in re.finditer(r'<article class="project-card".*?</article>', index, re.S):
-    c = m.group(0)
-    slug = re.search(r'data-img="([^"]+)"', c).group(1)
-    src = re.search(r'data-src="([^"]+)"', c)
-    titulo = limpiar(re.search(r'<h3>(.*?)</h3>', c, re.S).group(1))
-    plataforma = limpiar(re.search(r'<span class="platform">(.*?)</span>', c).group(1))
-    linea = re.search(r'</h3><p>(.*?)</p>', c, re.S).group(1)
-    linea = re.sub(r'\s*·\s*<b class="improved">¡Nuevo!</b>', '', linea)
-    version = limpiar(linea).replace('Traducción al castellano · ', '')
-    descarga = re.search(r'<div class="project-links">.*?<a href="([^"]+)" target="_blank"', c, re.S).group(1)
-    detalles = re.findall(r'<details class="translated( changes)?"><summary>(.*?)</summary>(.*?)</details>', c, re.S)
-    comunidad = inicio_com < m.start() < (fin_com if fin_com > 0 else len(index))
-    tarjetas.append(dict(slug=slug, src=src.group(1) if src else '', titulo=titulo, plataforma=plataforma,
-                         version=version, descarga=descarga, detalles=detalles, comunidad=comunidad))
-
-faltan = [t['slug'] for t in tarjetas if t['slug'] not in datos]
-if faltan:
-    sys.exit('Faltan datos en tools/fichas.json para: ' + ', '.join(faltan))
+for slug, d in datos.items():
+    t = dict(d)
+    t['slug'] = slug
+    t['src'] = d['portada'].get('src', '')
+    t['comunidad'] = d['grupo'] == 'comunidad'
+    tarjetas.append(t)
 
 
 def portada(t):
@@ -98,7 +82,7 @@ PIE = '''  <footer class="footer">
 
 
 def ficha(t):
-    d = datos[t['slug']]
+    d = t
     img_rel, img_abs = portada(t)
     fotos = capturas(t['slug'])
     ver = num_version(t['version'])
@@ -106,16 +90,9 @@ def ficha(t):
     titulo = t['titulo']
     desc = d['resumen']
 
-    # Qué está traducido / sin traducir / novedades
-    tradu_html, notas_html, cambios_html = '', '', ''
-    for cambios, resumen, cuerpo in t['detalles']:
-        if cambios:
-            cambios_html += f'<h3>{resumen}</h3>{cuerpo}'
-            continue
-        notas = re.findall(r'<p class="translated-note">.*?</p>', cuerpo, re.S)
-        cuerpo_sin = re.sub(r'<p class="translated-note">.*?</p>', '', cuerpo, flags=re.S)
-        tradu_html += cuerpo_sin
-        notas_html += ''.join(notas)
+    tradu_html = t.get('traducido', '')
+    notas_html = t.get('notas', '')
+    cambios_html = ''.join(f"<h3>{n['titulo']}</h3>{n['html']}" for n in t.get('novedades', []))
 
     historial = []
     if not cambios_html and d.get('cambios'):  # cambios cortos que solo salen en la ficha (fichas.json)
@@ -237,18 +214,40 @@ os.makedirs('juegos', exist_ok=True)
 for t in tarjetas:
     open(f"juegos/{t['slug']}.html", 'w', encoding='utf-8').write(ficha(t))
 
-# Enlace «Ver ficha» en cada tarjeta y título enlazado (idempotente)
-def enlazar(m):
-    c = m.group(0)
-    slug = re.search(r'data-img="([^"]+)"', c).group(1)
-    href = f'juegos/{slug}.html'
-    c = re.sub(r'<h3>(?!<a)(.*?)</h3>', lambda h: f'<h3><a href="{href}">{h.group(1)}</a></h3>', c, count=1, flags=re.S)
-    if 'class="ficha-link"' not in c:
-        c = c.replace('<div class="project-links">', f'<div class="project-links"><a class="ficha-link" href="{href}">Ver ficha →</a>', 1)
-    return c
+# Tarjetas de la portada
+def tarjeta(t, n):
+    p = t['portada']
+    src = f' data-src="{esc(p["src"])}"' if p.get('src') else ''
+    plat = 'PS2' if t['grupo'] == 'ps2' else 'PC'
+    nuevo = '<span class="game-new">¡Nuevo!</span>' if t.get('nuevo') else ''
+    return f'''            <a class="project-card game-card" data-platform="{'ps2' if plat == 'PS2' else 'pc'}" href="juegos/{t['slug']}.html">
+              <div class="cover {p['clase']}" data-img="{t['slug']}"{src}><span class="cover-kicker">{p['kicker']}</span><strong>{p['titulo']}</strong><small>{p['sub']}</small><span class="cover-number">{n:02d}</span></div>
+              <div class="project-info"><div class="game-tags"><span class="tag tag-genre">{esc(t['etiqueta'])}</span><span class="tag tag-plat">{plat}</span>{nuevo}</div><h3>{esc(t['titulo'])}</h3><p class="game-desc">{esc(t['resumen'])}</p><div class="game-foot"><span class="status">● Terminada</span><span class="game-ver">v{esc(num_version(t['version']))}</span></div></div>
+            </a>
+'''
 
-nuevo = re.sub(r'<article class="project-card".*?</article>', enlazar, index, flags=re.S)
-open('index.html', 'w', encoding='utf-8').write(nuevo)
+def rejilla(lista, sangria):
+    return f'{sangria}<div class="project-grid">\n' + ''.join(lista) + f'{sangria}</div>\n'
+
+n = 0
+cards = {'comunidad': [], 'mios': [], 'ps2': []}
+for t in tarjetas:
+    n += 1
+    cards[t['grupo']].append(tarjeta(t, n))
+bloque = ''
+if cards['comunidad'] or cards['mios']:
+    bloque += '      <div class="project-group" data-group="pc">\n        <h3 class="group-title">PC <span class="group-count"></span></h3>\n'
+    if cards['comunidad']:
+        bloque += '        <div class="project-subgroup">\n          <h4 class="subgroup-title">★ Pedidos por la comunidad</h4>\n' + rejilla(cards['comunidad'], '          ') + '        </div>\n'
+    if cards['mios']:
+        bloque += '        <div class="project-subgroup">\n          <h4 class="subgroup-title">Mis traducciones</h4>\n' + rejilla(cards['mios'], '          ') + '        </div>\n'
+    bloque += '      </div>\n'
+if cards['ps2']:
+    bloque += '      <div class="project-group" data-group="ps2">\n        <h3 class="group-title">PlayStation 2 <span class="group-count"></span></h3>\n' + rejilla(cards['ps2'], '        ') + '      </div>\n'
+nuevo_index = re.sub(r'(<!-- TARJETAS:INICIO[^>]*-->\n).*?(      <!-- TARJETAS:FIN -->)', lambda m: m.group(1) + bloque + m.group(2), index, flags=re.S)
+if nuevo_index == index and '<!-- TARJETAS:INICIO' not in index:
+    sys.exit('No encuentro los marcadores TARJETAS en index.html')
+open('index.html', 'w', encoding='utf-8').write(nuevo_index)
 
 # sitemap
 urls = [f'{WEB}/'] + [f"{WEB}/juegos/{t['slug']}.html" for t in tarjetas]

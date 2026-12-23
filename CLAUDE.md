@@ -11,55 +11,52 @@ y sube los cambios. Habla con él en español, de forma cercana y sin tecnicismo
 
 | Archivo | Qué es |
 |---|---|
-| `index.html` | Toda la página: cabecera, banner, traducciones terminadas, en desarrollo, pendientes, cómo trabajo, sobre Lemulte, contacto, pie. |
+| `index.html` | Portada: cabecera, banner, tarjetas de terminadas (generadas), en desarrollo, pendientes, cómo trabajo, sobre Lemulte, contacto, pie. |
 | `styles.css` | Estilos (tema oscuro, rojo `#e12a35`, fuentes Barlow Condensed + Inter). Se añaden reglas al final. |
-| `script.js` | Redes sociales, menú móvil, filtros y contadores, portadas, galería de capturas, pendientes, en desarrollo y formulario de contacto. |
+| `script.js` | Redes sociales, menú móvil, filtros y contadores, portadas, pendientes, en desarrollo y formulario de contacto. |
 | `proyectos.js` | **Datos** de "En desarrollo" (`EN_DESARROLLO`) y "Pendientes" (`PENDIENTES`). Se carga antes que `script.js`. |
 | `img/` | Portadas, capturas, logo y banner. |
 | `og-image.png`, `favicon.png`, `apple-touch-icon.png` | Vista previa al compartir e iconos. |
 | `robots.txt`, `sitemap.xml` | Para Google (`sitemap.xml` lo rehace `tools/fichas.py`). |
 | `juegos/<slug>.html` | **Ficha de cada traducción terminada** (generada, no editar a mano). |
 | `ficha.js` | Menú móvil y visor de capturas de las fichas. |
-| `tools/fichas.py` + `tools/fichas.json` | Generador de las fichas y sus textos propios (sinopsis, resumen, datos del juego). |
+| `tools/fichas.py` + `tools/fichas.json` | **Todos los datos de las terminadas** y el generador de tarjetas + fichas. |
 
 **No borrar nunca** la línea `<meta name="google-site-verification" ...>` de `index.html`
 (es la verificación de Google Search Console).
 
-## Traducciones terminadas (tarjetas en `index.html`)
+## Traducciones terminadas: TODO sale de `tools/fichas.json` (desde el 23/12/2026)
 
-Cada juego es un `<article class="project-card" data-platform="pc|ps2">`. Desde el 20/12/2026 las terminadas van
-**por secciones** (`.project-group`): **PC** con dos subsecciones (`.project-subgroup`): "★ Pedidos por la comunidad"
-(Spirit Hunter: Death Mark, Utawarerumono, Lost Dimension, Monark) y "Mis traducciones"; y **PlayStation 2**. Cada una tiene su `.project-grid`.
-Un juego nuevo va el primero de SU subsección (pedido por la comunidad o no: preguntarle si no lo dice).
-Dentro de cada una, la más reciente va **la primera**. Los filtros Todos/PC/PS2 ocultan también las secciones. Contadores, números de portada
-y filtros se calculan solos.
+**Ya no se editan tarjetas a mano.** Cada traducción terminada es una entrada de `tools/fichas.json` y
+`python3 tools/fichas.py` genera:
+- las **tarjetas de la portada** (`index.html`, entre `<!-- TARJETAS:INICIO -->` y `<!-- TARJETAS:FIN -->`): estilo
+  alexen64bits, solo portada + etiqueta de género (roja) + plataforma + «¡Nuevo!» + título + frase corta (`resumen`) +
+  «● Terminada» y versión. Toda la tarjeta es un enlace a la ficha. Descarga y capturas **solo en la ficha**.
+- las **fichas** `juegos/<slug>.html` (no editar a mano) y `sitemap.xml`.
 
-Estructura de una tarjeta (copiar una existente):
-- `.cover` con `data-img="slug"` (y opcional `data-src="URL externa"` como portada de reserva).
-- `.project-top` → `<span class="platform">PC · STEAM</span><span class="status">● TERMINADO</span>`
-- `<h3>Título</h3>` y `<p>Traducción al castellano · Versión X</p>` (puede llevar `<b class="improved">…</b>` en rojo).
-- `<details class="translated"><summary>Qué está traducido</summary><ul><li><b>Inicio en negrita,</b> resto…</li>…</ul></details>`
-  - sublistas: `<ul class='sublist'>…</ul>` dentro de un `<li>`.
-  - aclaraciones/notas: `<p class="translated-note">…</p>` dentro del `<details>` (recuadro con línea roja).
-  - novedades de versión: segundo `<details class="translated changes">` con `<p class="changes-title">`.
-- `.project-links` → `<a href="MEDIAFIRE" target="_blank" rel="noopener">Descargar parche ↗</a>`
+Secciones: **PC** («★ Pedidos por la comunidad» y «Mis traducciones») y **PlayStation 2**; los filtros Todos/PC/PS2,
+contadores y números de portada se calculan solos. **El orden de `fichas.json` es el orden de la web** (dentro de cada
+grupo, el más reciente primero).
+
+Campos de cada entrada (clave = slug):
+- `titulo`, `grupo` (`comunidad` | `mios` | `ps2`), `plataforma` (p. ej. "PC · STEAM"), `version` ("Versión 1.0"),
+  `nuevo` (true solo en el último terminado), `descarga` (Mediafire), `etiqueta` (género corto de la tarjeta: JRPG, Terror,
+  RPG táctico, Detectives…), `portada` {`clase`, `src` (URL de Steam si no hay img/<slug>.jpg), `kicker`, `titulo`, `sub`:
+  textos de la portada de reserva}.
+- `traducido` (HTML: `<ul><li><b>Inicio en negrita,</b> resto…</li></ul>`, sublistas `<ul class='sublist'>`),
+  `notas` (HTML `<p class="translated-note"><b>Sin traducir a propósito:</b> …</p>`), `novedades` (opcional:
+  [{`titulo`: "Novedades de la V2", `html`: con `<p class="changes-title">` y listas}]), `cambios` (opcional: frases
+  cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador).
+- `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
+  `distribuye`, `lanzamiento`, `fecha` (de la traducción, DD/MM/AAAA), `steam` (appid).
+
+La ficha (idea de alexen64bits, **sin** «Cómo instalar»): cabecera con portada, botones Descargar / Ver capturas /
+Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el formulario relleno), tira de datos,
+«De qué va» + «Ficha del juego», «La traducción» (traducido + lo que se deja sin traducir), «Historial de versiones»
+y galería (visor en `ficha.js`).
 
 Slugs actuales: `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
-
-### Fichas de cada juego (`juegos/<slug>.html`, desde el 23/12/2026)
-Cada terminada tiene su página (idea sacada de alexen64bits, **sin** apartado de «Cómo instalar»): cabecera con portada,
-botones Descargar / Ver capturas / Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el formulario relleno),
-tira de datos (idioma, plataforma, versión, fecha, estado), «De qué va» (sinopsis) + «Ficha del juego», «La traducción»
-(qué está traducido + recuadro de lo que se deja sin traducir), «Historial de versiones» y galería de capturas.
-- **Se generan con `python3 tools/fichas.py`**: lee las tarjetas de `index.html` (lo traducido, las notas `translated-note`,
-  las novedades `translated changes`, la descarga, la versión, si está en «Pedidos por la comunidad»), las capturas de `img/`
-  y los textos de `tools/fichas.json` (`steam`, `desarrolla`, `distribuye`, `lanzamiento`, `fecha` de la traducción, `genero`,
-  `resumen` = la frase de lo que se ha hecho, `sinopsis` = párrafos escritos con nuestras palabras).
-  También pone en cada tarjeta el título enlazado y el botón «Ver ficha →», y rehace `sitemap.xml`.
-- **Al terminar un juego o cambiar una tarjeta**: añadir su entrada en `fichas.json` (si falta, el script avisa) y volver a
-  ejecutar el script. Cambios cortos de una versión que no merecen salir en la tarjeta: campo `cambios` (lista de frases)
-  en `fichas.json`, solo se ven en la ficha. Neptunia y Caligula Effect 2: la V1.1 solo corrigió un fallo del instalador.
 
 ### Imágenes
 - **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla
@@ -100,8 +97,8 @@ Novedad: …
 Respetar su texto tal cual (él escribe "español"; la web usa "castellano" en el resto).
 
 **Al terminar un juego**: pedirle enlace de descarga, versión, texto de "Qué está traducido"
-y capturas; crear su tarjeta la primera de su subsección, quitarlo de `EN_DESARROLLO`, escribir su entrada en
-`tools/fichas.json` (sinopsis propia) y ejecutar `python3 tools/fichas.py`.
+y capturas; añadir su entrada en `tools/fichas.json` la primera de su grupo (con `nuevo: true`, quitándoselo al anterior,
+y sinopsis propia), quitarlo de `EN_DESARROLLO` y ejecutar `python3 tools/fichas.py`.
 
 ## Traspasos entre conversaciones (regla de Lemulte)
 Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUDE.md al día (estado actual,
