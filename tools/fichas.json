@@ -29,16 +29,16 @@
     "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes, algunos términos japoneses y el logo del juego. La traducción no modifica las voces ni los vídeos.</p>",
     "cifras": [
       {
+        "valor": "15.184",
+        "texto": "entradas de texto traducidas"
+      },
+      {
+        "valor": "~121.000",
+        "texto": "palabras"
+      },
+      {
         "valor": "+470",
         "texto": "guiones de la historia, eventos y combates"
-      },
-      {
-        "valor": "225",
-        "texto": "textos al examinar los escenarios"
-      },
-      {
-        "valor": "16",
-        "texto": "mapas con sus rótulos y mensajes"
       },
       {
         "valor": "12",
@@ -478,7 +478,7 @@
       "Cuando está a punto de morir en una misión, dos brujas misteriosas le salvan la vida dándole sangre de dragón. Con sus nuevos poderes, su destino queda unido al de ellas y acaba luchando contra el Imperio, los cazadores de dragones y una bruja más poderosa que ninguna, mientras intentan escapar de la maldición del dragón."
     ],
     "traducido": "<ul><li><b>Todos los guiones de la historia,</b> las rutas y los epílogos.</li><li><b>Las escenas y los textos de los DLC,</b> incluidos los avisos de contenido descargable que salen al empezar partida.</li><li><b>Las opciones de las decisiones</b> durante la historia.</li><li><b>Menús, objetos, equipo, enemigos, habilidades, lugares, misiones,</b> tutoriales (texto e imágenes) y resúmenes de capítulo.</li><li><b>Títulos de capítulo,</b> nombres de zona y rótulos de la interfaz.</li><li><b>Opciones gráficas</b> y pantallas de guardar/cargar.</li><li><b>El vídeo del prólogo,</b> con voces en inglés y en japonés.</li></ul>",
-    "notas": "",
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y los de los dragones y jefes.</p>",
     "cifras": [
       {
         "valor": "13.537",
