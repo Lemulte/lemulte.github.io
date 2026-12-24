@@ -30,9 +30,9 @@ const EN_DESARROLLO = [
    img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
-  comunidad: [],
-  mios: [
+  comunidad: [
     { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", estado: "En revisión",
       img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg" }
-  ]
+  ],
+  mios: []
 };

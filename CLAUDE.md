@@ -129,8 +129,8 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 %; sin marcar como pedidos (falta que lo confirme) →
   PROGRESS ORDERS (3090610) 30 % y The Piper of Dawn (3804370, imagen con código en la ruta) 15 %.
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → vacío. "Mis pendientes": TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
-  "En revisión", imagen enlazada de nintendo.com; falta que confirme si es pedido). Los Super Robot Wars se quitaron el 19/12.
+- **Pendientes**: comunidad → TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
+  "En revisión", imagen enlazada de nintendo.com). "Mis pendientes": vacío. Los Super Robot Wars se quitaron el 19/12.
   El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
