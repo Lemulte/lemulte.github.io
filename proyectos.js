@@ -19,9 +19,6 @@ const EN_DESARROLLO = [
   { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · GOG", steam: 333980, porcentaje: 65, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
     novedades: [] },
   { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 30, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
-    novedades: [] },
-  { juego: "The Piper of Dawn", plataforma: "PC · STEAM", steam: 3804370, porcentaje: 15, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
-    img: "https://shared.steamstatic.com/store_item_assets/steam/apps/3804370/b0b1618ddb8da523981054d022b748fc55222d75/header.jpg",
     novedades: [] }
 ];
 

@@ -126,8 +126,8 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
 - **En desarrollo** (24/12/2026, todos "Traduciendo" y pedidos por la comunidad): Spirit Hunter: Death Mark II (2080800) 80 %,
   Undernauts: Labyrinth of Yomi (1570510) 70 %, AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 70 %,
-  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 %,
-  PROGRESS ORDERS (3090610) 30 % y The Piper of Dawn (3804370, imagen con código en la ruta) 15 %.
+  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 % y
+  PROGRESS ORDERS (3090610) 30 %. The Piper of Dawn se quitó el 24/12 (inviable por limitaciones de IA): no volver a ponerlo.
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
   "En revisión", imagen enlazada de nintendo.com). "Mis pendientes": vacío. Los Super Robot Wars se quitaron el 19/12.
