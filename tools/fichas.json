@@ -1,10 +1,40 @@
 {
+  "spirit-hunter-ng": {
+    "titulo": "Spirit Hunter: NG",
+    "grupo": "comunidad",
+    "plataforma": "PC · STEAM",
+    "version": "Versión 1.2",
+    "primera_publicada": true,
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/4fdsnwub68ex2yd/Traduccion_Spirit_Hunter_NG_v1.2.rar/file",
+    "etiqueta": "Terror",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://shared.steamstatic.com/store_item_assets/steam/apps/1100430/capsule_616x353.jpg",
+      "kicker": "SPIRIT HUNTER",
+      "titulo": "NG",
+      "sub": "ESPAÑOL · PC"
+    },
+    "steam": 1100430,
+    "desarrolla": "EXPERIENCE",
+    "distribuye": "Aksys Games",
+    "lanzamiento": "2019 (PC)",
+    "fecha": "24/12/2026",
+    "genero": "Aventura de terror / novela visual",
+    "resumen": "Traducción al castellano de toda la historia, los objetos, los menús, la galería y las imágenes con texto, con la fuente del juego adaptada a las letras españolas.",
+    "sinopsis": [
+      "Akira Kijima es un joven de vida complicada, más acostumbrado a resolver los problemas a golpes que a hacer preguntas. Todo cambia cuando la pequeña Ami desaparece de su propia casa a manos de Kakuya, una misteriosa entidad que lo arrastra a un juego macabro.",
+      "Para recuperarla tendrás que investigar las leyendas urbanas de la zona, linterna en mano, y enfrentarte a los espíritus que se esconden tras ellas con la ayuda de unos compañeros de lo más variopintos. Es la segunda entrega de la saga Spirit Hunter, después de Death Mark, y aquí también una mala decisión puede salir muy cara."
+    ],
+    "traducido": "<ul><li><b>Toda la historia,</b> del prólogo al epílogo: diálogos, narración, textos al examinar los escenarios, opciones y finales malos.</li><li><b>Todos los objetos,</b> el tutorial, las notas del caso, los mensajes y las tarjetas de D-Man y las fichas de personajes.</li><li><b>Los nombres de los lugares del mapa</b> y lo que se cuenta al moverse.</li><li><b>La galería,</b> incluidas las fichas de personajes que solo salen allí.</li><li><b>Los menús, las opciones</b> y los avisos de guardar y cargar.</li><li><b>Las imágenes con texto:</b> título, capítulos, fechas, postales, revista, planos...</li><li><b>Las letras españolas</b> (á, é, í, ó, ú, ü, ñ, ¿, ¡) en la fuente del juego.</li></ul>",
+    "notas": "<p class=\"translated-note\"><b>Se queda como estaba:</b> la letra de una canción en la ficha de Hazuki, los vídeos, «Auto» y los logotipos.</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con el idioma en inglés (English).</p>"
+  },
   "spirit-hunter-death-mark": {
     "titulo": "Spirit Hunter: Death Mark",
     "grupo": "comunidad",
     "plataforma": "PC · STEAM",
     "version": "Versión 1.0",
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/5qklmp8z7ryvw0o/Traduccion_Spirit_Hunter_Death_Mark_v1.0.rar/file",
     "etiqueta": "Terror",
     "portada": {

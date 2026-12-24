@@ -46,9 +46,10 @@ Campos de cada entrada (clave = slug):
 - `traducido` (HTML: `<ul><li><b>Inicio en negrita,</b> resto…</li></ul>`, sublistas `<ul class='sublist'>`),
   `notas` (HTML `<p class="translated-note"><b>Sin traducir a propósito:</b> …</p>`), `novedades` (opcional:
   [{`titulo`: "Novedades de la V2", `html`: con `<p class="changes-title">` y listas}]), `cambios` (opcional: frases
-  cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador).
+  cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador),
+  `primera_publicada` (opcional, true si la primera versión que sale en la web no es la 1.0, p. ej. NG v1.2: así el historial no inventa una 1.0).
 - `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
-  traducidas"}] (3 o 4 queda mejor). Las 14 fichas ya las tienen (23/12/2026: las de Death Mark, Utawarerumono, Lost Dimension,
+  traducidas"}] (3 o 4 queda mejor). Las tienen todas menos Spirit Hunter: NG (pedirle el total de líneas/palabras o el traspaso) (23/12/2026: las de Death Mark, Utawarerumono, Lost Dimension,
   Monark y Dragon Star Varnir salen de los traspasos de cada traducción). Al terminar un juego, pedirle a Lemulte su
   TRASPASO/ESTADO y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
@@ -59,7 +60,7 @@ Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el for
 «De qué va» + «Ficha del juego», «La traducción» (traducido + lo que se deja sin traducir), «Historial de versiones»
 y galería (visor en `ficha.js`).
 
-Slugs actuales: `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -109,9 +110,10 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 23/12/2026)
+## Estado actual (actualizado el 24/12/2026)
 
-- **14 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
+- **15 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
+  4 capturas, portada enlazada de Steam capsule_616x353, sin cifras todavía) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
   appid 980830, 5 capturas, nota "Sin traducir a propósito", portada enlazada de Steam capsule_616x353) → Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
   PC · Steam, appid 4264260, 4 capturas, nota "Sin traducir a propósito"; portada enlazada de Steam con código en la ruta:
   `.../apps/4264260/22ce513584b0b8eebe23138b4a700af0c523936a/capsule_616x353.jpg`) → Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
@@ -119,24 +121,26 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 (V1.1, enlace puesto el 16/12) → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: Death Mark); al añadir uno nuevo se le quita al anterior.
+  "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: NG); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo** (23/12/2026, todos "Traduciendo" y pedidos por la comunidad): Spirit Hunter: NG (1100430) 80 %,
-  Spirit Hunter: Death Mark II (2080800) 20 %, Undernauts: Labyrinth of Yomi (1570510) 15 %,
-  AKIBA'S TRIP: Hellbound & Debriefed (1236780) 10 % y AKIBA'S TRIP: Undead & Undressed (333980) 10 %.
+- **En desarrollo** (24/12/2026, todos "Traduciendo"): pedidos por la comunidad → Spirit Hunter: Death Mark II (2080800) 80 %,
+  Undernauts: Labyrinth of Yomi (1570510) 70 %, AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 70 % y
+  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 %; sin marcar como pedidos (falta que lo confirme) →
+  PROGRESS ORDERS (3090610) 30 % y The Piper of Dawn (3804370, imagen con código en la ruta) 15 %.
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → vacío (el 23/12 los cuatro que había pasaron a En desarrollo). Los Super Robot Wars se quitaron el 19/12.
-  "Mis pendientes": vacío. El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
+- **Pendientes**: comunidad → vacío. "Mis pendientes": TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
+  "En revisión", imagen enlazada de nintendo.com; falta que confirme si es pedido). Los Super Robot Wars se quitaron el 19/12.
+  El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
-  Hechos: Neptunia, Conception II, Monark, Lost Dimension, Death Mark (22/12: su vertical de Steam `portrait.png` es solo la cabecera
+  Hechos: Spirit Hunter: NG (24/12), Neptunia, Conception II, Monark, Lost Dimension, Death Mark (22/12: su vertical de Steam `portrait.png` es solo la cabecera
   sobre un degradado, así que la portada se hizo con `capsule_616x353` centrada sobre su fondo difuminado), Utawarerumono (19/12; en juegos nuevos de Steam la vertical
   se saca con la API IStoreBrowseService/GetItems include_assets → `library_capsule_2x`, que lleva código en la ruta). Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
   (carpeta ya concedida en ese chat; en uno nuevo hay que pedir acceso).
   Cómo conseguir la portada de Steam (el entorno no tiene internet): abrirla en el navegador integrado, ponerle tamaño de
   ventana 600×900 con la imagen a 600×900 fija, y hacer un `screenshot` a escala 1 (sale a 600×900 exacto y se guarda en
-  /tmp/claude-tool-results/…). OJO: el `zoom` por mitades falló el 12/12 (la mitad de arriba salió ampliada y no casaba). (La descarga a Descargas funcionó un día y otro no.)
+  /tmp/claude-tool-results/…; el 24/12 hubo que poner la imagen a 100vw×100vh para que saliera a 600×900). OJO: el `zoom` por mitades falló el 12/12 (la mitad de arriba salió ampliada y no casaba). (La descarga a Descargas funcionó un día y otro no.)
 - Cuando Lemulte solo da porcentaje y fecha, actualizar `porcentaje` y `fecha` sin añadir novedades.
 - Revisión pendiente para una posible V1.1 de Conception PLUS (se le avisó): en las capturas siguen en inglés
   la pantalla de misiones (QUEST INFORMATION, CONDITIONS, REWARD, MONEY, NEW), la imagen del tutorial de

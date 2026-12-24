@@ -97,6 +97,7 @@ def ficha(t):
     cambios_html = ''.join(f"<h3>{n['titulo']}</h3>{n['html']}" for n in t.get('novedades', []))
 
     historial = []
+    primera = ver.startswith('1.0') or d.get('primera_publicada')  # primera versión que se publica, aunque sea la 1.2
     if not cambios_html and d.get('cambios'):  # cambios cortos que solo salen en la ficha (fichas.json)
         cambios_html = '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in d['cambios']) + '</ul>'
     if cambios_html:
@@ -104,8 +105,8 @@ def ficha(t):
         historial.append('<div class="version-item"><div class="version-tag">Versión anterior</div><div class="version-body"><p>Primera versión publicada del parche.</p></div></div>')
     else:
         fecha = f' el {d["fecha"]}' if d.get('fecha') else ''
-        historial.append(f'<div class="version-item actual"><div class="version-tag">{esc(ver)} · actual</div><div class="version-body"><p>Versión publicada{fecha}. {"" if ver.startswith("1.0") else "Mejora la versión anterior del parche."}</p></div></div>')
-        if not ver.startswith('1.0'):
+        historial.append(f'<div class="version-item actual"><div class="version-tag">{esc(ver)} · actual</div><div class="version-body"><p>Versión publicada{fecha}. {"" if primera else "Mejora la versión anterior del parche."}</p></div></div>')
+        if not primera:
             historial.append('<div class="version-item"><div class="version-tag">1.0</div><div class="version-body"><p>Primera versión publicada del parche.</p></div></div>')
 
     datos_juego = [('Género', d.get('genero')), ('Desarrolla', d.get('desarrolla')), ('Distribuye', d.get('distribuye')),
