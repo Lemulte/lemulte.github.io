@@ -49,9 +49,9 @@ Campos de cada entrada (clave = slug):
   cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador),
   `primera_publicada` (opcional, true si la primera versión que sale en la web no es la 1.0, p. ej. NG v1.2: así el historial no inventa una 1.0).
 - `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
-  traducidas"}] (3 o 4 queda mejor). Las tienen todas menos Spirit Hunter: NG (pedirle el total de líneas/palabras o el traspaso) (23/12/2026: las de Death Mark, Utawarerumono, Lost Dimension,
+  traducidas"}] (3 o 4 queda mejor). Las tienen todas las fichas (NG: contadas el 24/12/2026 de `E:\Juegos PC\Spirit.Hunter.NG-Chronos\Spirit Hunter NG\Traduccion_ES`, glosario y carpeta `es`; las de Death Mark, Utawarerumono, Lost Dimension,
   Monark y Dragon Star Varnir salen de los traspasos de cada traducción). Al terminar un juego, pedirle a Lemulte su
-  TRASPASO/ESTADO y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
+  TRASPASO/ESTADO (o permiso de lectura a la carpeta del juego, donde suele estar la traducción) y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
   `distribuye`, `lanzamiento`, `fecha` (de la traducción, DD/MM/AAAA), `steam` (appid).
 
@@ -113,7 +113,7 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
 ## Estado actual (actualizado el 24/12/2026)
 
 - **15 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
-  4 capturas, portada enlazada de Steam capsule_616x353, sin cifras todavía) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
+  4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
   appid 980830, 5 capturas, nota "Sin traducir a propósito", portada enlazada de Steam capsule_616x353) → Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
   PC · Steam, appid 4264260, 4 capturas, nota "Sin traducir a propósito"; portada enlazada de Steam con código en la ruta:
   `.../apps/4264260/22ce513584b0b8eebe23138b4a700af0c523936a/capsule_616x353.jpg`) → Lost Dimension (V1.0, 12/12/2026, PC · Steam, appid 626600,
