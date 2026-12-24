@@ -124,9 +124,9 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: NG); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo** (24/12/2026, todos "Traduciendo"): pedidos por la comunidad → Spirit Hunter: Death Mark II (2080800) 80 %,
-  Undernauts: Labyrinth of Yomi (1570510) 70 %, AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 70 % y
-  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 %; sin marcar como pedidos (falta que lo confirme) →
+- **En desarrollo** (24/12/2026, todos "Traduciendo" y pedidos por la comunidad): Spirit Hunter: Death Mark II (2080800) 80 %,
+  Undernauts: Labyrinth of Yomi (1570510) 70 %, AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 70 %,
+  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 %,
   PROGRESS ORDERS (3090610) 30 % y The Piper of Dawn (3804370, imagen con código en la ruta) 15 %.
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: comunidad → TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
