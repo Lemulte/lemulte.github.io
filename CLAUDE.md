@@ -49,7 +49,7 @@ Campos de cada entrada (clave = slug):
   cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador),
   `primera_publicada` (opcional, true si la primera versión que sale en la web no es la 1.0, p. ej. NG v1.2: así el historial no inventa una 1.0).
 - `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
-  traducidas"}] (3 o 4 queda mejor). Las tienen todas las fichas (NG: contadas el 24/12/2026 de `E:\Juegos PC\Spirit.Hunter.NG-Chronos\Spirit Hunter NG\Traduccion_ES`, glosario y carpeta `es`; las de Death Mark, Utawarerumono, Lost Dimension,
+  traducidas"}] (3 o 4 queda mejor). Las tienen todas las fichas (Death Mark II: contadas el 26/12/2026 en `E:\Juegos PC\Spirit.Hunter.Death.Mark.II.Build.14702864\Spirit Hunter Death Mark II\Traduccion_ES\es`; NG: contadas el 24/12/2026 de `E:\Juegos PC\Spirit.Hunter.NG-Chronos\Spirit Hunter NG\Traduccion_ES`, glosario y carpeta `es`; las de Death Mark, Utawarerumono, Lost Dimension,
   Monark y Dragon Star Varnir salen de los traspasos de cada traducción). Al terminar un juego, pedirle a Lemulte su
   TRASPASO/ESTADO (o permiso de lectura a la carpeta del juego, donde suele estar la traducción) y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
@@ -60,13 +60,15 @@ Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el for
 «De qué va» + «Ficha del juego», «La traducción» (traducido + lo que se deja sin traducir), «Historial de versiones»
 y galería (visor en `ficha.js`).
 
-Slugs actuales: `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `spirit-hunter-death-mark-ii`, `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
 - **Portada**: `img/<slug>.jpg|png|webp` (horizontal ~16:9; si es vertical o cuadrada, componerla
   centrada sobre un fondo difuminado de la propia imagen a 1200×690).
 - **Capturas**: `img/<slug>-1.webp`, `-2`, `-3`… numeradas sin huecos, en el orden que diga Lemulte.
+  OJO: un slug no puede acabar en `-2` si existe el mismo sin número con capturas (`juego-2.webp` sería la captura 2 del primero
+  y saldría de portada): por eso Death Mark II es `spirit-hunter-death-mark-ii`.
   Se convierten a WebP (máx. 1600 px de ancho, calidad ~86). Salen en la galería de la ficha (regenerar con tools/fichas.py).
 - Si una captura tiene avisos superpuestos (NVIDIA, datos del emulador), taparlos con inpainting
   y avisarle.
@@ -110,9 +112,10 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 24/12/2026)
+## Estado actual (actualizado el 26/12/2026)
 
-- **15 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
+- **16 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: Death Mark II (V1.0, 26/12/2026, PC · Steam, appid 2080800,
+  4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
   appid 980830, 5 capturas, nota "Sin traducir a propósito", portada enlazada de Steam capsule_616x353) → Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
   PC · Steam, appid 4264260, 4 capturas, nota "Sin traducir a propósito"; portada enlazada de Steam con código en la ruta:
@@ -121,16 +124,16 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 (V1.1, enlace puesto el 16/12) → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: NG); al añadir uno nuevo se le quita al anterior.
+  "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: Death Mark II); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo** (24/12/2026, todos "Traduciendo" y pedidos por la comunidad): Spirit Hunter: Death Mark II (2080800) 80 %,
-  Undernauts: Labyrinth of Yomi (1570510) 70 %, AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 70 %,
-  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 65 % y
-  PROGRESS ORDERS (3090610) 30 %. The Piper of Dawn se quitó el 24/12 (inviable por limitaciones de IA): no volver a ponerlo.
+- **En desarrollo** (26/12/2026): pedidos por la comunidad y "Traduciendo" → Undernauts: Labyrinth of Yomi (1570510) 90 %,
+  AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 80 %, AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 70 %,
+  PROGRESS ORDERS (3090610) 60 % y TOKYO CHRONOS & ALTDEUS TWIN PACK (Nintendo Switch, imagen enlazada de nintendo.com) 10 %.
+  Proyecto propio de Lemulte (`pedido: false`) → FATAL TWELVE (Nintendo Switch, imagen de nintendo.com) 5 %, "Empezando".
+  The Piper of Dawn se quitó el 24/12 (inviable por limitaciones de IA): no volver a ponerlo.
   Los porcentajes admiten decimales y se muestran con coma.
-- **Pendientes**: comunidad → TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (Nintendo Switch,
-  "En revisión", imagen enlazada de nintendo.com). "Mis pendientes": vacío. Los Super Robot Wars se quitaron el 19/12.
+- **Pendientes**: las dos listas vacías (TOKYO CHRONOS pasó a En desarrollo el 26/12). Los Super Robot Wars se quitaron el 19/12.
   El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).

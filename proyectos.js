@@ -10,15 +10,19 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  { juego: "Spirit Hunter: Death Mark II", plataforma: "PC · STEAM", steam: 2080800, porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
+  { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", steam: 1570510, porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-26", pedido: true,
     novedades: [] },
-  { juego: "Undernauts: Labyrinth of Yomi", plataforma: "PC · STEAM", steam: 1570510, porcentaje: 70, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
+  { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · GOG", steam: 1236780, porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-26", pedido: true,
     novedades: [] },
-  { juego: "AKIBA'S TRIP: Hellbound & Debriefed", plataforma: "PC · GOG", steam: 1236780, porcentaje: 70, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
+  { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · GOG", steam: 333980, porcentaje: 70, estado: "Traduciendo", fecha: "2026-12-26", pedido: true,
     novedades: [] },
-  { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · GOG", steam: 333980, porcentaje: 65, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
+  { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 60, estado: "Traduciendo", fecha: "2026-12-26", pedido: true,
     novedades: [] },
-  { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 30, estado: "Traduciendo", fecha: "2026-12-24", pedido: true,
+  { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", porcentaje: 10, estado: "Traduciendo", fecha: "2026-12-26", pedido: true,
+    img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg",
+    novedades: [] },
+  { juego: "FATAL TWELVE", plataforma: "NINTENDO SWITCH", porcentaje: 5, estado: "Empezando", fecha: "2026-12-26", pedido: false,
+    img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_FatalTwelve_image1280w.jpg",
     novedades: [] }
 ];
 
@@ -27,9 +31,6 @@ const EN_DESARROLLO = [
    img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
-  comunidad: [
-    { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", estado: "En revisión",
-      img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg" }
-  ],
+  comunidad: [],
   mios: []
 };

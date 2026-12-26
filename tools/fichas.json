@@ -1,11 +1,58 @@
 {
+  "spirit-hunter-death-mark-ii": {
+    "titulo": "Spirit Hunter: Death Mark II",
+    "grupo": "comunidad",
+    "plataforma": "PC · STEAM",
+    "version": "Versión 1.0",
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/espyvgx2hfzg0k0/Traduccion_Spirit_Hunter_Death_Mark_II_v1.0.rar/file",
+    "etiqueta": "Terror",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://shared.steamstatic.com/store_item_assets/steam/apps/2080800/capsule_616x353.jpg",
+      "kicker": "SPIRIT HUNTER",
+      "titulo": "DEATH MARK II",
+      "sub": "ESPAÑOL · PC"
+    },
+    "steam": 2080800,
+    "desarrolla": "EXPERIENCE",
+    "distribuye": "Aksys Games",
+    "lanzamiento": "2024 (PC)",
+    "fecha": "26/12/2026",
+    "genero": "Aventura de terror / novela visual",
+    "resumen": "Traducción al castellano de toda la historia, los dos capítulos extra, los objetos, los menús, los tutoriales y las imágenes con texto.",
+    "sinopsis": [
+      "En la Academia Konoehara, un prestigioso instituto a las afueras de la ciudad H de Tokio, los alumnos hablan en voz baja del Difunto: un ser de leyenda que anuncia con un aviso quién será el siguiente en morir. Cuando los rumores empiezan a cobrarse víctimas, el centro pide ayuda a Kazuo Yashiki, el Doctor de Espíritus.",
+      "Tendrás que recorrer de noche los pasillos del instituto, reunir pistas y elegir bien a tu acompañante, porque en los Actos de Suspense un paso en falso puede ser el último. Es la tercera entrega de la saga Spirit Hunter y continuación directa del primer Death Mark, con caras conocidas y espíritus nuevos."
+    ],
+    "traducido": "<ul><li><b>Todos los diálogos y la narración:</b> prólogo, los siete capítulos, finales, epílogo y los dos capítulos extra (DLC).</li><li><b>Los combates,</b> los textos al explorar los escenarios, los documentos y las charlas de los acompañantes.</li><li><b>Objetos, tienda y acciones de los Actos de Suspense,</b> almas perdidas, fichas de personajes, Archivo de espíritus y galería.</li><li><b>Menús, opciones</b> (también las de pantalla de PC), tutoriales, ayuda y avisos de guardar y cargar.</li><li><b>Las imágenes con texto:</b> menú de título, rótulos y botones de la interfaz, títulos de inicio y final de capítulo, frases de la introducción y del final, avisos de arranque e ilustraciones.</li></ul>",
+    "notas": "<p class=\"translated-note\"><b>Se queda en inglés:</b> los créditos y la letra de la canción del final.</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con el idioma en inglés (English).</p>",
+    "cifras": [
+      {
+        "valor": "19.686",
+        "texto": "textos traducidos"
+      },
+      {
+        "valor": "+178.000",
+        "texto": "palabras en castellano"
+      },
+      {
+        "valor": "201",
+        "texto": "imágenes con texto redibujadas"
+      },
+      {
+        "valor": "109",
+        "texto": "objetos traducidos"
+      }
+    ]
+  },
   "spirit-hunter-ng": {
     "titulo": "Spirit Hunter: NG",
     "grupo": "comunidad",
     "plataforma": "PC · STEAM",
     "version": "Versión 1.2",
     "primera_publicada": true,
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/4fdsnwub68ex2yd/Traduccion_Spirit_Hunter_NG_v1.2.rar/file",
     "etiqueta": "Terror",
     "portada": {
