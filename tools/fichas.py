@@ -136,7 +136,7 @@ def ficha(t):
       <h2>Capturas <em>en castellano</em></h2>
       <div class="shots">{galeria}</div>
     </section>''' if fotos else ''
-    notas_bloque = f'<div class="ficha-notes"><h3>Lo que se deja sin traducir a propósito</h3>{notas_html}</div>' if notas_html else ''
+    notas_bloque = f'<div class="ficha-notes"><h3>{esc(t.get("titulo_notas", "Lo que se deja sin traducir a propósito"))}</h3>{notas_html}</div>' if notas_html else ''
     ld = json.dumps({"@context": "https://schema.org", "@type": "VideoGame", "name": titulo, "url": url, "image": img_abs,
                      "inLanguage": "es", "description": desc, "author": {"@type": "Person", "name": "Lemulte"}}, ensure_ascii=False)
 

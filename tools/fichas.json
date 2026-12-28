@@ -1,10 +1,40 @@
 {
+  "undernauts-labyrinth-of-yomi": {
+    "titulo": "Undernauts: Labyrinth of Yomi",
+    "grupo": "comunidad",
+    "plataforma": "PC · STEAM",
+    "version": "Versión 1.0",
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/3pqwkozezni2dgb/Traduccion_Undernauts_Labyrinth_of_Yomi_v1.0.rar/file",
+    "etiqueta": "JRPG",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://shared.steamstatic.com/store_item_assets/steam/apps/1570510/capsule_616x353.jpg",
+      "kicker": "LABYRINTH OF YOMI",
+      "titulo": "UNDERNAUTS",
+      "sub": "ESPAÑOL · PC"
+    },
+    "steam": 1570510,
+    "desarrolla": "EXPERIENCE / Poppy Works",
+    "distribuye": "Aksys Games",
+    "lanzamiento": "2021 (PC)",
+    "fecha": "28/12/2026",
+    "genero": "RPG de mazmorras por turnos",
+    "resumen": "Traducción completa al castellano de los diálogos, las misiones, los combates, los objetos, los menús, los tutoriales y las imágenes con texto.",
+    "sinopsis": [
+      "Tokio, 1979. Una estructura gigantesca y desconocida ha aparecido en plena ciudad y esconde en su interior Yomi, un laberinto plagado de monstruos del que se extrae el argen, un recurso valiosísimo. Los undernauts son los trabajadores que se juegan la vida bajando a buscarlo, y tú diriges al equipo de una pequeña empresa recién llegada al negocio.",
+      "Pero el primer día de trabajo se tuerce y os quedáis atrapados dentro. Para volver a la superficie tendrás que crear y mejorar un grupo de hasta seis personajes, explorar las mazmorras casilla a casilla en primera persona, abrirte camino con las flores de Yomi y superar combates por turnos en los que saber cuándo usar el Impulso marca la diferencia."
+    ],
+    "traducido": "<ul><li><b>Todos los diálogos y la narración,</b> las misiones y los eventos.</li><li><b>Objetos, habilidades, clases,</b> enemigos, estados y mensajes de combate.</li><li><b>Tutoriales,</b> ayuda y glosario.</li><li><b>Menús, opciones</b> y avisos de guardar y cargar.</li><li><b>Las imágenes con texto:</b> textos de la introducción y de los eventos, carteles de los distritos, pantallas de controles, fichas de estado, perfil y equipo, menú de título, rótulos de combate y del mapa, y fin del juego.</li></ul>",
+    "titulo_notas": "Antes de instalar",
+    "notas": "<p class=\"translated-note\">El español sustituye al inglés: hay que jugar con el idioma en inglés (English).</p><p class=\"translated-note\"><b>Espacio necesario:</b> unos 2 GB libres en el disco del juego, además de los 1,7 GB que ocupa la carpeta de la traducción ya descomprimida.</p>"
+  },
   "spirit-hunter-death-mark-ii": {
     "titulo": "Spirit Hunter: Death Mark II",
     "grupo": "comunidad",
     "plataforma": "PC · STEAM",
     "version": "Versión 1.0",
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/espyvgx2hfzg0k0/Traduccion_Spirit_Hunter_Death_Mark_II_v1.0.rar/file",
     "etiqueta": "Terror",
     "portada": {

@@ -44,12 +44,13 @@ Campos de cada entrada (clave = slug):
   RPG táctico, Detectives…), `portada` {`clase`, `src` (URL de Steam si no hay img/<slug>.jpg), `kicker`, `titulo`, `sub`:
   textos de la portada de reserva}.
 - `traducido` (HTML: `<ul><li><b>Inicio en negrita,</b> resto…</li></ul>`, sublistas `<ul class='sublist'>`),
-  `notas` (HTML `<p class="translated-note"><b>Sin traducir a propósito:</b> …</p>`), `novedades` (opcional:
+  `notas` (HTML `<p class="translated-note"><b>Sin traducir a propósito:</b> …</p>`), `titulo_notas` (opcional: título del recuadro de notas
+  si no trata de lo que queda sin traducir, p. ej. "Antes de instalar" en Undernauts), `novedades` (opcional:
   [{`titulo`: "Novedades de la V2", `html`: con `<p class="changes-title">` y listas}]), `cambios` (opcional: frases
   cortas para el historial, p. ej. Neptunia y Caligula 2: la V1.1 solo corrigió un fallo del instalador),
   `primera_publicada` (opcional, true si la primera versión que sale en la web no es la 1.0, p. ej. NG v1.2: así el historial no inventa una 1.0).
 - `cifras` (opcional): recuadros «El juego y la traducción» de la ficha, [{`valor`: "46.780", `texto`: "líneas de texto
-  traducidas"}] (3 o 4 queda mejor). Las tienen todas las fichas (Death Mark II: contadas el 26/12/2026 en `E:\Juegos PC\Spirit.Hunter.Death.Mark.II.Build.14702864\Spirit Hunter Death Mark II\Traduccion_ES\es`; NG: contadas el 24/12/2026 de `E:\Juegos PC\Spirit.Hunter.NG-Chronos\Spirit Hunter NG\Traduccion_ES`, glosario y carpeta `es`; las de Death Mark, Utawarerumono, Lost Dimension,
+  traducidas"}] (3 o 4 queda mejor). Las tienen todas las fichas menos Undernauts (Death Mark II: contadas el 26/12/2026 en `E:\Juegos PC\Spirit.Hunter.Death.Mark.II.Build.14702864\Spirit Hunter Death Mark II\Traduccion_ES\es`; NG: contadas el 24/12/2026 de `E:\Juegos PC\Spirit.Hunter.NG-Chronos\Spirit Hunter NG\Traduccion_ES`, glosario y carpeta `es`; las de Death Mark, Utawarerumono, Lost Dimension,
   Monark y Dragon Star Varnir salen de los traspasos de cada traducción). Al terminar un juego, pedirle a Lemulte su
   TRASPASO/ESTADO (o permiso de lectura a la carpeta del juego, donde suele estar la traducción) y sacarlas de ahí (líneas/frases, imágenes retocadas, letras añadidas a la fuente…), sin inventar ninguna.
 - `resumen` (frase de lo que se ha hecho), `sinopsis` (párrafos con nuestras palabras), `genero`, `desarrolla`,
@@ -60,7 +61,7 @@ Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el for
 «De qué va» + «Ficha del juego», «La traducción» (traducido + lo que se deja sin traducir), «Historial de versiones»
 y galería (visor en `ficha.js`).
 
-Slugs actuales: `spirit-hunter-death-mark-ii`, `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `undernauts-labyrinth-of-yomi`, `spirit-hunter-death-mark-ii`, `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -112,9 +113,10 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 26/12/2026)
+## Estado actual (actualizado el 28/12/2026)
 
-- **16 traducciones terminadas.** Orden (más reciente primero): Spirit Hunter: Death Mark II (V1.0, 26/12/2026, PC · Steam, appid 2080800,
+- **17 traducciones terminadas.** Orden (más reciente primero): Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
+  5 capturas, portada enlazada de Steam capsule_616x353; hecha solo con el Leeme, **sin `cifras`**: añadirlas si Lemulte pasa el traspaso) → Spirit Hunter: Death Mark II (V1.0, 26/12/2026, PC · Steam, appid 2080800,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
   appid 980830, 5 capturas, nota "Sin traducir a propósito", portada enlazada de Steam capsule_616x353) → Utawarerumono: Past and Present Rediscovered (V1.0, 19/12/2026,
@@ -124,13 +126,14 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 (V1.1, enlace puesto el 16/12) → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" solo lo lleva el último juego terminado (Spirit Hunter: Death Mark II); al añadir uno nuevo se le quita al anterior.
+  "¡Nuevo!" solo lo lleva el último juego terminado (Undernauts); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo** (26/12/2026): pedidos por la comunidad y "Traduciendo" → Undernauts: Labyrinth of Yomi (1570510) 90 %,
-  AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 80 %, AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 70 %,
-  PROGRESS ORDERS (3090610) 60 % y TOKYO CHRONOS & ALTDEUS TWIN PACK (Nintendo Switch, imagen enlazada de nintendo.com) 10 %.
-  Proyecto propio de Lemulte (`pedido: false`) → FATAL TWELVE (Nintendo Switch, imagen de nintendo.com) 5 %, "Empezando".
+- **En desarrollo** (28/12/2026), todos "Traduciendo". Pedidos por la comunidad → AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 90 %,
+  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 80 %, PROGRESS ORDERS (3090610) 80 %, TOKYO CHRONOS & ALTDEUS TWIN PACK
+  (Nintendo Switch, imagen de nintendo.com) 50 %, Root Letter (PS Vita, imagen de la versión de Steam 543240) 20 %, Zill O'll Infinite Plus
+  (PSP, imagen `img/zill-oll-infinite-plus.webp` hecha con el icono del juego) 15 %, Dusk Diver (911220) 10 % y Dusk Diver 2 (1792600) 10 %.
+  Proyecto propio de Lemulte (`pedido: false`) → FATAL TWELVE (Nintendo Switch, imagen de nintendo.com) 35 %.
   The Piper of Dawn se quitó el 24/12 (inviable por limitaciones de IA): no volver a ponerlo.
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: las dos listas vacías (TOKYO CHRONOS pasó a En desarrollo el 26/12). Los Super Robot Wars se quitaron el 19/12.
