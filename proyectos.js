@@ -23,7 +23,7 @@ const EN_DESARROLLO = [
     img: "https://shared.steamstatic.com/store_item_assets/steam/apps/543240/header.jpg",
     novedades: [] },
   { juego: "Zill O'll Infinite Plus", plataforma: "PSP", porcentaje: 15, estado: "Traduciendo", fecha: "2026-12-28", pedido: true,
-    img: "img/zill-oll-infinite-plus.webp",
+    img: "img/zill-oll-infinite-plus.webp?v=2",
     novedades: [] },
   { juego: "Dusk Diver", plataforma: "PC · STEAM", steam: 911220, porcentaje: 10, estado: "Traduciendo", fecha: "2026-12-28", pedido: true,
     novedades: [] },
