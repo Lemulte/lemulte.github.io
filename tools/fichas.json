@@ -2,10 +2,10 @@
   "akibas-trip-hellbound-debriefed": {
     "titulo": "AKIBA'S TRIP: Hellbound & Debriefed",
     "grupo": "comunidad",
-    "plataforma": "PC · GOG",
-    "version": "Versión 1.0",
+    "plataforma": "PC · GOG / STEAM",
+    "version": "Versión 1.1",
     "nuevo": true,
-    "descarga": "https://www.mediafire.com/file/6xczm3g5bs7kuf7/Traduccion_Akibas_trip_Hellbound_and_Debriefed_v1.0.rar/file",
+    "descarga": "https://www.mediafire.com/file/p2kmhgc6by4wd7v/Traduccion_Akibas_trip_Hellbound_and_Debriefed_v1.1.rar/file",
     "etiqueta": "Acción / RPG",
     "portada": {
       "clase": "cover-livestream",
@@ -25,7 +25,7 @@
       "Entre pelea y pelea recorrerás una Akihabara recreada tal y como era en 2011, con sus tiendas, sus vecinos y un montón de encargos disparatados, armado con lo que tengas a mano: desde un póster enrollado hasta una guitarra. ¿Ayudarás a NIRO, la agencia secreta que los persigue, te pondrás del lado de los Shadow Souls o cuidarás de tus amigos otakus? Tus decisiones llevan a finales distintos en esta versión renovada del primer juego de la saga."
     ],
     "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal, misiones, conversaciones de la calle y escenas de la hermana.</li><li><b>El móvil:</b> correos, Pitter, perfil, guía, notas y lista de misiones.</li><li><b>Menús, tiendas, objetos,</b> armas, ropa, descripciones, consejos y tutoriales.</li><li><b>Las imágenes con texto:</b> menú principal, rótulos de inicio y fin de misión, avisos iniciales, pantallas de carga, mapa de Akihabara, capturas de los tutoriales, garabatos de la hermana y minijuego de disparos.</li></ul>",
-    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y de algunos lugares y grupos (Back Street, Junk Street, Akiba Freedom Fighters...).</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con los textos en inglés (English). Está hecha para la versión de GOG; con otra versión puede que no funcione.</p>",
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y de algunos lugares y grupos (Back Street, Junk Street, Akiba Freedom Fighters...).</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con los textos en inglés (English). Funciona con las versiones de GOG y de Steam.</p>",
     "cifras": [
       {
         "valor": "70",
@@ -43,6 +43,10 @@
         "valor": "20",
         "texto": "pantallas de carga rehechas"
       }
+    ],
+    "steam": 1236780,
+    "cambios": [
+      "Ahora funciona con las versiones de GOG y de Steam."
     ]
   },
   "undernauts-labyrinth-of-yomi": {

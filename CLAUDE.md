@@ -115,8 +115,8 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
 
 ## Estado actual (actualizado el 30/12/2026)
 
-- **18 traducciones terminadas.** Orden (más reciente primero): AKIBA'S TRIP: Hellbound & Debriefed (V1.0, 30/12/2026, PC · GOG, appid 1236780,
-  5 capturas, portada enlazada de Steam capsule_616x353, `cifras` sacadas del TRASPASO y el glosario; sin campo `steam` a propósito: el parche es solo para GOG y no debe salir «Ver en Steam») → Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
+- **18 traducciones terminadas.** Orden (más reciente primero): AKIBA'S TRIP: Hellbound & Debriefed (V1.1, 30/12/2026, PC · GOG / Steam desde la V1.1, appid 1236780,
+  5 capturas, portada enlazada de Steam capsule_616x353, `cifras` sacadas del TRASPASO y el glosario) → Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
   5 capturas, portada enlazada de Steam capsule_616x353; hecha solo con el Leeme, **sin `cifras`**: añadirlas si Lemulte pasa el traspaso) → Spirit Hunter: Death Mark II (V1.0, 26/12/2026, PC · Steam, appid 2080800,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
