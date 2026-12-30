@@ -1,10 +1,56 @@
 {
+  "akibas-trip-hellbound-debriefed": {
+    "titulo": "AKIBA'S TRIP: Hellbound & Debriefed",
+    "grupo": "comunidad",
+    "plataforma": "PC · GOG",
+    "version": "Versión 1.0",
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/uk401hc10xat84r/Traduccion_Akibas_trip_Hellbound_and_Debriefed_v1.0.rar/file",
+    "etiqueta": "Acción / RPG",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://shared.steamstatic.com/store_item_assets/steam/apps/1236780/capsule_616x353.jpg",
+      "kicker": "AKIBA'S TRIP",
+      "titulo": "HELLBOUND & DEBRIEFED",
+      "sub": "ESPAÑOL · PC"
+    },
+    "desarrolla": "ACQUIRE",
+    "distribuye": "XSEED Games / Marvelous USA",
+    "lanzamiento": "2021 (PC)",
+    "fecha": "30/12/2026",
+    "genero": "Acción y RPG",
+    "resumen": "Traducción completa al castellano de los diálogos, las misiones, el móvil, los menús, las tiendas, los objetos y las imágenes con texto.",
+    "sinopsis": [
+      "Unas criaturas parecidas a los vampiros, los Shadow Souls, se esconden entre la gente de Akihabara, el barrio otaku de Tokio, y a ti te han convertido en una de ellas. Su punto débil es el sol, y también el tuyo: para vencerlas hay que dejar su piel al descubierto a base de golpes y tirones de ropa antes de que ellas te lo hagan a ti.",
+      "Entre pelea y pelea recorrerás una Akihabara recreada tal y como era en 2011, con sus tiendas, sus vecinos y un montón de encargos disparatados, armado con lo que tengas a mano: desde un póster enrollado hasta una guitarra. ¿Ayudarás a NIRO, la agencia secreta que los persigue, te pondrás del lado de los Shadow Souls o cuidarás de tus amigos otakus? Tus decisiones llevan a finales distintos en esta versión renovada del primer juego de la saga."
+    ],
+    "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal, misiones, conversaciones de la calle y escenas de la hermana.</li><li><b>El móvil:</b> correos, Pitter, perfil, guía, notas y lista de misiones.</li><li><b>Menús, tiendas, objetos,</b> armas, ropa, descripciones, consejos y tutoriales.</li><li><b>Las imágenes con texto:</b> menú principal, rótulos de inicio y fin de misión, avisos iniciales, pantallas de carga, mapa de Akihabara, capturas de los tutoriales, garabatos de la hermana y minijuego de disparos.</li></ul>",
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los nombres de los personajes y de algunos lugares y grupos (Back Street, Junk Street, Akiba Freedom Fighters...).</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con los textos en inglés (English). Está hecha para la versión de GOG; con otra versión puede que no funcione.</p>",
+    "cifras": [
+      {
+        "valor": "70",
+        "texto": "títulos de misión traducidos"
+      },
+      {
+        "valor": "37",
+        "texto": "imágenes de tutorial adaptadas"
+      },
+      {
+        "valor": "29",
+        "texto": "garabatos de la hermana rehechos"
+      },
+      {
+        "valor": "20",
+        "texto": "pantallas de carga rehechas"
+      }
+    ]
+  },
   "undernauts-labyrinth-of-yomi": {
     "titulo": "Undernauts: Labyrinth of Yomi",
     "grupo": "comunidad",
     "plataforma": "PC · STEAM",
     "version": "Versión 1.0",
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/3pqwkozezni2dgb/Traduccion_Undernauts_Labyrinth_of_Yomi_v1.0.rar/file",
     "etiqueta": "JRPG",
     "portada": {

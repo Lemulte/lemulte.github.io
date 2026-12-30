@@ -61,7 +61,7 @@ Avisar de un error (abre `index.html?motivo=error&juego=…#contacto` con el for
 «De qué va» + «Ficha del juego», «La traducción» (traducido + lo que se deja sin traducir), «Historial de versiones»
 y galería (visor en `ficha.js`).
 
-Slugs actuales: `undernauts-labyrinth-of-yomi`, `spirit-hunter-death-mark-ii`, `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
+Slugs actuales: `akibas-trip-hellbound-debriefed`, `undernauts-labyrinth-of-yomi`, `spirit-hunter-death-mark-ii`, `spirit-hunter-ng`, `spirit-hunter-death-mark`, `utawarerumono`, `lost-dimension`, `monark`, `conception-2`, `hyperdimension-neptunia-rebirth3`, `conception-plus`, `murders-on-the-yangtze-river`, `caligula-effect-overdose`,
 `caligula-effect-2`, `dragon-star-varnir`, `livestream`, `livestream-2`, `shadow-hearts-covenant`.
 
 ### Imágenes
@@ -113,9 +113,10 @@ Cuando la conversación se haga demasiado larga, **avisarle** y dejar este CLAUD
 lo último hecho, lo pendiente) para mudarse a un chat nuevo sin consumir de más. Recordárselo siempre que pase.
 En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` con permiso de escritura, clonarlo y leer este archivo.
 
-## Estado actual (actualizado el 28/12/2026)
+## Estado actual (actualizado el 30/12/2026)
 
-- **17 traducciones terminadas.** Orden (más reciente primero): Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
+- **18 traducciones terminadas.** Orden (más reciente primero): AKIBA'S TRIP: Hellbound & Debriefed (V1.0, 30/12/2026, PC · GOG, appid 1236780,
+  5 capturas, portada enlazada de Steam capsule_616x353, `cifras` sacadas del TRASPASO y el glosario; sin campo `steam` a propósito: el parche es solo para GOG y no debe salir «Ver en Steam») → Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
   5 capturas, portada enlazada de Steam capsule_616x353; hecha solo con el Leeme, **sin `cifras`**: añadirlas si Lemulte pasa el traspaso) → Spirit Hunter: Death Mark II (V1.0, 26/12/2026, PC · Steam, appid 2080800,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: NG (V1.2, 24/12/2026, PC · Steam, appid 1100430,
   4 capturas, portada enlazada de Steam capsule_616x353) → Spirit Hunter: Death Mark (V1.0, 22/12/2026, PC · Steam,
@@ -126,21 +127,20 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
   9 capturas) → Conception II (V1.0, 05/12, appid 458730, 11 capturas) → Hyperdimension Neptunia Re;Birth3 V Generation
   (V1.1, 05/12, PC · Steam / GOG, appid 353270, 6 capturas; enlace v1.1 puesto el 06/12) → Conception PLUS → Murders on the Yangtze River →
   Caligula Effect Overdose → Caligula Effect 2 (V1.1, enlace puesto el 16/12) → Dragon Star Varnir → Livestream → Livestream 2 → Shadow Hearts Covenant (PS2).
-  "¡Nuevo!" solo lo lleva el último juego terminado (Undernauts); al añadir uno nuevo se le quita al anterior.
+  "¡Nuevo!" solo lo lleva el último juego terminado (AKIBA'S TRIP: Hellbound & Debriefed); al añadir uno nuevo se le quita al anterior.
   Lemulte quiere las portadas enlazadas de Steam y las capturas en el orden en que las pasa.
   En la tarjeta de Monark, "Sin traducir a propósito" va en un recuadro de nota.
-- **En desarrollo** (28/12/2026), todos "Traduciendo". Pedidos por la comunidad → AKIBA'S TRIP: Hellbound & Debriefed (1236780, versión GOG) 90 %,
-  AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 80 %, PROGRESS ORDERS (3090610) 80 %, TOKYO CHRONOS & ALTDEUS TWIN PACK
-  (Nintendo Switch, imagen de nintendo.com) 50 %, Root Letter (PS Vita, imagen de la versión de Steam 543240) 20 %, Zill O'll Infinite Plus
-  (PSP, imagen `img/zill-oll-infinite-plus.webp` hecha con la carátula japonesa, sacada de 4gamer.net) 15 %, Dusk Diver (911220) 10 % y Dusk Diver 2 (1792600) 10 %.
-  Proyecto propio de Lemulte (`pedido: false`) → FATAL TWELVE (Nintendo Switch, imagen de nintendo.com) 35 %.
+- **En desarrollo** (30/12/2026), todos "Traduciendo". Pedidos por la comunidad → AKIBA'S TRIP: Undead & Undressed (333980, versión GOG) 80 %, PROGRESS ORDERS (3090610) 80 %, TOKYO CHRONOS & ALTDEUS TWIN PACK
+  (Nintendo Switch, imagen de nintendo.com) 70 %, Root Letter (PS Vita, imagen de la versión de Steam 543240) 60 %, Zill O'll Infinite Plus
+  (PSP, imagen `img/zill-oll-infinite-plus.webp` hecha con la carátula japonesa, sacada de 4gamer.net) 50 %, Dusk Diver (911220) 30 % y Dusk Diver 2 (1792600) 15 %.
+  Proyecto propio de Lemulte (`pedido: false`) → FATAL TWELVE (Nintendo Switch, imagen de nintendo.com) 60 %.
   The Piper of Dawn se quitó el 24/12 (inviable por limitaciones de IA): no volver a ponerlo.
   Los porcentajes admiten decimales y se muestran con coma.
 - **Pendientes**: las dos listas vacías (TOKYO CHRONOS pasó a En desarrollo el 26/12). Los Super Robot Wars se quitaron el 19/12.
   El estado "Siguiente proyecto" (verde) se añadió en `script.js` el 19/12.
 - **Carruseles de Instagram** (formato de Lemulte: imágenes 16:9 a 1600×900, `00_portada` + `01`, `02`…; portada = vertical
   de Steam `library_600x900_2x.jpg` centrada sobre su propio fondo difuminado; además `Historia_portada_1080x1920.jpg`).
-  Hechos: Undernauts (28/12), Spirit Hunter: Death Mark II (26/12), Spirit Hunter: NG (24/12), Neptunia, Conception II, Monark, Lost Dimension, Death Mark (22/12: su vertical de Steam `portrait.png` es solo la cabecera
+  Hechos: AKIBA'S TRIP: Hellbound & Debriefed (30/12), Undernauts (28/12), Spirit Hunter: Death Mark II (26/12), Spirit Hunter: NG (24/12), Neptunia, Conception II, Monark, Lost Dimension, Death Mark (22/12: su vertical de Steam `portrait.png` es solo la cabecera
   sobre un degradado, así que la portada se hizo con `capsule_616x353` centrada sobre su fondo difuminado), Utawarerumono (19/12; en juegos nuevos de Steam la vertical
   se saca con la API IStoreBrowseService/GetItems include_assets → `library_capsule_2x`, que lleva código en la ruta). Se entregan en .zip con SendUserFile y copia en C:\Users\Enrique\Downloads
   (carpeta ya concedida en ese chat; en uno nuevo hay que pedir acceso).
