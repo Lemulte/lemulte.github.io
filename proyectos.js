@@ -10,24 +10,22 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  { juego: "AKIBA'S TRIP: Undead & Undressed", plataforma: "PC · GOG", steam: 333980, porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-28", pedido: true,
+  { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     novedades: [] },
-  { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-28", pedido: true,
-    novedades: [] },
-  { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", porcentaje: 70, estado: "Traduciendo", fecha: "2026-12-30", pedido: true,
+  { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg",
     novedades: [] },
-  { juego: "Root Letter", plataforma: "PS VITA", porcentaje: 60, estado: "Traduciendo", fecha: "2026-12-30", pedido: true,
+  { juego: "Root Letter", plataforma: "PS VITA", porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     img: "https://shared.steamstatic.com/store_item_assets/steam/apps/543240/header.jpg",
     novedades: [] },
-  { juego: "Zill O'll Infinite Plus", plataforma: "PSP", porcentaje: 50, estado: "Traduciendo", fecha: "2026-12-30", pedido: true,
+  { juego: "Zill O'll Infinite Plus", plataforma: "PSP", porcentaje: 75, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     img: "img/zill-oll-infinite-plus.webp?v=2",
     novedades: [] },
-  { juego: "Dusk Diver", plataforma: "PC · STEAM", steam: 911220, porcentaje: 30, estado: "Traduciendo", fecha: "2026-12-30", pedido: true,
+  { juego: "Dusk Diver", plataforma: "PC · STEAM", steam: 911220, porcentaje: 40, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     novedades: [] },
-  { juego: "Dusk Diver 2", plataforma: "PC · STEAM", steam: 1792600, porcentaje: 15, estado: "Traduciendo", fecha: "2026-12-30", pedido: true,
+  { juego: "Dusk Diver 2", plataforma: "PC · STEAM", steam: 1792600, porcentaje: 35, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     novedades: [] },
-  { juego: "FATAL TWELVE", plataforma: "NINTENDO SWITCH", porcentaje: 60, estado: "Traduciendo", fecha: "2026-12-30", pedido: false,
+  { juego: "FATAL TWELVE", plataforma: "NINTENDO SWITCH", porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: false,
     img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_FatalTwelve_image1280w.jpg",
     novedades: [] }
 ];

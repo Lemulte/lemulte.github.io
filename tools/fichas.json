@@ -1,10 +1,58 @@
 {
+  "akibas-trip-undead-undressed": {
+    "titulo": "AKIBA'S TRIP: Undead & Undressed",
+    "grupo": "comunidad",
+    "plataforma": "PC · GOG / STEAM",
+    "version": "Versión 1.1",
+    "primera_publicada": true,
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/fm4dibx5nczhdq9/Traduccion_AKIBAS_TRIP_Undead_%2526_Undressed_v1.1.rar/file",
+    "etiqueta": "Acción / RPG",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://shared.steamstatic.com/store_item_assets/steam/apps/333980/capsule_616x353.jpg",
+      "kicker": "AKIBA'S TRIP",
+      "titulo": "UNDEAD & UNDRESSED",
+      "sub": "ESPAÑOL · PC"
+    },
+    "steam": 333980,
+    "desarrolla": "ACQUIRE",
+    "distribuye": "XSEED Games / Marvelous USA",
+    "lanzamiento": "2015 (PC)",
+    "fecha": "31/12/2026",
+    "genero": "Acción y RPG",
+    "resumen": "Traducción completa al castellano de la historia con todas sus rutas y finales, las misiones, los menús, los objetos, las imágenes con texto y el vídeo del prólogo.",
+    "sinopsis": [
+      "Akihabara, el barrio otaku de Tokio, tiene un problema: los Synthisters, unos vampiros que se alimentan de la energía vital de la gente y dejan a sus víctimas encerradas en casa, incapaces de soportar la luz del sol. Nanashi pica el anzuelo de unas figuras raras y acaba convertido en uno de ellos, hasta que Shizuku, una misteriosa cazadora, lo salva con un pacto de sangre.",
+      "Junto a ella y a los Akiba Freedom Fighters, su pandilla de amigos, tendrás que descubrir quién está detrás de la plaga y librar al barrio de los vampiros de la única forma posible: a golpes y arrancándoles la ropa para que el sol haga el resto. Todo ello en una Akihabara llena de tiendas reales, encargos absurdos y mucho humor, con varias rutas y finales según a quién te acerques más."
+    ],
+    "traducido": "<ul><li><b>Todos los diálogos:</b> historia principal, rutas, finales y misiones secundarias.</li><li><b>Los tutoriales,</b> las conversaciones de la calle, los correos y los mensajes de Pitter.</li><li><b>Ropa, armas y demás objetos,</b> habilidades de despelote, perfiles y registros.</li><li><b>Menús, opciones,</b> avisos de guardar y cargar y configuración de los controles.</li><li><b>Las imágenes con texto:</b> títulos de las aplicaciones del smartphone, rótulos de misión y de combate, y pantallas de ayuda.</li><li><b>El vídeo del prólogo.</b></li></ul>",
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> los créditos, los nombres de los personajes y de las tiendas reales de Akihabara, algunos términos japoneses, los logotipos, los carteles de la calle y algunos rótulos decorativos (GAME OVER, Strip!, Counter...).</p><p class=\"translated-note\">El español sustituye al inglés: hay que jugar con los textos en inglés (English). Funciona con las versiones de GOG y de Steam; el instalador reconoce solo cuál tienes.</p>",
+    "cifras": [
+      {
+        "valor": "19.612",
+        "texto": "textos traducidos y revisados uno a uno"
+      },
+      {
+        "valor": "~780",
+        "texto": "textos más en tutoriales y escenas especiales"
+      },
+      {
+        "valor": "39",
+        "texto": "imágenes del juego adaptadas"
+      },
+      {
+        "valor": "14",
+        "texto": "pantallas de ayuda redibujadas"
+      }
+    ]
+  },
   "akibas-trip-hellbound-debriefed": {
     "titulo": "AKIBA'S TRIP: Hellbound & Debriefed",
     "grupo": "comunidad",
     "plataforma": "PC · GOG / STEAM",
     "version": "Versión 1.1",
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/p2kmhgc6by4wd7v/Traduccion_Akibas_trip_Hellbound_and_Debriefed_v1.1.rar/file",
     "etiqueta": "Acción / RPG",
     "portada": {
