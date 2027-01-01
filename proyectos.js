@@ -10,8 +10,6 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  { juego: "PROGRESS ORDERS", plataforma: "PC · STEAM", steam: 3090610, porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
-    novedades: [] },
   { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
     img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg",
     novedades: [] },
@@ -35,6 +33,12 @@ const EN_DESARROLLO = [
    img: (opcional) dirección exacta de la imagen. Hace falta en juegos nuevos de Steam,
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
-  comunidad: [],
+  comunidad: [
+    { juego: "The Legend of Dragoon (Rewrite + Undub)", plataforma: "PLAYSTATION", estado: "En revisión",
+      img: "https://image.api.playstation.com/vulcan/ap/rnd/202301/1219/pLVrNAtkYrFl2ruO5rjncLKC.jpg?w=620&thumb=false" },
+    { juego: "Super Robot Wars V", plataforma: "PS VITA", estado: "En revisión",
+      img: "https://shared.steamstatic.com/store_item_assets/steam/apps/1031500/header.jpg" },
+    { juego: "Record of Agarest War Mariage", plataforma: "PC · STEAM", estado: "En revisión", steam: 740550 }
+  ],
   mios: []
 };
