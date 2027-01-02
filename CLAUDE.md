@@ -117,7 +117,7 @@ En el chat nuevo basta con pedir: conectar el repo `Lemulte/lemulte.github.io` c
 ## Estado actual (actualizado el 02/01/2027)
 
 - **21 traducciones terminadas.** Orden (más reciente primero): TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK (V1.0, 02/01/2027, Nintendo Switch, primer juego del grupo `switch`,
-  4 capturas, portada enlazada de nintendo.com; hecha solo con el Leeme, **sin `cifras`**) → PROGRESS ORDERS (V1.0, 01/01/2027, PC · Steam, appid 3090610,
+  4 capturas, portada `img/tokyo-chronos-altdeus-twin-pack.webp` hecha con la imagen de nintendo.com a 1200×690 para que la tarjeta no corte los logos; hecha solo con el Leeme, **sin `cifras`**) → PROGRESS ORDERS (V1.0, 01/01/2027, PC · Steam, appid 3090610,
   5 capturas, `cifras` del TRASPASO; portada enlazada de Steam con código en la ruta: `.../apps/3090610/632a61a6627289328bf5c678885cd7d1f92f2404/capsule_616x353.jpg`) → AKIBA'S TRIP: Undead & Undressed (V1.1, primera publicada, 31/12/2026, PC · GOG / Steam, appid 333980,
   4 capturas, portada enlazada de Steam capsule_616x353, `cifras` sacadas de su CONTINUAR.md) → AKIBA'S TRIP: Hellbound & Debriefed (V1.1, 30/12/2026, PC · GOG / Steam desde la V1.1, appid 1236780,
   5 capturas, portada enlazada de Steam capsule_616x353, `cifras` sacadas del TRASPASO y el glosario) → Undernauts: Labyrinth of Yomi (V1.0, 28/12/2026, PC · Steam, appid 1570510,
