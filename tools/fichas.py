@@ -4,7 +4,8 @@
   - una ficha por juego: juegos/<slug>.html
   - sitemap.xml
 El orden de fichas.json es el orden en la web (dentro de cada grupo, el más reciente primero).
-grupo: "comunidad" (PC, pedidos por la comunidad), "mios" (PC, Mis traducciones) o "ps2".
+grupo: "comunidad" (PC, pedidos por la comunidad), "mios" (PC, Mis traducciones), "switch" o "ps2".
+"pedido": true marca como pedido por la comunidad un juego de switch o ps2.
 Las capturas son img/<slug>-1.webp, -2… (las que existan).
 Uso:  python3 tools/fichas.py
 """
@@ -33,7 +34,7 @@ for slug, d in datos.items():
     t = dict(d)
     t['slug'] = slug
     t['src'] = d['portada'].get('src', '')
-    t['comunidad'] = d['grupo'] == 'comunidad'
+    t['comunidad'] = d['grupo'] == 'comunidad' or bool(d.get('pedido'))
     tarjetas.append(t)
 
 
@@ -228,9 +229,9 @@ for t in tarjetas:
 def tarjeta(t, n):
     p = t['portada']
     src = f' data-src="{esc(p["src"])}"' if p.get('src') else ''
-    plat = 'PS2' if t['grupo'] == 'ps2' else 'PC'
+    clave, plat = {'ps2': ('ps2', 'PS2'), 'switch': ('switch', 'Switch')}.get(t['grupo'], ('pc', 'PC'))
     nuevo = '<span class="game-new">¡Nuevo!</span>' if t.get('nuevo') else ''
-    return f'''            <a class="project-card game-card" data-platform="{'ps2' if plat == 'PS2' else 'pc'}" href="juegos/{t['slug']}.html">
+    return f'''            <a class="project-card game-card" data-platform="{clave}" href="juegos/{t['slug']}.html">
               <div class="cover {p['clase']}" data-img="{t['slug']}"{src}><span class="cover-kicker">{p['kicker']}</span><strong>{p['titulo']}</strong><small>{p['sub']}</small><span class="cover-number">{n:02d}</span></div>
               <div class="project-info"><div class="game-tags"><span class="tag tag-genre">{esc(t['etiqueta'])}</span><span class="tag tag-plat">{plat}</span>{nuevo}</div><h3>{esc(t['titulo'])}</h3><p class="game-desc">{esc(t['resumen'])}</p><div class="game-foot"><span class="status">● Terminada</span><span class="game-ver">v{esc(num_version(t['version']))}</span></div></div>
             </a>
@@ -240,7 +241,7 @@ def rejilla(lista, sangria):
     return f'{sangria}<div class="project-grid">\n' + ''.join(lista) + f'{sangria}</div>\n'
 
 n = 0
-cards = {'comunidad': [], 'mios': [], 'ps2': []}
+cards = {'comunidad': [], 'mios': [], 'switch': [], 'ps2': []}
 for t in tarjetas:
     n += 1
     cards[t['grupo']].append(tarjeta(t, n))
@@ -252,6 +253,8 @@ if cards['comunidad'] or cards['mios']:
     if cards['mios']:
         bloque += '        <div class="project-subgroup">\n          <h4 class="subgroup-title">Mis traducciones</h4>\n' + rejilla(cards['mios'], '          ') + '        </div>\n'
     bloque += '      </div>\n'
+if cards['switch']:
+    bloque += '      <div class="project-group" data-group="switch">\n        <h3 class="group-title">Nintendo Switch <span class="group-count"></span></h3>\n' + rejilla(cards['switch'], '        ') + '      </div>\n'
 if cards['ps2']:
     bloque += '      <div class="project-group" data-group="ps2">\n        <h3 class="group-title">PlayStation 2 <span class="group-count"></span></h3>\n' + rejilla(cards['ps2'], '        ') + '      </div>\n'
 nuevo_index = re.sub(r'(<!-- TARJETAS:INICIO[^>]*-->\n).*?(      <!-- TARJETAS:FIN -->)', lambda m: m.group(1) + bloque + m.group(2), index, flags=re.S)

@@ -10,20 +10,20 @@
    pedido: true → muestra la etiqueta "Pedido por la comunidad" (opcional)
    novedades: la más reciente arriba. fecha en formato "AAAA-MM-DD". Si está vacío no se muestra la caja. */
 const EN_DESARROLLO = [
-  { juego: "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK", plataforma: "NINTENDO SWITCH", porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
-    img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg",
-    novedades: [] },
-  { juego: "Root Letter", plataforma: "PS VITA", porcentaje: 80, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
+  { juego: "Root Letter", plataforma: "PS VITA", porcentaje: 90, estado: "Traduciendo", fecha: "2027-01-02", pedido: true,
     img: "https://shared.steamstatic.com/store_item_assets/steam/apps/543240/header.jpg",
     novedades: [] },
-  { juego: "Zill O'll Infinite Plus", plataforma: "PSP", porcentaje: 75, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
+  { juego: "Zill O'll Infinite Plus", plataforma: "PSP", porcentaje: 85, estado: "Traduciendo", fecha: "2027-01-02", pedido: true,
     img: "img/zill-oll-infinite-plus.webp?v=2",
     novedades: [] },
-  { juego: "Dusk Diver", plataforma: "PC · STEAM", steam: 911220, porcentaje: 40, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
+  { juego: "Dusk Diver", plataforma: "PC · STEAM", steam: 911220, porcentaje: 70, estado: "Traduciendo", fecha: "2027-01-02", pedido: true,
     novedades: [] },
-  { juego: "Dusk Diver 2", plataforma: "PC · STEAM", steam: 1792600, porcentaje: 35, estado: "Traduciendo", fecha: "2026-12-31", pedido: true,
+  { juego: "Dusk Diver 2", plataforma: "PC · STEAM", steam: 1792600, porcentaje: 55, estado: "Traduciendo", fecha: "2027-01-02", pedido: true,
     novedades: [] },
-  { juego: "FATAL TWELVE", plataforma: "NINTENDO SWITCH", porcentaje: 90, estado: "Traduciendo", fecha: "2026-12-31", pedido: false,
+  { juego: "The Legend of Dragoon (Rewrite + Undub)", plataforma: "PLAYSTATION", porcentaje: 30, estado: "Traduciendo", fecha: "2027-01-02", pedido: true,
+    img: "https://image.api.playstation.com/vulcan/ap/rnd/202301/1219/pLVrNAtkYrFl2ruO5rjncLKC.jpg?w=620&thumb=false",
+    novedades: [] },
+  { juego: "FATAL TWELVE", plataforma: "NINTENDO SWITCH", porcentaje: 95, estado: "Traduciendo", fecha: "2027-01-02", pedido: false,
     img: "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_FatalTwelve_image1280w.jpg",
     novedades: [] }
 ];
@@ -34,11 +34,10 @@ const EN_DESARROLLO = [
         que guardan la imagen en una dirección con un código; también vale en EN_DESARROLLO. */
 const PENDIENTES = {
   comunidad: [
-    { juego: "The Legend of Dragoon (Rewrite + Undub)", plataforma: "PLAYSTATION", estado: "En revisión",
-      img: "https://image.api.playstation.com/vulcan/ap/rnd/202301/1219/pLVrNAtkYrFl2ruO5rjncLKC.jpg?w=620&thumb=false" },
     { juego: "Super Robot Wars V", plataforma: "PS VITA", estado: "En revisión",
       img: "https://shared.steamstatic.com/store_item_assets/steam/apps/1031500/header.jpg" },
-    { juego: "Record of Agarest War Mariage", plataforma: "PC · STEAM", estado: "En revisión", steam: 740550 }
+    { juego: "Asdivine Dios", plataforma: "PC · STEAM", estado: "En revisión", steam: 1015550 },
+    { juego: "Raging Loop", plataforma: "PC · STEAM", estado: "En revisión", steam: 648100 }
   ],
   mios: []
 };

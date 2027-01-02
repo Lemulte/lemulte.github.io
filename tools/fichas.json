@@ -1,10 +1,39 @@
 {
+  "tokyo-chronos-altdeus-twin-pack": {
+    "titulo": "TOKYO CHRONOS & ALTDEUS: Beyond Chronos TWIN PACK",
+    "grupo": "switch",
+    "pedido": true,
+    "plataforma": "NINTENDO SWITCH",
+    "version": "Versión 1.0",
+    "nuevo": true,
+    "descarga": "https://www.mediafire.com/file/ahgdb37z22zwcpo/Traduccion_TOKYO_CHRONOS_%2526_ALTDEUS_Beyond_chronos_TWIN_PACK_V1.0.rar/file",
+    "etiqueta": "Novela visual",
+    "portada": {
+      "clase": "cover-livestream",
+      "src": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_TokyoChronosAltdeusBeyondChronosTwinPack_image1280w.jpg",
+      "kicker": "TWIN PACK",
+      "titulo": "TOKYO CHRONOS & ALTDEUS",
+      "sub": "ESPAÑOL · SWITCH"
+    },
+    "desarrolla": "MyDearest / IzanagiGames",
+    "distribuye": "IzanagiGames",
+    "lanzamiento": "2024 (Switch)",
+    "fecha": "02/01/2027",
+    "genero": "Novela visual / Aventura",
+    "resumen": "Traducción completa al castellano de los dos juegos: las historias con sus rutas y finales, el episodio extra, los combates, los menús y las imágenes con texto.",
+    "sinopsis": [
+      "TOKYO CHRONOS: Kyosuke Sakurai está atrapado en una Shibuya en completo silencio, en la que solo quedan ocho personas, contándolo a él. ¿Por qué están allí, qué ha provocado un fenómeno tan extraño y cómo pueden salir de ese mundo cerrado? Las respuestas dependerán de tus decisiones, que llevan a varios finales.",
+      "ALTDEUS: Beyond Chronos: en el año 2280, los Meteora, unos seres gigantescos, han obligado a la humanidad a refugiarse en una Tokio subterránea. Chloe, piloto de la organización militar Prometheus, sube a bordo de un enorme robot, el Makhia, con una idea fija: vengarse. Entre combate y combate hablarás con sus compañeros, buscarás pistas y tomarás decisiones que abren rutas y desenlaces muy distintos."
+    ],
+    "traducido": "<ul><li><b>TOKYO CHRONOS:</b> la historia entera, los menús, la ayuda y los rótulos de las partidas guardadas.</li><li><b>ALTDEUS: Beyond Chronos:</b> todas las rutas y finales, el episodio extra, los combates, la enciclopedia Ariadna, las descripciones de objetos, los mensajes de Sphere y Libra y los menús.</li><li><b>El menú</b> para elegir juego.</li><li><b>Las imágenes con texto:</b> botones, pantallas de ayuda, ventanas de Sphere y Libra, letreros de los combates y del decorado, y el poema inicial de ALTDEUS.</li><li><b>Además,</b> el logo de fin de capítulo de TOKYO CHRONOS sale a su tamaño (salía diminuto por un fallo del juego original).</li></ul>",
+    "notas": "<p class=\"translated-note\"><b>Sin traducir a propósito:</b> las voces (siguen en inglés o japonés), los nombres de los personajes, algunos nombres y siglas (LIBRA, SPHERE, MAKHIA...), los logotipos, la frase del opening, los códigos de ordenador, los libros y los carteles de la ciudad.</p><p class=\"translated-note\">El español sustituye al inglés: hay que poner los textos de cada juego en inglés (English). Necesita la actualización 1.0.1 del juego y alrededor de 1 GB libre. Sirve para consola (Atmosphère) y para emulador (Ryujinx).</p>"
+  },
   "progress-orders": {
     "titulo": "PROGRESS ORDERS",
     "grupo": "comunidad",
     "plataforma": "PC · STEAM",
     "version": "Versión 1.0",
-    "nuevo": true,
+    "nuevo": false,
     "descarga": "https://www.mediafire.com/file/pw7nah7hsahmo7t/Traduccion_Progress_Oders_v1.0.rar/file",
     "etiqueta": "JRPG",
     "portada": {
